@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo mmuaeɛ kyɛre"
+  },
+  "waitingInPostulo": {
+    "message": "Ɛretwɛn nhwɛmu wɔ Postulo mu"
+  },
+  "nothingWaiting": {
+    "message": "Hwee nni hɔ a ɛretwɛn nhwɛmu."
+  },
+  "lastListed": {
+    "message": "Sɛdeɛ na Postulo list no teɛ berɛ a ɛtwa toɔ, wɔ $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Sɛ woamma kwan sɛ wɔnkɔ wo Postulo so a, wɔntumi mmane hwee."
+  },
+  "instanceHint": {
+    "message": "Address a wode bue no. https, gye sɛ ɛreyɛ adwuma wɔ kɔmputa yi so."
+  },
+  "tokenPath": {
+    "message": "Nhyehyɛeɛ → API token ahodoɔ"
+  },
+  "tokenMissing": {
+    "message": "Fa token a Postulo kyerɛɛ wo no tare hɔ."
+  },
+  "asking": {
+    "message": "Ɛrebisa Postulo nea ɔwɔ token yi…"
+  },
+  "addressRefused": {
+    "message": "Wɔamma kwan sɛ wɔnkɔ saa address no so."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” ma $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” ma $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Mfa username ne password nhyɛ address no mu: ɛrentumi ntoatoa mu da, na password no bɛda adi wɔ popup no mu."
+  },
+  "enterAddress": {
+    "message": "Twerɛ wo Postulo address."
+  },
+  "notAnAddress": {
+    "message": "Saa asɛm no nte sɛ intanɛt address."
+  },
+  "httpsOnly": {
+    "message": "Fa https di dwuma ma biribiara a ɛnni wo ara wo kɔmputa so: token no ka server abisadeɛ biara ho kɔ."
+  },
+  "tokenRefused": {
+    "message": "Postulo nnye token yi ntom. Hwehwɛ mu wɔ $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Token yi nni kwan sɛ ɛfa dawurobɔ."
+  },
+  "tooMany": {
+    "message": "Woafa dawurobɔ pii dodo wɔ berɛ tiawa mu. Twɛn simma baako na san sɔ hwɛ."
+  },
+  "notPostulo": {
+    "message": "Saa address no buaeɛ, nanso ɛnyɛ Postulo na ɛbuaeɛ. Hwehwɛ address no mu, ne krataafa biara a ɛdi anim a wɔde hyɛn mu."
+  },
+  "offlineLabel": {
+    "message": "Yɛ sɛdeɛ wɔntumi nnuru Postulo ho"
+  },
+  "offlineOn": {
+    "message": "Wɔasɔ sɔhwɛ switch no: wɔmmane hwee nkɔ Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo bua"
+  },
+  "reviewHeading": {
+    "message": "Ɛhia sɛ wohwɛ mu"
+  },
+  "settings": {
+    "message": "Nhyehyɛeɛ"
+  },
+  "setUp": {
+    "message": "Hyehyɛ"
+  },
+  "capture": {
+    "message": "Fa dawurobɔ yi"
+  },
+  "untitled": {
+    "message": "Dawurobɔ a ɛnni asɛmti"
+  },
+  "optionsTitle": {
+    "message": "Postulo nhyehyɛeɛ"
+  },
+  "instanceLabel": {
+    "message": "Wo Postulo"
+  },
+  "tokenLabel": {
+    "message": "API token"
+  },
+  "save": {
+    "message": "Kora"
+  },
+  "test": {
+    "message": "Sɔ hwɛ"
+  },
+  "answered": {
+    "message": "Postulo buaa $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Mane ma wɔnhwɛ mu"
+  },
+  "languageLabel": {
+    "message": "Kasa"
+  },
+  "extensionDescription": {
+    "message": "Postulo ma Thunderbird: adwuma dawurobɔ a ɛfiri wo email mu, a wɔmane kɔ wo ara wo Postulo mu ma nhwɛmu."
+  },
+  "saved": {
+    "message": "Wɔakora. Wɔatoatoa Thunderbird yi ne $HOST$ mu.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Wɔntoatoaa Postulo biara mu seesei."
+  },
+  "messageHeading": {
+    "message": "Nkratoɔ a ɛda adi seesei"
+  },
+  "noMessage": {
+    "message": "Nkratoɔ biara nna adi. Bue baako, na afei san bue yei."
+  },
+  "savedNoPermission": {
+    "message": "Wɔakora, nanso Thunderbird amma kwan sɛ wɔnkɔ hɔ; ma kwan wɔ add-on no tumi ahodoɔ mu."
+  },
+  "tokenHintScopes": {
+    "message": "Wɔyɛ no wɔ $PATH$ wɔ Postulo mu. Sɛ wobɛfa dawurobɔ a, ɛhia $CAPTURES$; sɛ wode nkratoɔ bɛhyɛ adwuma hokwan bi abakɔsɛm mu a, ɛhia $BIND$. Deɛ wopɛ sɛ extension yi de di dwuma no nko ara na hyɛ no nsodeɛ, na ɛnyɛ biribi foforɔ biara.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Wɔakora token no a encryption mmɔ ho ban wɔ Thunderbird profile yi mu. Thunderbird password titire no mmɔ ho ban, na obiara a ɔbɛtumi akenkan profile folder no bɛtumi de adi dwuma kɔsi sɛ wobɛgye ne tumi wɔ $PATH$ wɔ Postulo mu.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Ɛnni $CAPTURES$ tumi no, na ɛnni $BIND$ tumi no nso, enti extension yi ntumi mfa nyɛ hwee.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Token yi bɛtumi ayɛ nneɛma a ɛboro deɛ extension yi hia so ($EXTRA$). Wɔakora a encryption mmɔ ho ban wɔ profile yi mu: yɛ baako a ɛwɔ tumi a wɔabobɔ din wɔ soro no nko ara, na gye yei tumi no.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Wɔapopa token no: wɔnkora wɔ Thunderbird profile yi mu bio. Ɛda so yɛ adwuma kɔsi sɛ wobɛgye ne tumi wɔ $PATH$ wɔ Postulo mu.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Thunderbird akoraeɛ a ɛwɔ hɔ ma Postulo ayɛ ma. Yi data bi firi hɔ na san sɔ hwɛ, anaa san firi Thunderbird aseɛ."
+  },
+  "noAddress": {
+    "message": "Nkratoɔ yi nni link a ɛkɔ dawurobɔ bi so, enti hwee nni hɔ a wɔbɛfa: Postulo hia dawurobɔ no address ansa na atumi akenkan."
+  },
+  "whichAddress": {
+    "message": "Link no mu deɛ ɛwɔ he ne dawurobɔ no?"
+  },
+  "companyGuessed": {
+    "message": "Ɛfiri nea ɔmaneeɛ no hɔ: siesie sɛ ɛnyɛ adwumawura no a."
+  },
+  "sendAddress": {
+    "message": "Mane address no nko ara"
+  },
+  "sendAddressHint": {
+    "message": "Sɛ womane address no nko ara a, Postulo ankasa kɔfa krataafa no: wɔkan ka dawurobɔ dodoɔ a wowɔ kwan sɛ wofa no ho, na ɛnyɛ yie sɛ ɛhia sɛ wɔhyɛn mu ansa na wɔahunu krataafa no a."
+  },
+  "previewing": {
+    "message": "Ɛrebisa Postulo deɛ ɛkenkan firi nkratoɔ yi mu…"
+  },
+  "capturedBefore": {
+    "message": "Postulo wɔ dawurobɔ yi dada: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Wɔamane ama nhwɛmu: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: dawurobɔ 1 a wɔfa firii email mu retwɛn nhwɛmu"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: dawurobɔ $COUNT$ a wɔfa firii email mu retwɛn nhwɛmu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Wo ara twerɛ adwuma hokwan foforɔ ka ho"
+  },
+  "severalMessages": {
+    "message": "Woapaw nkratoɔ pii. Paw baako: nkratoɔ baako yɛ dawurobɔ baako."
+  },
+  "capturesOfPosting": {
+    "message": "Dawurobɔ yi a wɔafa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Ɛfiri nkratoɔ \"$SUBJECT$\" a $SENDER$ maneeɛ no mu",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Saa nkratoɔ no nni Thunderbird mu bio."
+  },
+  "seeAllCaptures": {
+    "message": "Hwɛ ne nyinaa $COUNT$ wɔ Postulo mu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Nkratoɔ biara nni ha a wobɛfa. Mia button a wɔde fa dawurobɔ no wɔ nkratoɔ bi so."
+  },
+  "postuloUnreachable": {
+    "message": "Wɔntumi nnuru Postulo ho."
+  },
+  "offlineOff": {
+    "message": "Wɔadum sɔhwɛ switch no."
+  },
+  "offlineHint": {
+    "message": "Ɛyɛ sɔhwɛ. Sɛ wɔasɔ yei a, wɔmmisa Postulo hwee na wɔmmane no hwee, na popup no aseɛ kyerɛ sɔhwɛ toa a ɛyɛ nsonso."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird reyɛ adwuma a ɛnni intanɛt so: wɔmmisa Postulo hwee."
+  },
+  "tokenCanCapture": {
+    "message": "Ɛbɛtumi afa dawurobɔ."
+  },
+  "tokenCannotCapture": {
+    "message": "Ɛntumi mfa dawurobɔ: ɛnni $SCOPE$ tumi no.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Ɛbɛtumi de nkratoɔ ahyɛ adwuma hokwan bi abakɔsɛm mu."
+  },
+  "tokenCannotFile": {
+    "message": "Ɛntumi mfa nkratoɔ nhyɛ adwuma hokwan bi abakɔsɛm mu: ɛnni $SCOPE$ tumi no, enti popup no mfa mma.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Fa nkratoɔ yi hyɛ adwuma hokwan bi mu"
+  },
+  "subjectOnly": {
+    "message": "Mane asɛmti no nko ara"
+  },
+  "whatIsSent": {
+    "message": "Deɛ wɔbɛmane"
+  },
+  "alreadyFiled": {
+    "message": "Na nkratoɔ yi wɔ \"$LISTING$\" abakɔsɛm mu dada: wɔamfa hwee anka ho.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Kasa biara a ɛnyɛ Borɔfo no yɛ draft a obiara a ɔka saa kasa no nhwɛɛ mu seesei. Ɛyɛ adwuma ntɛm ara, a ɛnhia sɛ wokora. Nkyerɛkyerɛmu a ɛwɔ Thunderbird add-on list no mu no tena Thunderbird kasa mu."
+  },
+  "filedHere": {
+    "message": "Nkratoɔ yi wɔ ha dada"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Firi $SENDER$ hɔ",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(asɛmti biara nni hɔ)"
+  },
+  "forgetToken": {
+    "message": "Popa token"
+  },
+  "reading": {
+    "message": "Ɛrekenkan nkratoɔ no…"
+  },
+  "titleLabel": {
+    "message": "Asɛmti"
+  },
+  "companyLabel": {
+    "message": "Adwumakuo"
+  },
+  "locationLabel": {
+    "message": "Beaeɛ"
+  },
+  "sending": {
+    "message": "Ɛremane…"
+  },
+  "openReview": {
+    "message": "Bue na hwɛ mu"
+  },
+  "openMessage": {
+    "message": "Bue nkratoɔ no"
+  },
+  "captureTitle": {
+    "message": "Fa adwuma dawurobɔ"
+  },
+  "close": {
+    "message": "To mu"
+  },
+  "searchListings": {
+    "message": "Hwehwɛ w'adwuma nhokwan mu"
+  },
+  "suggested": {
+    "message": "Wɔahyɛ ho nyansa"
+  },
+  "noListings": {
+    "message": "Wɔanhunu adwuma hokwan biara a ɛne no hyia."
+  },
+  "fileIt": {
+    "message": "Fa hyɛ mu"
+  },
+  "filing": {
+    "message": "Wɔde rehyɛ mu…"
+  },
+  "filedInto": {
+    "message": "Wɔde ahyɛ \"$LISTING$\" mu.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Di Thunderbird akyire"
+  }
+}

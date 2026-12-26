@@ -1,0 +1,441 @@
+{
+  "footerOnline": {
+    "message": "Postulo отвечает"
+  },
+  "footerSlow": {
+    "message": "Postulo отвечает медленно"
+  },
+  "reviewHeading": {
+    "message": "Нужно проверить"
+  },
+  "waitingInPostulo": {
+    "message": "Ожидает проверки в Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Ничего не ожидает проверки."
+  },
+  "lastListed": {
+    "message": "По данным Postulo на $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "setUp": {
+    "message": "Настроить"
+  },
+  "capture": {
+    "message": "Захватить это объявление"
+  },
+  "noPermission": {
+    "message": "Без разрешения на доступ к вашему Postulo ничего отправить нельзя."
+  },
+  "untitled": {
+    "message": "Объявление без названия"
+  },
+  "optionsTitle": {
+    "message": "Настройки Postulo"
+  },
+  "instanceLabel": {
+    "message": "Ваш Postulo"
+  },
+  "instanceHint": {
+    "message": "Адрес, по которому вы его открываете. Обязательно https, если только Postulo не работает на этом компьютере."
+  },
+  "tokenLabel": {
+    "message": "API-токен"
+  },
+  "tokenPath": {
+    "message": "Настройки → API-токены"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "test": {
+    "message": "Проверить"
+  },
+  "tokenMissing": {
+    "message": "Вставьте токен, который показал Postulo."
+  },
+  "asking": {
+    "message": "Запрос к Postulo: чей это токен…"
+  },
+  "addressRefused": {
+    "message": "В доступе к этому адресу отказано."
+  },
+  "tokenIs": {
+    "message": "Токен «$NAME$», учётная запись $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Токен «$NAME$», учётная запись $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Уберите из адреса имя пользователя и пароль: с ними подключиться не получится, а пароль будет виден во всплывающем окне."
+  },
+  "enterAddress": {
+    "message": "Введите адрес своего Postulo."
+  },
+  "notAnAddress": {
+    "message": "Это не похоже на веб-адрес."
+  },
+  "httpsOnly": {
+    "message": "Для всего, что находится не на вашем компьютере, используйте https: токен передаётся с каждым запросом."
+  },
+  "tokenRefused": {
+    "message": "Postulo не принимает этот токен. Проверьте его в разделе $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Этому токену не разрешён захват."
+  },
+  "tooMany": {
+    "message": "Слишком много захватов за короткое время. Подождите минуту и попробуйте снова."
+  },
+  "answered": {
+    "message": "Postulo: ответ $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "notPostulo": {
+    "message": "По этому адресу пришёл ответ, но не от Postulo. Проверьте адрес и то, нет ли перед Postulo страницы входа."
+  },
+  "sendForReview": {
+    "message": "Отправить на проверку"
+  },
+  "offlineLabel": {
+    "message": "Вести себя так, будто связи с Postulo нет"
+  },
+  "offlineOn": {
+    "message": "Включён тестовый режим: в Postulo ничего не отправляется."
+  },
+  "languageLabel": {
+    "message": "Язык"
+  },
+  "extensionDescription": {
+    "message": "Postulo для Thunderbird: объявления о вакансиях из вашей почты отправляются на проверку в ваш собственный Postulo."
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "tokenHintScopes": {
+    "message": "Создаётся в Postulo в разделе $PATH$. Для захвата объявлений нужна область доступа $CAPTURES$, для добавления писем в историю вакансии — $BIND$. Отметьте только те, которыми должно пользоваться это расширение, и ничего больше.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Токен хранится в этом профиле Thunderbird в незашифрованном виде. Основной пароль Thunderbird его не защищает, и любой, кто может прочитать папку профиля, сможет пользоваться токеном, пока вы не отзовёте его в Postulo в разделе $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "Сохранено. Этот Thunderbird подключён к $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Postulo ещё не подключён."
+  },
+  "messageHeading": {
+    "message": "Письмо на экране"
+  },
+  "noMessage": {
+    "message": "На экране нет письма. Откройте письмо, а затем снова откройте это окно."
+  },
+  "messageFrom": {
+    "message": "От: $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(без темы)"
+  },
+  "tokenNeither": {
+    "message": "У него нет ни области доступа $CAPTURES$, ни области доступа $BIND$, поэтому этому расширению он ничего не даёт.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Этот токен даёт больше, чем нужно расширению ($EXTRA$). Он хранится в этом профиле в незашифрованном виде: создайте токен только с областями доступа, названными выше, а этот отзовите.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Сохранено, но Thunderbird отказал в доступе к этому адресу. Разрешите его в разрешениях дополнения."
+  },
+  "forgetToken": {
+    "message": "Забыть токен"
+  },
+  "tokenForgotten": {
+    "message": "Токен забыт: он больше не хранится в этом профиле Thunderbird. Он продолжает действовать, пока вы не отзовёте его в Postulo в разделе $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Место, отведённое в Thunderbird для Postulo, закончилось. Удалите часть данных и попробуйте снова или перезапустите Thunderbird."
+  },
+  "noAddress": {
+    "message": "В этом письме нет ссылки на объявление, поэтому захватывать нечего: чтобы прочитать объявление, Postulo нужен его адрес."
+  },
+  "reading": {
+    "message": "Чтение письма…"
+  },
+  "whichAddress": {
+    "message": "Какая ссылка ведёт на объявление?"
+  },
+  "titleLabel": {
+    "message": "Название"
+  },
+  "companyLabel": {
+    "message": "Компания"
+  },
+  "locationLabel": {
+    "message": "Место"
+  },
+  "companyGuessed": {
+    "message": "Взято из данных отправителя: исправьте, если это не работодатель."
+  },
+  "sendAddress": {
+    "message": "Отправить только адрес"
+  },
+  "sendAddressHint": {
+    "message": "Если отправить только адрес, Postulo загрузит страницу сам: это расходует ваш лимит захватов и не сработает, если страница доступна только после входа."
+  },
+  "previewing": {
+    "message": "Запрос к Postulo: что удаётся прочитать в этом письме…"
+  },
+  "capturedBefore": {
+    "message": "Это объявление уже есть в Postulo: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sending": {
+    "message": "Отправка…"
+  },
+  "sentDone": {
+    "message": "Отправлено на проверку: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "openReview": {
+    "message": "Открыть проверку"
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: 1 объявление, захваченное из почты, ожидает проверки"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: объявлений, захваченных из почты и ожидающих проверки: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Добавить вакансию с нуля"
+  },
+  "severalMessages": {
+    "message": "Выбрано несколько писем. Выберите одно: одно письмо — одно объявление."
+  },
+  "capturesOfPosting": {
+    "message": "Захваты этого объявления: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Из письма «$SUBJECT$», отправитель: $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "openMessage": {
+    "message": "Открыть письмо"
+  },
+  "messageGone": {
+    "message": "Этого письма в Thunderbird больше нет."
+  },
+  "seeAllCaptures": {
+    "message": "Посмотреть все в Postulo ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTitle": {
+    "message": "Захватить объявление"
+  },
+  "noDraft": {
+    "message": "Здесь нет письма для захвата. Нажмите кнопку захвата, открыв письмо."
+  },
+  "close": {
+    "message": "Закрыть"
+  },
+  "postuloUnreachable": {
+    "message": "Не удаётся связаться с Postulo."
+  },
+  "offlineOff": {
+    "message": "Тестовый режим выключен."
+  },
+  "offlineHint": {
+    "message": "Для тестирования. Пока этот режим включён, у Postulo ничего не запрашивается и ему ничего не отправляется, а внизу всплывающего окна показана серая колба."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird работает автономно: у Postulo ничего не запрашивается."
+  },
+  "tokenCanCapture": {
+    "message": "С ним можно захватывать объявления."
+  },
+  "tokenCannotCapture": {
+    "message": "С ним нельзя захватывать объявления: у него нет области доступа $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "С ним можно добавлять письма в историю вакансии."
+  },
+  "tokenCannotFile": {
+    "message": "С ним нельзя добавлять письма в историю вакансии: у него нет области доступа $SCOPE$, поэтому во всплывающем окне такой возможности нет.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Добавить это письмо к вакансии"
+  },
+  "searchListings": {
+    "message": "Искать вакансии"
+  },
+  "suggested": {
+    "message": "Предлагаемая"
+  },
+  "filedHere": {
+    "message": "Это письмо уже здесь"
+  },
+  "noListings": {
+    "message": "Подходящих вакансий нет."
+  },
+  "subjectOnly": {
+    "message": "Отправить только тему"
+  },
+  "whatIsSent": {
+    "message": "Что будет отправлено"
+  },
+  "fileIt": {
+    "message": "Добавить"
+  },
+  "filing": {
+    "message": "Добавление…"
+  },
+  "filedInto": {
+    "message": "Добавлено в историю вакансии «$LISTING$».",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "alreadyFiled": {
+    "message": "Это письмо уже есть в истории вакансии «$LISTING$»: ничего не добавлено.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Как в Thunderbird"
+  },
+  "languageHint": {
+    "message": "Все языки, кроме английского, — черновики, которые ещё не проверил ни один носитель языка. Применяется сразу, без кнопки «Сохранить». Описание в списке дополнений Thunderbird остаётся на языке Thunderbird."
+  }
+}

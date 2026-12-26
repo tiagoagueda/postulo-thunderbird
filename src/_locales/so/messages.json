@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo wuu ku daahayaa jawaabta"
+  },
+  "waitingInPostulo": {
+    "message": "Wuxuu sugayaa dib u eegis gudaha Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Waxba ma sugayaan dib u eegis."
+  },
+  "lastListed": {
+    "message": "Sidii Postulo ugu dambeysay u taxay, $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Ogolaansho la’aan aad ku gaarto Postulo-gaaga, waxba lama diri karo."
+  },
+  "instanceHint": {
+    "message": "Cinwaanka aad ku furto. https, haddii aanu ku socon mashiinkan."
+  },
+  "tokenPath": {
+    "message": "Dejinta → Token-nada API"
+  },
+  "tokenMissing": {
+    "message": "Ku dheji token-ka Postulo ku tusay."
+  },
+  "asking": {
+    "message": "Postulo waxaa la weydiinayaa cidda token-kani yahay…"
+  },
+  "addressRefused": {
+    "message": "Ogolaanshaha lagu gaaro cinwaankaas waa la diiday."
+  },
+  "tokenIs": {
+    "message": "Token-ka “$NAME$” ee $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token-ka “$NAME$” ee $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Magaca isticmaalaha iyo erayga sirta ah ka saar cinwaanka: weligiis isku ma xirmi lahaa, erayga sirta ahna waxaa lagu muujin lahaa daaqadda soo booda."
+  },
+  "enterAddress": {
+    "message": "Geli cinwaanka Postulo-gaaga."
+  },
+  "notAnAddress": {
+    "message": "Taasi uma eka cinwaan shabakadeed."
+  },
+  "httpsOnly": {
+    "message": "Isticmaal https wax kasta oo aan ku jirin mashiinkaaga: token-ku wuxuu la socdaa weydiin kasta."
+  },
+  "tokenRefused": {
+    "message": "Postulo ma aqbalo token-kan. Ka hubi $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Token-kan looma ogola inuu wax qabto."
+  },
+  "tooMany": {
+    "message": "Qabashooyin aad u badan muddo gaaban gudaheed. Sug daqiiqad oo isku day mar kale."
+  },
+  "notPostulo": {
+    "message": "Cinwaankaas wuu jawaabay, laakiin ma aha sidii Postulo. Hubi cinwaanka, iyo bog galitaan oo kasta oo ka horreeya."
+  },
+  "offlineLabel": {
+    "message": "U dhaqan sidii Postulo aan la gaari karin"
+  },
+  "offlineOn": {
+    "message": "Furaha tijaabada waa daaran yahay: waxba looma diro Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo wuu jawaabayaa"
+  },
+  "reviewHeading": {
+    "message": "Dib u eegis u baahan"
+  },
+  "settings": {
+    "message": "Dejinta"
+  },
+  "setUp": {
+    "message": "Habee"
+  },
+  "capture": {
+    "message": "Qabo xayaysiiskan"
+  },
+  "untitled": {
+    "message": "Xayaysiis shaqo aan magac lahayn"
+  },
+  "optionsTitle": {
+    "message": "Dejinta Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo-gaaga"
+  },
+  "tokenLabel": {
+    "message": "Token-ka API"
+  },
+  "save": {
+    "message": "Kaydi"
+  },
+  "test": {
+    "message": "Tijaabi"
+  },
+  "answered": {
+    "message": "Postulo wuxuu ku jawaabay $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "U dir dib u eegis"
+  },
+  "languageLabel": {
+    "message": "Luqad"
+  },
+  "extensionDescription": {
+    "message": "Postulo ee Thunderbird: xayaysiisyo shaqo oo ka yimid iimaylkaaga, oo loo diray Postulo-gaaga si dib loogu eego."
+  },
+  "saved": {
+    "message": "Waa la kaydiyay. Thunderbird-kan wuxuu ku xiran yahay $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Weli laguma xirin Postulo."
+  },
+  "messageHeading": {
+    "message": "Fariinta shaashadda ku jirta"
+  },
+  "noMessage": {
+    "message": "Fariin shaashadda kuma jirto. Fur mid, kadib mar kale fur tan."
+  },
+  "savedNoPermission": {
+    "message": "Waa la kaydiyay, laakiin Thunderbird wuu diiday ogolaanshaha lagu gaaro; ku ogolow ogolaanshayaasha kordhinta."
+  },
+  "tokenHintScopes": {
+    "message": "Waxaa lagu sameeyaa $PATH$ gudaha Postulo. Qabashada xayaysiis shaqo waxay u baahan tahay $CAPTURES$; gelinta fariin taariikhda xayaysiis waxay u baahan tahay $BIND$. Calaamadee kuwa aad rabto in kordhintani isticmaasho oo keliya, waxna kale ha calaamadin.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Token-ka waxaa lagu hayaa isagoon la sireyn bogga shakhsiga Thunderbird-kan. Erayga sirta ah ee koowaad ee Thunderbird ma ilaaliyo, qof kasta oo akhriyi kara galka bogga shakhsiga wuu isticmaali karaa ilaa aad ka baajiso $PATH$ gudaha Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Ma laha baaxadda $CAPTURES$ iyo baaxadda $BIND$ midna, sidaa darteed kordhintani waxba kuma samayn karto.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Token-kani wuxuu samayn karaa wax ka badan inta kordhintani u baahan tahay ($EXTRA$). Waxaa lagu hayaa isagoon la sireyn bogga shakhsigan: samee mid leh baaxadaha kor ku xusan oo keliya, kanna baaji.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Token-ka waa la ilaaway: mar dambe laguma hayo bogga shakhsiga Thunderbird-kan. Weli wuu shaqaynayaa ilaa aad ka baajiso $PATH$ gudaha Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Kaydka Thunderbird ee Postulo waa buuxsamay. Isku day mar kale kadib markaad ka saarto xog qaar, ama dib u bilow Thunderbird."
+  },
+  "noAddress": {
+    "message": "Fariintani ma laha xiriiriye xayaysiis shaqo, sidaa darteed ma jiro wax la qabto: Postulo wuxuu u baahan yahay cinwaanka xayaysiiska si uu u akhriyo."
+  },
+  "whichAddress": {
+    "message": "Xiriiriyahee baa ah xayaysiiska?"
+  },
+  "companyGuessed": {
+    "message": "Waxaa laga qaaday diraha: sax haddii aanu ahayn loo shaqeeyaha."
+  },
+  "sendAddress": {
+    "message": "Dir cinwaanka oo keliya"
+  },
+  "sendAddressHint": {
+    "message": "Cinwaanka oo keliya wuxuu Postulo ka dhigaa inuu bogga laftiisa soo qaado: waxaa laga jaraa xaddiga qabashooyinkaaga, wuuna fashilmaa bog ka dambeeya galitaan."
+  },
+  "previewing": {
+    "message": "Postulo waxaa la weydiinayaa waxa uu ka akhriyo fariintan…"
+  },
+  "capturedBefore": {
+    "message": "Postulo horay ayuu u hayaa xayaysiiskan: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Waxaa loo diray dib u eegis: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: 1 xayaysiis shaqo oo laga qabtay iimaylka ayaa sugaya dib u eegis"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: $COUNT$ xayaysiis shaqo oo laga qabtay iimaylka ayaa sugaya dib u eegis",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Ku dar xayaysiis shaqo eber ka bilow"
+  },
+  "severalMessages": {
+    "message": "Dhowr fariimood ayaa la doortay. Dooro mid: hal fariin waa hal xayaysiis."
+  },
+  "capturesOfPosting": {
+    "message": "$COUNT$ qabasho oo xayaysiiskan ah",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Laga keenay fariinta “$SUBJECT$” ee $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Fariintaas mar dambe kuma jirto Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Eeg dhammaan $COUNT$ gudaha Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Halkan ma jirto fariin la qabto. Riix badhanka qabashada ee fariin."
+  },
+  "postuloUnreachable": {
+    "message": "Postulo lama gaari karo."
+  },
+  "offlineOff": {
+    "message": "Furaha tijaabada waa dansan yahay."
+  },
+  "offlineHint": {
+    "message": "Tijaabo ahaan. Inta tani daaran tahay, Postulo waxba lama weydiiyo waxbana looma diro, cagta daaqadda soo booda waxaa ka muuqda dhalo cawl ah."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird wuxuu ku shaqaynayaa khadka la’aan: Postulo waxba lama weydiiyo."
+  },
+  "tokenCanCapture": {
+    "message": "Wuxuu qaban karaa xayaysiisyo shaqo."
+  },
+  "tokenCannotCapture": {
+    "message": "Ma qaban karo xayaysiisyo shaqo: wuxuu ka maqan yahay baaxadda $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Wuxuu fariin gelin karaa taariikhda xayaysiis."
+  },
+  "tokenCannotFile": {
+    "message": "Ma gelin karo fariin taariikhda xayaysiis: wuxuu ka maqan yahay baaxadda $SCOPE$, sidaa darteed daaqadda soo booda ma bixiso.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Fariintan geli xayaysiis shaqo"
+  },
+  "subjectOnly": {
+    "message": "Dir mawduuca oo keliya"
+  },
+  "whatIsSent": {
+    "message": "Waxa la diri doono"
+  },
+  "alreadyFiled": {
+    "message": "Fariintani horay ayay ugu jirtay taariikhda “$LISTING$”: waxba laguma darin.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Luqad kasta oo aan Ingiriisi ahayn waa qabyo aan weli qof ku hadla dib u eegin. Isla markiiba ayay dhaqan gashaa, iyadoon Kaydi loo baahnayn. Sharaxaadda liiska add-on-yada Thunderbird waxay ku sii jirtaa luqadda Thunderbird."
+  },
+  "filedHere": {
+    "message": "Fariintan halkan ayaa lagu geliyay"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Ka yimid $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(mawduuc la’aan)"
+  },
+  "forgetToken": {
+    "message": "Ilow token-ka"
+  },
+  "reading": {
+    "message": "Fariinta waa la akhrinayaa…"
+  },
+  "titleLabel": {
+    "message": "Magaca shaqada"
+  },
+  "companyLabel": {
+    "message": "Shirkad"
+  },
+  "locationLabel": {
+    "message": "Meel"
+  },
+  "sending": {
+    "message": "Waa la dirayaa…"
+  },
+  "openReview": {
+    "message": "Fur dib u eegistiisa"
+  },
+  "openMessage": {
+    "message": "Fur fariinta"
+  },
+  "captureTitle": {
+    "message": "Qabo xayaysiis shaqo"
+  },
+  "close": {
+    "message": "Xir"
+  },
+  "searchListings": {
+    "message": "Raadi xayaysiisyadaada"
+  },
+  "suggested": {
+    "message": "La soo jeediyay"
+  },
+  "noListings": {
+    "message": "Xayaysiis ku habboon lama helin."
+  },
+  "fileIt": {
+    "message": "Ku dar"
+  },
+  "filing": {
+    "message": "Waa lagu darayaa…"
+  },
+  "filedInto": {
+    "message": "Waxaa lagu daray “$LISTING$”.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Raac Thunderbird"
+  }
+}

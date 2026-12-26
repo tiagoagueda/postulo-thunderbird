@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo i khou lenga u fhindula"
+  },
+  "waitingInPostulo": {
+    "message": "I khou lindela u sedzuluswa kha Postulo"
+  },
+  "nothingWaiting": {
+    "message": "A hu na tsho lindelaho u sedzuluswa."
+  },
+  "lastListed": {
+    "message": "Nga nḓila ye Postulo ya zwi sumbedza ngayo lwa u fhedzisela, nga $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Hu si na thendelo ya u swikelela Postulo yaṋu, a hu na tshine tsha nga rumelwa."
+  },
+  "instanceHint": {
+    "message": "Ḓiresi ine na i vula khayo. https, nga nnḓa ha musi i tshi shuma kha khomphyutha iyi."
+  },
+  "tokenPath": {
+    "message": "Nzudzanyo → Dzithoukheni dza API"
+  },
+  "tokenMissing": {
+    "message": "Nambatedzani thoukheni ye Postulo ya ni sumbedza yone."
+  },
+  "asking": {
+    "message": "I khou vhudzisa Postulo uri thoukheni iyi ndi ya nnyi…"
+  },
+  "addressRefused": {
+    "message": "Thendelo ya u swikelela ḓiresi iyo yo haniwa."
+  },
+  "tokenIs": {
+    "message": "Thoukheni “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Thoukheni “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Ni songo dzhenisa dzina ḽa mushumisi na phasiwede kha ḓiresi: a i nga ḓo ṱumana na luthihi, nahone phasiwede i ḓo sumbedzwa kha fasiṱere ḽiṱuku."
+  },
+  "enterAddress": {
+    "message": "Ṅwalani ḓiresi ya Postulo yaṋu."
+  },
+  "notAnAddress": {
+    "message": "Izwo a zwi vhonali sa ḓiresi ya webusaithi."
+  },
+  "httpsOnly": {
+    "message": "Shumisani https kha zwoṱhe zwi si ho kha khomphyutha yaṋu: thoukheni i tshimbila na khumbelo ya seva iṅwe na iṅwe."
+  },
+  "tokenRefused": {
+    "message": "Postulo a i ṱanganedzi thoukheni iyi. I ṱoleni kha $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Thoukheni iyi a yo ngo tendelwa u dzhia khungedzelo."
+  },
+  "tooMany": {
+    "message": "Ho dzhiiwa khungedzelo nnzhi nga maanḓa nga tshifhinga tshipfufhi. Lindelani minithi nthihi ni lingedze hafhu."
+  },
+  "notPostulo": {
+    "message": "Ḓiresi iyo yo fhindula, fhedzi hu si sa Postulo. Ṱolani ḓiresi, na siaṱari ḽiṅwe na ḽiṅwe ḽa u dzhena ḽi re phanḓa hayo."
+  },
+  "offlineLabel": {
+    "message": "Ita u nga Postulo a i swikelelei"
+  },
+  "offlineOn": {
+    "message": "Switshi ya u linga yo fungwa: a hu na tshine tsha rumelwa kha Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo i a fhindula"
+  },
+  "reviewHeading": {
+    "message": "I ṱoḓa u sedzuluswa"
+  },
+  "settings": {
+    "message": "Nzudzanyo"
+  },
+  "setUp": {
+    "message": "Dzudzanya"
+  },
+  "capture": {
+    "message": "Dzhia khungedzelo iyi"
+  },
+  "untitled": {
+    "message": "Khungedzelo i si na ṱhoho"
+  },
+  "optionsTitle": {
+    "message": "Nzudzanyo dza Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yaṋu"
+  },
+  "tokenLabel": {
+    "message": "Thoukheni ya API"
+  },
+  "save": {
+    "message": "Vhulunga"
+  },
+  "test": {
+    "message": "Linga"
+  },
+  "answered": {
+    "message": "Postulo yo fhindula $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Rumela uri i sedzuluswe"
+  },
+  "languageLabel": {
+    "message": "Luambo"
+  },
+  "extensionDescription": {
+    "message": "Postulo ya Thunderbird: khungedzelo dza mishumo dzi bvaho kha dziimeiḽi dzaṋu, dzi rumelwaho kha Postulo yaṋu uri dzi sedzuluswe."
+  },
+  "saved": {
+    "message": "Zwo vhulungwa. Thunderbird iyi yo ṱumanywa na $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "A i athu u ṱumanywa na Postulo."
+  },
+  "messageHeading": {
+    "message": "Mulaedza u re kha tshikirini"
+  },
+  "noMessage": {
+    "message": "A hu na mulaedza kha tshikirini. Vulani muthihi, ni kone u vula hezwi hafhu."
+  },
+  "savedNoPermission": {
+    "message": "Zwo vhulungwa, fhedzi Thunderbird yo hana thendelo ya u i swikelela; i tendeleni kha thendelo dza ekisithensheni."
+  },
+  "tokenHintScopes": {
+    "message": "I sikwa kha $PATH$ kha Postulo. U dzhia khungedzelo hu ṱoḓa $CAPTURES$; u vhulunga mulaedza kha ḓivhazwakale ya tshikhala hu ṱoḓa $BIND$. Swayani fhedzi ine na ṱoḓa uri ekisithensheni iyi i i shumise, hu si na zwiṅwe.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Thoukheni i vhulungwa i songo tsireledzwa nga enkripusheni kha phurofaiḽi iyi ya Thunderbird. Phasiwede khulwane ya Thunderbird a i i tsireledzi, nahone muthu muṅwe na muṅwe ane a nga vhala foḽodara ya phurofaiḽi a nga i shumisa u swika ni tshi i fhelisa kha $PATH$ kha Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "A i na mukano wa thendelo wa $CAPTURES$ kana wa $BIND$, ngauralo ekisithensheni iyi i nga si ite tshithu ngayo.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Thoukheni iyi i nga ita zwi fhiraho zwine ekisithensheni iyi ya zwi ṱoḓa ($EXTRA$). I vhulungwa i songo tsireledzwa nga enkripusheni kha phurofaiḽi iyi: sikani i re na mikano ya thendelo yo bulwaho afho nṱha fhedzi, ni fhelise iyi.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Thoukheni yo hangwiwa: a i tsha vhulungwa kha phurofaiḽi iyi ya Thunderbird. I kha ḓi shuma u swika ni tshi i fhelisa kha $PATH$ kha Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Vhuvhulungo ha Postulo kha Thunderbird ho ḓala. Lingedzani hafhu nga murahu ha u bvisa iṅwe data, kana ni thome Thunderbird hafhu."
+  },
+  "noAddress": {
+    "message": "Mulaedza uyu a u na ḽinki ya khungedzelo, ngauralo a hu na tshine tsha nga dzhiiwa: Postulo i ṱoḓa ḓiresi ya khungedzelo uri i i vhale."
+  },
+  "whichAddress": {
+    "message": "Ndi ḽinki ifhio ine ya vha ya khungedzelo?"
+  },
+  "companyGuessed": {
+    "message": "Yo wanwa kha murumeli: i lulamiseni arali i si mutholi."
+  },
+  "sendAddress": {
+    "message": "Rumela ḓiresi fhedzi"
+  },
+  "sendAddressHint": {
+    "message": "Musi hu na ḓiresi fhedzi, Postulo i ḓiwanela siaṱari nga yoṱhe: zwi a vhaliwa kha mukano waṋu wa khungedzelo dzine na nga dzhia, nahone zwi a kundelwa kha siaṱari ḽi ṱoḓaho uri ni dzhene."
+  },
+  "previewing": {
+    "message": "I khou vhudzisa Postulo uri i vhala mini kha mulaedza uyu…"
+  },
+  "capturedBefore": {
+    "message": "Postulo i no vha na khungedzelo iyi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Yo rumelwa uri i sedzuluswe: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: khungedzelo nthihi yo dzhiiwaho kha imeiḽi i khou lindela u sedzuluswa"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: khungedzelo dza $COUNT$ dzo dzhiiwaho kha dziimeiḽi dzi khou lindela u sedzuluswa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Engedza tshikhala u tshi bva mathomoni"
+  },
+  "severalMessages": {
+    "message": "Ho nangwa milaedza minzhi. Nangani muthihi: mulaedza muthihi ndi khungedzelo nthihi."
+  },
+  "capturesOfPosting": {
+    "message": "Khungedzelo iyi yo dzhiiwa lwa $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "U bva kha mulaedza \"$SUBJECT$\" wa $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Mulaedza uyo a u tsha vha kha Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Vhonani dzoṱhe dza $COUNT$ kha Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "A hu na mulaedza wa u dzhia hafha. Putedzani bathene ya u dzhia kha mulaedza."
+  },
+  "postuloUnreachable": {
+    "message": "Postulo a i swikelelei."
+  },
+  "offlineOff": {
+    "message": "Switshi ya u linga yo dzimwa."
+  },
+  "offlineHint": {
+    "message": "Ndi zwa u linga. Musi yo fungwa, a hu na tshine tsha vhudziswa Postulo nahone a hu na tshine tsha rumelwa khayo, nahone fhasi ha fasiṱere ḽiṱuku hu sumbedzwa boḓelo ḽa mutsheṱha."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird i khou shuma i si kha inthanethe: a hu na tshine tsha vhudziswa Postulo."
+  },
+  "tokenCanCapture": {
+    "message": "I nga dzhia khungedzelo."
+  },
+  "tokenCannotCapture": {
+    "message": "I nga si kone u dzhia khungedzelo: a i na mukano wa thendelo wa $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "I nga vhulunga mulaedza kha ḓivhazwakale ya tshikhala."
+  },
+  "tokenCannotFile": {
+    "message": "I nga si kone u vhulunga mulaedza kha ḓivhazwakale ya tshikhala: a i na mukano wa thendelo wa $SCOPE$, ngauralo fasiṱere ḽiṱuku a ḽi zwi ṋetshedzi.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Vhulunga mulaedza uyu kha tshikhala"
+  },
+  "subjectOnly": {
+    "message": "Rumela ṱhoho fhedzi"
+  },
+  "whatIsSent": {
+    "message": "Zwine zwa ḓo rumelwa"
+  },
+  "alreadyFiled": {
+    "message": "Mulaedza uyu wo vha u tshi no vha kha ḓivhazwakale ya \"$LISTING$\": a hu na tsho engedzwaho.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Luambo luṅwe na luṅwe nga nnḓa ha Luisimane ndi mvetamveto ine a hu athu u vha na muambi o i sedzulusaho. Zwi shuma henefho, hu si na Vhulunga. Ṱhalutshedzo i re kha mutevhe wa dziekisithensheni wa Thunderbird i dzula nga luambo lwa Thunderbird."
+  },
+  "filedHere": {
+    "message": "Mulaedza uyu wo vhulungwa hafha"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "U bva kha $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(a hu na ṱhoho)"
+  },
+  "forgetToken": {
+    "message": "Hangwa thoukheni"
+  },
+  "reading": {
+    "message": "I khou vhala mulaedza…"
+  },
+  "titleLabel": {
+    "message": "Ṱhoho"
+  },
+  "companyLabel": {
+    "message": "Khamphani"
+  },
+  "locationLabel": {
+    "message": "Fhethu"
+  },
+  "sending": {
+    "message": "I khou rumela…"
+  },
+  "openReview": {
+    "message": "Vula tsedzuluso yayo"
+  },
+  "openMessage": {
+    "message": "Vula mulaedza"
+  },
+  "captureTitle": {
+    "message": "Dzhia khungedzelo"
+  },
+  "close": {
+    "message": "Vala"
+  },
+  "searchListings": {
+    "message": "Ṱoḓa kha zwikhala zwaṋu"
+  },
+  "suggested": {
+    "message": "Tsho dzinginywaho"
+  },
+  "noListings": {
+    "message": "A hu na tshikhala tshi tshimbilelanaho nazwo."
+  },
+  "fileIt": {
+    "message": "Vhulunga henefho"
+  },
+  "filing": {
+    "message": "I khou vhulunga…"
+  },
+  "filedInto": {
+    "message": "Wo vhulungwa kha \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Tevhela Thunderbird"
+  }
+}

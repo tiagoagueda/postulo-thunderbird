@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo yi nonoka ku hlamula"
+  },
+  "waitingInPostulo": {
+    "message": "Xi yimele nkambisiso eka Postulo"
+  },
+  "nothingWaiting": {
+    "message": "A ku na lexi yimeleke nkambisiso."
+  },
+  "lastListed": {
+    "message": "Hilaha Postulo yi hetelelaka ku swi xaxameta hakona, hi $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Handle ka mpfumelelo wo fikelela Postulo ya wena, a ku na lexi nga rhumeriwaka."
+  },
+  "instanceHint": {
+    "message": "Adirese leyi u yi pfulaka eka yona. https, handle ka loko yi tirha eka muchini lowu."
+  },
+  "tokenPath": {
+    "message": "Malulamiselo → Tithokheni ta API"
+  },
+  "tokenMissing": {
+    "message": "Namarheta thokheni leyi Postulo yi ku kombeke yona."
+  },
+  "asking": {
+    "message": "Yi le ku vutiseni ka Postulo leswaku thokheni leyi i ya mani…"
+  },
+  "addressRefused": {
+    "message": "Mpfumelelo wo fikelela adirese yoleyo wu ariwile."
+  },
+  "tokenIs": {
+    "message": "Thokheni “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Thokheni “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "U nga ngheniseli vito ra mutirhisi na phasiwedi eka adirese: a yi nge hlangani na siku na rin'we, naswona phasiwedi yi ta kombisiwa eka popup."
+  },
+  "enterAddress": {
+    "message": "Thayipa adirese ya Postulo ya wena."
+  },
+  "notAnAddress": {
+    "message": "Sweswo a swi fani na adirese ya inthanete."
+  },
+  "httpsOnly": {
+    "message": "Tirhisa https eka hinkwaswo leswi nga riki eka muchini wa wena: thokheni yi famba na xikombelo xin'wana na xin'wana xa seva."
+  },
+  "tokenRefused": {
+    "message": "Postulo a yi amukeli thokheni leyi. Yi kambele eka $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Thokheni leyi a yi pfumeleriwi ku phasa."
+  },
+  "tooMany": {
+    "message": "Ku phasiwe swo tala ngopfu hi nkarhi wo koma. Yima minete yin'we kutani u ringeta nakambe."
+  },
+  "notPostulo": {
+    "message": "Adirese yoleyo yi hlamurile, kambe ku nga ri tanihi Postulo. Kambela adirese, na tluka rin'wana na rin'wana ro nghena leri nga emahlweni ka yona."
+  },
+  "offlineLabel": {
+    "message": "Tirha onge Postulo a yi fikeleleki"
+  },
+  "offlineOn": {
+    "message": "Swichi yo ringeta yi lumekiwile: a ku na lexi rhumeriwaka eka Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo ya hlamula"
+  },
+  "reviewHeading": {
+    "message": "Swi lava nkambisiso"
+  },
+  "settings": {
+    "message": "Malulamiselo"
+  },
+  "setUp": {
+    "message": "Endla malulamiselo"
+  },
+  "capture": {
+    "message": "Phasa xinavetiso lexi"
+  },
+  "untitled": {
+    "message": "Xinavetiso lexi nga riki na nhlokomhaka"
+  },
+  "optionsTitle": {
+    "message": "Malulamiselo ya Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo ya wena"
+  },
+  "tokenLabel": {
+    "message": "Thokheni ya API"
+  },
+  "save": {
+    "message": "Hlayisa"
+  },
+  "test": {
+    "message": "Ringeta"
+  },
+  "answered": {
+    "message": "Postulo yi hlamule hi $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Rhumela leswaku swi kambisisiwa"
+  },
+  "languageLabel": {
+    "message": "Ririmi"
+  },
+  "extensionDescription": {
+    "message": "Postulo ya Thunderbird: swinavetiso swa mintirho ku suka eka tiimeyili ta wena, leswi rhumeriwaka eka Postulo ya wena leswaku swi kambisisiwa."
+  },
+  "saved": {
+    "message": "Swi hlayisiwile. Thunderbird leyi yi hlanganisiwile na $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "A yi si hlanganisiwa na Postulo."
+  },
+  "messageHeading": {
+    "message": "Hungu leri nga eka xikirini"
+  },
+  "noMessage": {
+    "message": "A ku na hungu eka xikirini. Pfula rin'we, kutani u pfula leswi nakambe."
+  },
+  "savedNoPermission": {
+    "message": "Swi hlayisiwile, kambe Thunderbird yi arile mpfumelelo wo yi fikelela; yi pfumelele eka mimpfumelelo ya xindlandlamuxi."
+  },
+  "tokenHintScopes": {
+    "message": "Yi endliwa eka $PATH$ eka Postulo. Ku phasa xinavetiso ku lava $CAPTURES$; ku hlayisa hungu eka matimu ya xivandla ku lava $BIND$. Fungha ntsena leswi u lavaka leswaku xindlandlamuxi lexi xi swi tirhisa, ku nga ri swin'wana.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Thokheni yi hlayisiwa handle ka encryption eka phurofayili leyi ya Thunderbird. Phasiwedi leyikulu ya Thunderbird a yi yi sirheleli, naswona mani na mani loyi a nga hlayaka folda ya phurofayili a nga yi tirhisa ku fikela loko u yi herisa eka $PATH$ eka Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "A yi na mpimo wa mpfumelelo wa $CAPTURES$ hambi ku ri wa $BIND$, hikwalaho xindlandlamuxi lexi a xi nge endli nchumu hi yona.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Thokheni leyi yi nga endla swo tala ku tlula leswi xindlandlamuxi lexi xi swi lavaka ($EXTRA$). Yi hlayisiwa handle ka encryption eka phurofayili leyi: endla yin'wana leyi nga na mimpimo ya mpfumelelo leyi vuriweke laha henhla ntsena, kutani u herisa leyi.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Thokheni yi rivariwile: a ya ha hlayisiwi eka phurofayili leyi ya Thunderbird. Ya ha tirha ku fikela loko u yi herisa eka $PATH$ eka Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Vuhlayiselo bya Thunderbird bya Postulo byi tele. Ringeta nakambe endzhaku ko susa data yin'wana, kumbe u sungula Thunderbird hi vuntshwa."
+  },
+  "noAddress": {
+    "message": "Hungu leri a ri na linki yo ya eka xinavetiso, hikwalaho a ku na lexi nga phasiwaka: Postulo yi lava adirese ya xinavetiso leswaku yi xi hlaya."
+  },
+  "whichAddress": {
+    "message": "Hi yihi linki leyi nga xinavetiso?"
+  },
+  "companyGuessed": {
+    "message": "Yi tekiwe eka murhumeri: yi lulamise loko ku nga ri yena muthori."
+  },
+  "sendAddress": {
+    "message": "Rhumela adirese ntsena"
+  },
+  "sendAddressHint": {
+    "message": "Loko ku rhumeriwa adirese ntsena, Postulo yi teka tluka hi yoxe: swi hlayeriwa eka mpimo wa wena wo phasa, naswona swa tsandzeka eka tluka leri lavaka leswaku munhu a nghena."
+  },
+  "previewing": {
+    "message": "Yi le ku vutiseni ka Postulo leswaku yi hlaya yini eka hungu leri…"
+  },
+  "capturedBefore": {
+    "message": "Postulo se yi na xinavetiso lexi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Xi rhumeriwile ku ya kambisisiwa: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: xinavetiso 1 lexi phasiweke eka imeyili xi yimele nkambisiso"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: swinavetiso swa $COUNT$ leswi phasiweke eka tiimeyili swi yimele nkambisiso",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Engetela xivandla ku suka emasungulweni"
+  },
+  "severalMessages": {
+    "message": "Ku hlawuriwe mahungu yo tala. Hlawula rin'we: hungu rin'we i xinavetiso xin'we."
+  },
+  "capturesOfPosting": {
+    "message": "Xinavetiso lexi xi phasiwe minkarhi ya $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Ku suka eka hungu \"$SUBJECT$\" ra $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Hungu rero a ra ha ri kona eka Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Vona hinkwaswo swa $COUNT$ eka Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "A ku na hungu ro phasa laha. Tshikelela butoni yo phasa eka hungu."
+  },
+  "postuloUnreachable": {
+    "message": "Postulo a yi fikeleleki."
+  },
+  "offlineOff": {
+    "message": "Swichi yo ringeta yi timiwile."
+  },
+  "offlineHint": {
+    "message": "I yo ringeta. Loko yi ha lumekiwile, a ku na lexi vutisiwaka Postulo naswona a ku na lexi rhumeriwaka eka yona, kutani ehansi ka popup ku kombisiwa bodlhela ra mpunga."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird yi tirha handle ka inthanete: a ku na lexi vutisiwaka Postulo."
+  },
+  "tokenCanCapture": {
+    "message": "Yi nga phasa swinavetiso."
+  },
+  "tokenCannotCapture": {
+    "message": "A yi nge phasi swinavetiso: a yi na mpimo wa mpfumelelo wa $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Yi nga hlayisa hungu eka matimu ya xivandla."
+  },
+  "tokenCannotFile": {
+    "message": "A yi nge hlayisi hungu eka matimu ya xivandla: a yi na mpimo wa mpfumelelo wa $SCOPE$, hikwalaho popup a yi swi nyiki.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Hlayisa hungu leri eka xivandla"
+  },
+  "subjectOnly": {
+    "message": "Rhumela nhlokomhaka ntsena"
+  },
+  "whatIsSent": {
+    "message": "Leswi nga ta rhumeriwa"
+  },
+  "alreadyFiled": {
+    "message": "Hungu leri a ri se ri ri eka matimu ya \"$LISTING$\": a ku na lexi engeteriweke.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Ririmi rin'wana na rin'wana handle ka Xinghezi i mpfampfarhuto lowu wu nga si kambisisiwaka hi munhu loyi a ri vulavulaka. Swi tirha hi ku hatlisa, handle ko tshikelela Hlayisa. Nhlamuselo leyi nga eka nxaxamelo wa Thunderbird wa swindlandlamuxi yi tshama yi ri hi ririmi ra Thunderbird."
+  },
+  "filedHere": {
+    "message": "Hungu leri ri hlayisiwe laha"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Ku suka eka $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(a ku na nhlokomhaka)"
+  },
+  "forgetToken": {
+    "message": "Rivala thokheni"
+  },
+  "reading": {
+    "message": "Yi le ku hlayeni ka hungu…"
+  },
+  "titleLabel": {
+    "message": "Nhlokomhaka"
+  },
+  "companyLabel": {
+    "message": "Khamphani"
+  },
+  "locationLabel": {
+    "message": "Ndhawu"
+  },
+  "sending": {
+    "message": "Yi le ku rhumeleni…"
+  },
+  "openReview": {
+    "message": "Pfula nkambisiso wa xona"
+  },
+  "openMessage": {
+    "message": "Pfula hungu"
+  },
+  "captureTitle": {
+    "message": "Phasa xinavetiso"
+  },
+  "close": {
+    "message": "Pfala"
+  },
+  "searchListings": {
+    "message": "Lava eka swivandla swa wena"
+  },
+  "suggested": {
+    "message": "Xi ringanyetiwile"
+  },
+  "noListings": {
+    "message": "A ku na xivandla lexi fambelanaka."
+  },
+  "fileIt": {
+    "message": "Hlayisa kwalaho"
+  },
+  "filing": {
+    "message": "Yi le ku hlayiseni…"
+  },
+  "filedInto": {
+    "message": "Ri hlayisiwe eka \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Landzela ririmi ra Thunderbird"
+  }
+}

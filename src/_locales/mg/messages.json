@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Miadana mamaly i Postulo"
+  },
+  "waitingInPostulo": {
+    "message": "Miandry hojerena ao amin'ny Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Tsy misy miandry hojerena."
+  },
+  "lastListed": {
+    "message": "Araka ny lisitra farany nomen'i Postulo, tamin'ny $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Raha tsy misy fahazoan-dalana hahatratra ny Postulo anao, tsy misy azo alefa."
+  },
+  "instanceHint": {
+    "message": "Ny adiresy anokafanao azy. https, raha tsy mandeha amin'ity milina ity izy."
+  },
+  "tokenPath": {
+    "message": "Fikirana → Token API"
+  },
+  "tokenMissing": {
+    "message": "Apetaho ny token nasehon'i Postulo anao."
+  },
+  "asking": {
+    "message": "Manontany an'i Postulo hoe an'iza ity token ity…"
+  },
+  "addressRefused": {
+    "message": "Nolavina ny fahazoan-dalana hahatratra io adiresy io."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” ho an'ny $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” ho an'ny $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Aza ampidirina ao amin'ny adiresy ny anaran'ny mpisera sy ny tenimiafina: tsy hifandray mihitsy izy, ary haseho ao amin'ny varavarankely kely ny tenimiafina."
+  },
+  "enterAddress": {
+    "message": "Ampidiro ny adiresin'ny Postulo anao."
+  },
+  "notAnAddress": {
+    "message": "Toa tsy adiresy an-tranonkala io."
+  },
+  "httpsOnly": {
+    "message": "Ampiasao ny https ho an'izay rehetra tsy ao amin'ny milinao manokana: miaraka amin'ny fangatahana tsirairay ny token."
+  },
+  "tokenRefused": {
+    "message": "Tsy ekein'i Postulo ity token ity. Hamarino ao amin'ny $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Tsy avela hisambotra ity token ity."
+  },
+  "tooMany": {
+    "message": "Voasambotra betsaka loatra tao anatin'ny fotoana fohy. Miandrasa iray minitra dia andramo indray."
+  },
+  "notPostulo": {
+    "message": "Namaly io adiresy io, saingy tsy toy ny Postulo. Hamarino ny adiresy, sy izay pejy fidirana mety eo alohany."
+  },
+  "offlineLabel": {
+    "message": "Manao ho toy ny tsy tratra i Postulo"
+  },
+  "offlineOn": {
+    "message": "Mandeha ny bokotra fitsapana: tsy misy alefa any amin'ny Postulo."
+  },
+  "footerOnline": {
+    "message": "Mamaly i Postulo"
+  },
+  "reviewHeading": {
+    "message": "Mila jerena"
+  },
+  "settings": {
+    "message": "Fikirana"
+  },
+  "setUp": {
+    "message": "Handamina azy"
+  },
+  "capture": {
+    "message": "Hisambotra ity filazana asa ity"
+  },
+  "untitled": {
+    "message": "Filazana asa tsy misy lohateny"
+  },
+  "optionsTitle": {
+    "message": "Fikirana Postulo"
+  },
+  "instanceLabel": {
+    "message": "Ny Postulo anao"
+  },
+  "tokenLabel": {
+    "message": "Token API"
+  },
+  "save": {
+    "message": "Hitahiry"
+  },
+  "test": {
+    "message": "Hanandrana"
+  },
+  "answered": {
+    "message": "Namaly $STATUS$ i Postulo.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Handefa hojerena"
+  },
+  "languageLabel": {
+    "message": "Fiteny"
+  },
+  "extensionDescription": {
+    "message": "Postulo ho an'ny Thunderbird: filazana asa avy amin'ny mailakao, alefa any amin'ny Postulo anao mba hojerena."
+  },
+  "saved": {
+    "message": "Voatahiry. Mifandray amin'ny $HOST$ ity Thunderbird ity.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Mbola tsy mifandray amin'ny Postulo."
+  },
+  "messageHeading": {
+    "message": "Ny hafatra eo amin'ny efijery"
+  },
+  "noMessage": {
+    "message": "Tsy misy hafatra eo amin'ny efijery. Sokafy ny iray, avy eo sokafy indray ity."
+  },
+  "savedNoPermission": {
+    "message": "Voatahiry, saingy nandà ny fahazoan-dalana hahatratra azy ny Thunderbird; avelao izany ao amin'ny fahazoan-dalan'ny fanitarana."
+  },
+  "tokenHintScopes": {
+    "message": "Natao tao amin'ny $PATH$ ao amin'ny Postulo. Mila $CAPTURES$ ny fisamborana filazana asa; mila $BIND$ ny fametrahana hafatra ao amin'ny tantaran'ny filazana asa iray. Marihio ireo tianao hampiasain'ity fanitarana ity ihany, fa tsy misy hafa.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Tehirizina tsy voaafina ao amin'ity mombamomba Thunderbird ity ny token. Tsy arovan'ny tenimiafina lehiben'ny Thunderbird izy, ary izay rehetra afaka mamaky ny lahatahirin'ny mombamomba dia afaka mampiasa azy mandra-panesoranao azy ao amin'ny $PATH$ ao amin'ny Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Tsy manana na ny faritra fahazoan-dalana $CAPTURES$ na ny faritra fahazoan-dalana $BIND$ izy, ka tsy afaka manao na inona na inona aminy ity fanitarana ity.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Afaka manao mihoatra noho izay ilain'ity fanitarana ity ity token ity ($EXTRA$). Tehirizina tsy voaafina ao amin'ity mombamomba ity izy: manaova iray manana ireo faritra fahazoan-dalana voalaza etsy ambony ihany, ary esory ity iray ity.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Hadino ny token: tsy tehirizina ao amin'ity mombamomba Thunderbird ity intsony izy. Mbola mandeha ihany izy mandra-panesoranao azy ao amin'ny $PATH$ ao amin'ny Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Feno ny toerana fitehirizan'ny Thunderbird ho an'ny Postulo. Andramo indray rehefa avy nanala angona sasany, na avereno alefa ny Thunderbird."
+  },
+  "noAddress": {
+    "message": "Tsy misy rohy mankany amin'ny filazana asa ity hafatra ity, ka tsy misy azo samborina: mila ny adiresin'ny filazana asa i Postulo mba hamakiana azy."
+  },
+  "whichAddress": {
+    "message": "Iza amin'ireo rohy no filazana asa?"
+  },
+  "companyGuessed": {
+    "message": "Nalaina avy amin'ny mpandefa: ahitsio raha tsy ny mpampiasa izy."
+  },
+  "sendAddress": {
+    "message": "Handefa ny adiresy fotsiny"
+  },
+  "sendAddressHint": {
+    "message": "Raha ny adiresy fotsiny, i Postulo mihitsy no maka ny pejy: isaina ao amin'ny fetran'ny voasambotra azonao atao izany, ary tsy mahomby ho an'ny pejy mila fidirana."
+  },
+  "previewing": {
+    "message": "Manontany an'i Postulo izay vakiny ao amin'ity hafatra ity…"
+  },
+  "capturedBefore": {
+    "message": "Efa manana ity filazana asa ity i Postulo: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Nalefa hojerena: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: filazana asa 1 nosamborina avy amin'ny mailaka no miandry hojerena"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: filazana asa $COUNT$ nosamborina avy amin'ny mailaka no miandry hojerena",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Hanampy filazana asa vaovao tanteraka"
+  },
+  "severalMessages": {
+    "message": "Hafatra maromaro no voafidy. Fidio ny iray: hafatra iray dia filazana asa iray."
+  },
+  "capturesOfPosting": {
+    "message": "Voasambotra $COUNT$ avy amin'ity filazana asa ity",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Avy amin'ny hafatra “$SUBJECT$” nalefan'i $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Tsy ao amin'ny Thunderbird intsony io hafatra io."
+  },
+  "seeAllCaptures": {
+    "message": "Hijery izy $COUNT$ rehetra ao amin'ny Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Tsy misy hafatra azo samborina eto. Tsindrio ny bokotra fisamborana eo amin'ny hafatra iray."
+  },
+  "postuloUnreachable": {
+    "message": "Tsy tratra i Postulo."
+  },
+  "offlineOff": {
+    "message": "Tsy mandeha ny bokotra fitsapana."
+  },
+  "offlineHint": {
+    "message": "Ho an'ny fitsapana. Raha mandeha ity, tsy misy anontaniana an'i Postulo ary tsy misy alefa aminy, ary mampiseho tavoahangy volondavenona ny fototry ny varavarankely kely."
+  },
+  "thunderbirdOffline": {
+    "message": "Miasa tsy misy tambajotra ny Thunderbird: tsy misy anontaniana an'i Postulo."
+  },
+  "tokenCanCapture": {
+    "message": "Afaka misambotra filazana asa izy."
+  },
+  "tokenCannotCapture": {
+    "message": "Tsy afaka misambotra filazana asa izy: tsy manana ny faritra fahazoan-dalana $SCOPE$ izy.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Afaka mametraka hafatra ao amin'ny tantaran'ny filazana asa iray izy."
+  },
+  "tokenCannotFile": {
+    "message": "Tsy afaka mametraka hafatra ao amin'ny tantaran'ny filazana asa iray izy: tsy manana ny faritra fahazoan-dalana $SCOPE$ izy, ka tsy atolotry ny varavarankely kely izany.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Hametraka ity hafatra ity ao amin'ny filazana asa iray"
+  },
+  "subjectOnly": {
+    "message": "Handefa ny lohahevitra fotsiny"
+  },
+  "whatIsSent": {
+    "message": "Izay halefa"
+  },
+  "alreadyFiled": {
+    "message": "Efa tao amin'ny tantaran'ny “$LISTING$” ity hafatra ity: tsy nisy nampiana.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Volavolany tsy mbola nojeren'ny mpiteny ny fiteny rehetra ankoatra ny anglisy. Mihatra avy hatrany, tsy mila Hitahiry. Mijanona amin'ny fitenin'ny Thunderbird ny famaritana ao amin'ny lisitry ny fanitarana ao amin'ny Thunderbird."
+  },
+  "filedHere": {
+    "message": "Napetraka eto ity hafatra ity"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Avy amin'i $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(tsy misy lohahevitra)"
+  },
+  "forgetToken": {
+    "message": "Hanadino ny token"
+  },
+  "reading": {
+    "message": "Mamaky ny hafatra…"
+  },
+  "titleLabel": {
+    "message": "Lohateny"
+  },
+  "companyLabel": {
+    "message": "Orinasa"
+  },
+  "locationLabel": {
+    "message": "Toerana"
+  },
+  "sending": {
+    "message": "Mandefa…"
+  },
+  "openReview": {
+    "message": "Hanokatra ny fijerena azy"
+  },
+  "openMessage": {
+    "message": "Hanokatra ny hafatra"
+  },
+  "captureTitle": {
+    "message": "Hisambotra filazana asa"
+  },
+  "close": {
+    "message": "Hanidy"
+  },
+  "searchListings": {
+    "message": "Hikaroka ao amin'ny filazana asanao"
+  },
+  "suggested": {
+    "message": "Natolotra"
+  },
+  "noListings": {
+    "message": "Tsy misy filazana asa mifanaraka."
+  },
+  "fileIt": {
+    "message": "Hanasokajy azy"
+  },
+  "filing": {
+    "message": "Manasokajy…"
+  },
+  "filedInto": {
+    "message": "Voasokajy ao amin'ny \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Hanaraka ny Thunderbird"
+  }
+}

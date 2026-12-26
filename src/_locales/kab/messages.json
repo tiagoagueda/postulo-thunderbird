@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo yettɛeṭṭil i wakken ad d-yerr"
+  },
+  "waitingInPostulo": {
+    "message": "Yettraǧu asenqed deg Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Ulac acemma yettraǧun asenqed."
+  },
+  "lastListed": {
+    "message": "Akken i ten-id-yebder Postulo tikkelt taneggarut, ass n $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "War tasiregt n unekcum ɣer Postulo-inek·inem, ulac acemma i izemren ad yettwazen."
+  },
+  "instanceHint": {
+    "message": "Tansa seg i t-tettaldayeḍ. https, ala ma iteddu deg yibenk-agi."
+  },
+  "tokenPath": {
+    "message": "Iɣewwaren → Ijuṭa API"
+  },
+  "tokenMissing": {
+    "message": "Senṭeḍ ajuṭu i ak·am-d-yesken Postulo."
+  },
+  "asking": {
+    "message": "Asteqsi n Postulo anwa-t ujuṭu-agi…"
+  },
+  "addressRefused": {
+    "message": "Tasiregt n unekcum ɣer tansa-agi tettwagi."
+  },
+  "tokenIs": {
+    "message": "Ajuṭu “$NAME$” i $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Ajuṭu “$NAME$” i $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Ur ttarra ara isem n useqdac d wawal uffir deg tansa: werǧin ad teqqen, yerna awal uffir ad d-yettban deg usfaylu udhim."
+  },
+  "enterAddress": {
+    "message": "Sekcem tansa n Postulo-inek·inem."
+  },
+  "notAnAddress": {
+    "message": "Aya ur yettban ara d tansa n web."
+  },
+  "httpsOnly": {
+    "message": "Seqdec https i wayen akk ur nelli ara deg yibenk-ik·im: ajuṭu yettwazen d yal tuttra."
+  },
+  "tokenRefused": {
+    "message": "Postulo ur iqebbel ara ajuṭu-agi. Senqed-it deg $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Ajuṭu-agi ur yesɛi ara tasiregt n tuṭṭfa."
+  },
+  "tooMany": {
+    "message": "Aṭas n tuṭṭfiwin deg kra n wakud. Rǧu yiwet n tesdat, tɛerḍeḍ tikkelt-nniḍen."
+  },
+  "notPostulo": {
+    "message": "Tansa-agi terra-d, maca mačči am Postulo. Senqed tansa, akked usebter n unekcum i izemren ad yili sdat-s."
+  },
+  "offlineLabel": {
+    "message": "Eg am akken ulamek anekcum ɣer Postulo"
+  },
+  "offlineOn": {
+    "message": "Taqeffalt n usekyed termed: ulac acemma i yettwaznen i Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo yettarra-d"
+  },
+  "reviewHeading": {
+    "message": "Yesra asenqed"
+  },
+  "settings": {
+    "message": "Iɣewwaren"
+  },
+  "setUp": {
+    "message": "Swel-it"
+  },
+  "capture": {
+    "message": "Ṭṭef adellel-agi"
+  },
+  "untitled": {
+    "message": "Adellel war azwel"
+  },
+  "optionsTitle": {
+    "message": "Iɣewwaren n Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo-inek·inem"
+  },
+  "tokenLabel": {
+    "message": "Ajuṭu API"
+  },
+  "save": {
+    "message": "Sekles"
+  },
+  "test": {
+    "message": "Sekyed"
+  },
+  "answered": {
+    "message": "Postulo yerra-d s $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Azen i usenqed"
+  },
+  "languageLabel": {
+    "message": "Tutlayt"
+  },
+  "extensionDescription": {
+    "message": "Postulo i Thunderbird: idellilen n uxeddim seg yimaylen-ik·im, ttwaznen ɣer Postulo-inek·inem i usenqed."
+  },
+  "saved": {
+    "message": "Yettwasekles. Thunderbird-agi yeqqen ɣer $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Mazal ur yeqqin ɣer Postulo."
+  },
+  "messageHeading": {
+    "message": "Izen yellan ɣef ugdil"
+  },
+  "noMessage": {
+    "message": "Ulac izen ɣef ugdil. Ldi yiwen, sakin ldi aya tikkelt-nniḍen."
+  },
+  "savedNoPermission": {
+    "message": "Yettwasekles, maca Thunderbird yugi tasiregt n unekcum ɣur-s; sireg-it deg tsirag n usiɣzef."
+  },
+  "tokenHintScopes": {
+    "message": "Yettwasnulfa deg $PATH$ deg Postulo. Tuṭṭfa n udellel tesra $CAPTURES$; asekles n yizen deg umezray n tegnit yesra $BIND$. Creḍ kan tid i tebɣiḍ ad tent-yesseqdec usiɣzef-agi, wala tiyaḍ.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Ajuṭu yettwaḥraz war awgelhen deg umaɣnu-agi n Thunderbird. Awal uffir agejdan n Thunderbird ur t-yettḥuddu ara, yerna win i izemren ad yeɣeṛ akaram n umaɣnu yezmer ad t-yesseqdec alamma tḥwiḍ-t deg $PATH$ deg Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Ur yesɛi la tilisa n tsirag $CAPTURES$ la tilisa n tsirag $BIND$, ihi asiɣzef-agi ur yezmir ad yexdem acemma yis-s.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Ajuṭu-agi yezmer ad yexdem ugar n wayen yesra usiɣzef-agi ($EXTRA$). Yettwaḥraz war awgelhen deg umaɣnu-agi: snulfu-d yiwen s tlisa n tsirag kan i d-yettwabedren ufella, tḥwiḍ wagi.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Ajuṭu yettwattu: ur yettwaḥraz ara tura deg umaɣnu-agi n Thunderbird. Mazal-it iteddu alamma tḥwiḍ-t deg $PATH$ deg Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Asarag n Postulo deg Thunderbird yeččur. Kkes kra n yisefka, tɛerḍeḍ tikkelt-nniḍen, neɣ ales asenker n Thunderbird."
+  },
+  "noAddress": {
+    "message": "Ulac deg yizen-agi aseɣwen ɣer udellel, ihi ulac d acu ara yettwaṭṭfen: Postulo yesra tansa n udellel i wakken ad t-yeɣeṛ."
+  },
+  "whichAddress": {
+    "message": "Anwa aseɣwen i d adellel?"
+  },
+  "companyGuessed": {
+    "message": "Tettwaddem-d seg win i t-id-yuznen: seɣti-tt ma mačči d bab n uxeddim."
+  },
+  "sendAddress": {
+    "message": "Azen tansa kan"
+  },
+  "sendAddressHint": {
+    "message": "S tansa kan, d Postulo s timmad-is ara d-yawin asebter: yettwaḥsab deg tlast n tuṭṭfiwin-ik·im, yerna yettecceḍ ma yella usebter deffir n unekcum."
+  },
+  "previewing": {
+    "message": "Asteqsi n Postulo d acu i yeqqaṛ deg yizen-agi…"
+  },
+  "capturedBefore": {
+    "message": "Postulo yesɛa yakan adellel-agi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Yettwazen i usenqed: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: 1 n udellel yettwaṭṭfen seg yimaylen yettraǧu asenqed"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: $COUNT$ n yidellilen yettwaṭṭfen seg yimaylen ttraǧun asenqed",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Rnu tagnit seg ilem"
+  },
+  "severalMessages": {
+    "message": "Ttwafernen aṭas n yiznan. Fren yiwen: yiwen n yizen d yiwen n udellel."
+  },
+  "capturesOfPosting": {
+    "message": "$COUNT$ n tuṭṭfiwin n udellel-agi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Seg yizen \"$SUBJECT$\" sɣur $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Izen-nni ulac-it tura deg Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Wali-ten akk ($COUNT$) deg Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Ulac dagi izen ara yettwaṭṭfen. Sit ɣef tqeffalt n tuṭṭfa deg yizen."
+  },
+  "postuloUnreachable": {
+    "message": "Ulamek anekcum ɣer Postulo."
+  },
+  "offlineOff": {
+    "message": "Taqeffalt n usekyed tensa."
+  },
+  "offlineHint": {
+    "message": "I usekyed. Skud yermed waya, ulac acemma ara yettwasutren i Postulo, ulac acemma ara as-yettwaznen, yerna aḍar n usfaylu udhim yeskanay-d taqreɛet taɣiɣdit."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird iteddu war tuqqna: ulac acemma i yettwasutren i Postulo."
+  },
+  "tokenCanCapture": {
+    "message": "Yezmer ad yeṭṭef idellilen."
+  },
+  "tokenCannotCapture": {
+    "message": "Ur yezmir ara ad yeṭṭef idellilen: xuṣṣent-as tlisa n tsirag $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Yezmer ad yessekles izen deg umezray n tegnit."
+  },
+  "tokenCannotFile": {
+    "message": "Ur yezmir ara ad yessekles izen deg umezray n tegnit: xuṣṣent-as tlisa n tsirag $SCOPE$, ihi asfaylu udhim ur t-id-yettsumur ara.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Sekles izen-agi deg tegnit"
+  },
+  "subjectOnly": {
+    "message": "Azen asentel kan"
+  },
+  "whatIsSent": {
+    "message": "Ayen ara yettwaznen"
+  },
+  "alreadyFiled": {
+    "message": "Izen-agi yella yakan deg umezray n \"$LISTING$\": ulac acemma yettwarnan.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Yal tutlayt ala Taglizit d arewway i mazal ur yettwasenqed sɣur win i tt-yettmeslayen. Yettwasnas imir-nni, war Sekles. Aglam deg tebdart n yisiɣzaf n Thunderbird yettɣima s tutlayt n Thunderbird."
+  },
+  "filedHere": {
+    "message": "Izen-agi yettwasekles dagi"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Sɣur $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(ulac asentel)"
+  },
+  "forgetToken": {
+    "message": "Ttu ajuṭu"
+  },
+  "reading": {
+    "message": "Taɣuri n yizen…"
+  },
+  "titleLabel": {
+    "message": "Azwel"
+  },
+  "companyLabel": {
+    "message": "Takebbanit"
+  },
+  "locationLabel": {
+    "message": "Amḍiq"
+  },
+  "sending": {
+    "message": "Tuzzna…"
+  },
+  "openReview": {
+    "message": "Ldi asenqed-is"
+  },
+  "openMessage": {
+    "message": "Ldi izen"
+  },
+  "captureTitle": {
+    "message": "Ṭṭef adellel"
+  },
+  "close": {
+    "message": "Mdel"
+  },
+  "searchListings": {
+    "message": "Nadi deg tegnatin-ik·im"
+  },
+  "suggested": {
+    "message": "Tettwasumer"
+  },
+  "noListings": {
+    "message": "Ulac tagnit yemṣadan."
+  },
+  "fileIt": {
+    "message": "Rnu-t ɣer tegnit"
+  },
+  "filing": {
+    "message": "Timerna…"
+  },
+  "filedInto": {
+    "message": "Yettwarna ɣer \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Ḍfer Thunderbird"
+  }
+}

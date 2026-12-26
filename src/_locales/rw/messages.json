@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo iratinda gusubiza"
+  },
+  "waitingInPostulo": {
+    "message": "Bitegereje gusuzumwa muri Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Nta gitegereje gusuzumwa."
+  },
+  "lastListed": {
+    "message": "Uko Postulo yabigaragaje bwa nyuma, ku wa $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Hatari uruhushya rwo kugera kuri Postulo yawe, nta gishobora koherezwa."
+  },
+  "instanceHint": {
+    "message": "Aderesi uyifunguriraho. Ni https, keretse ikorera kuri iyi mashini."
+  },
+  "tokenPath": {
+    "message": "Igenamiterere → Tokeni za API"
+  },
+  "tokenMissing": {
+    "message": "Omeka tokeni Postulo yakweretse."
+  },
+  "asking": {
+    "message": "Birimo kubaza Postulo nyiri iyi tokeni…"
+  },
+  "addressRefused": {
+    "message": "Uruhushya rwo kugera kuri iyo aderesi rwanzwe."
+  },
+  "tokenIs": {
+    "message": "Tokeni “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Tokeni “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Ntushyire izina ukoresha n’ijambobanga muri aderesi: ntiyahuza na rimwe, kandi ijambobanga ryagaragara mu kadirishya."
+  },
+  "enterAddress": {
+    "message": "Andika aderesi ya Postulo yawe."
+  },
+  "notAnAddress": {
+    "message": "Ibyo ntibisa na aderesi yo ku rubuga."
+  },
+  "httpsOnly": {
+    "message": "Koresha https ku kintu cyose kitari ku mashini yawe bwite: tokeni ijyana na buri cyifuzo."
+  },
+  "tokenRefused": {
+    "message": "Postulo ntiyemera iyi tokeni. Yigenzurire muri $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Iyi tokeni ntiyemerewe gufata amatangazo."
+  },
+  "tooMany": {
+    "message": "Hafashwe ibintu byinshi cyane mu gihe gito. Tegereza umunota umwe wongere ugerageze."
+  },
+  "notPostulo": {
+    "message": "Iyo aderesi yasubije, ariko si nka Postulo. Genzura aderesi, n’ipaji yo kwinjira yaba iyiri imbere."
+  },
+  "offlineLabel": {
+    "message": "Kora nk’aho Postulo idashobora kugerwaho"
+  },
+  "offlineOn": {
+    "message": "Buto y’igerageza irakora: nta cyoherezwa muri Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo irasubiza"
+  },
+  "reviewHeading": {
+    "message": "Bikeneye gusuzumwa"
+  },
+  "settings": {
+    "message": "Igenamiterere"
+  },
+  "setUp": {
+    "message": "Tegura"
+  },
+  "capture": {
+    "message": "Fata iri tangazo"
+  },
+  "untitled": {
+    "message": "Itangazo ridafite umutwe"
+  },
+  "optionsTitle": {
+    "message": "Igenamiterere rya Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yawe"
+  },
+  "tokenLabel": {
+    "message": "Tokeni ya API"
+  },
+  "save": {
+    "message": "Bika"
+  },
+  "test": {
+    "message": "Gerageza"
+  },
+  "answered": {
+    "message": "Postulo yashubije $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Ohereza ngo bisuzumwe"
+  },
+  "languageLabel": {
+    "message": "Ururimi"
+  },
+  "extensionDescription": {
+    "message": "Postulo ya Thunderbird: amatangazo y’akazi yo muri imeyili zawe, yoherezwa muri Postulo yawe bwite kugira ngo asuzumwe."
+  },
+  "saved": {
+    "message": "Byabitswe. Iyi Thunderbird yahujwe na $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Ntirahuzwa na Postulo."
+  },
+  "messageHeading": {
+    "message": "Ubutumwa buri kuri mugaragaza"
+  },
+  "noMessage": {
+    "message": "Nta butumwa buri kuri mugaragaza. Fungura bumwe, hanyuma wongere ufungure ibi."
+  },
+  "savedNoPermission": {
+    "message": "Byabitswe, ariko Thunderbird yanze uruhushya rwo kuyigeraho; rwemere mu mpushya z’inyongera."
+  },
+  "tokenHintScopes": {
+    "message": "Ikorerwa muri $PATH$ muri Postulo. Gufata itangazo bikenera $CAPTURES$; gushyira ubutumwa mu mateka y’itangazo bikenera $BIND$. Shyira akamenyetso gusa ku zo ushaka ko iyi nyongera ikoresha, nta kindi.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Tokeni ibikwa itahishwe mu ibanga muri uyu mwirondoro wa Thunderbird. Ijambobanga ry’ibanze rya Thunderbird ntiriyirinda, kandi umuntu wese ushobora gusoma ububiko bwa dosiye bw’uwo mwirondoro ashobora kuyikoresha kugeza uyitesheje agaciro muri $PATH$ muri Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Nta ruhushya rwa $CAPTURES$ cyangwa urwa $BIND$ ifite, bityo iyi nyongera nta cyo ishobora kuyikoresha.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Iyi tokeni ishobora gukora ibirenze ibyo iyi nyongera ikeneye ($EXTRA$). Ibikwa itahishwe mu ibanga muri uyu mwirondoro: kora indi ifite impushya zavuzwe hejuru gusa, maze iyi uyiteshe agaciro.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Tokeni yibagiranye: ntikibitswe muri uyu mwirondoro wa Thunderbird. Iracyakora kugeza uyitesheje agaciro muri $PATH$ muri Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Umwanya Thunderbird igenera Postulo wuzuye. Ongera ugerageze umaze gukuraho amakuru amwe, cyangwa wongere utangize Thunderbird."
+  },
+  "noAddress": {
+    "message": "Ubu butumwa nta huza rijya ku itangazo bufite, bityo nta cyo gufata gihari: Postulo ikeneye aderesi y’itangazo kugira ngo irisome."
+  },
+  "whichAddress": {
+    "message": "Ni irihe huza ry’itangazo?"
+  },
+  "companyGuessed": {
+    "message": "Byavanywe ku wohereje: bikosore niba atari we mukoresha."
+  },
+  "sendAddress": {
+    "message": "Ohereza aderesi yonyine"
+  },
+  "sendAddressHint": {
+    "message": "Kohereza aderesi yonyine bituma Postulo yizanira ipaji ubwayo: bibarwa mu mubare w’ibyo wemerewe gufata, kandi ntibikunda ku ipaji isaba kwinjira."
+  },
+  "previewing": {
+    "message": "Birimo kubaza Postulo ibyo isoma muri ubu butumwa…"
+  },
+  "capturedBefore": {
+    "message": "Postulo isanzwe ifite iri tangazo: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Byoherejwe gusuzumwa: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: itangazo 1 ryafashwe muri imeyili ritegereje gusuzumwa"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: amatangazo $COUNT$ yafashwe muri imeyili ategereje gusuzumwa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Ongeraho itangazo uhereye ku busa"
+  },
+  "severalMessages": {
+    "message": "Hahiswemo ubutumwa bwinshi. Hitamo bumwe: ubutumwa bumwe ni itangazo rimwe."
+  },
+  "capturesOfPosting": {
+    "message": "Ibyafashwe $COUNT$ by’iri tangazo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Bivuye mu butumwa “$SUBJECT$” bwa $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Ubwo butumwa ntibukiri muri Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Reba byose uko ari $COUNT$ muri Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Nta butumwa bwo gufata buhari hano. Kanda buto yo gufata uri ku butumwa."
+  },
+  "postuloUnreachable": {
+    "message": "Postulo ntishobora kugerwaho."
+  },
+  "offlineOff": {
+    "message": "Buto y’igerageza irazimye."
+  },
+  "offlineHint": {
+    "message": "Bigenewe igerageza. Igihe ibi byaka, nta cyo Postulo ibazwa kandi nta cyo yohererezwa, kandi hasi mu kadirishya hagaragara agacupa k’ikijuju."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird irimo gukora idahujwe na interineti: nta cyo Postulo ibazwa."
+  },
+  "tokenCanCapture": {
+    "message": "Ishobora gufata amatangazo."
+  },
+  "tokenCannotCapture": {
+    "message": "Ntishobora gufata amatangazo: nta ruhushya rwa $SCOPE$ ifite.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Ishobora gushyira ubutumwa mu mateka y’itangazo."
+  },
+  "tokenCannotFile": {
+    "message": "Ntishobora gushyira ubutumwa mu mateka y’itangazo: nta ruhushya rwa $SCOPE$ ifite, bityo akadirishya ntikabitanga.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Shyira ubu butumwa mu itangazo"
+  },
+  "subjectOnly": {
+    "message": "Ohereza insanganyamatsiko yonyine"
+  },
+  "whatIsSent": {
+    "message": "Ibizoherezwa"
+  },
+  "alreadyFiled": {
+    "message": "Ubu butumwa bwari busanzwe buri mu mateka y’itangazo “$LISTING$”: nta cyongeweho.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Buri rurimi uretse Icyongereza ni imbanzirizamushinga itarasuzumwa n’umuntu uruvuga. Bihita bikurikizwa, bitabaye ngombwa gukanda Bika. Ibisobanuro biri ku rutonde rw’inyongera za Thunderbird biguma mu rurimi rwa Thunderbird."
+  },
+  "filedHere": {
+    "message": "Ubu butumwa bwashyizwe hano"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Bivuye kuri $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(nta nsanganyamatsiko)"
+  },
+  "forgetToken": {
+    "message": "Ibagirwa tokeni"
+  },
+  "reading": {
+    "message": "Ubutumwa burimo gusomwa…"
+  },
+  "titleLabel": {
+    "message": "Umutwe"
+  },
+  "companyLabel": {
+    "message": "Ikigo"
+  },
+  "locationLabel": {
+    "message": "Ahantu"
+  },
+  "sending": {
+    "message": "Birimo koherezwa…"
+  },
+  "openReview": {
+    "message": "Fungura isuzuma ryacyo"
+  },
+  "openMessage": {
+    "message": "Fungura ubutumwa"
+  },
+  "captureTitle": {
+    "message": "Fata itangazo ry’akazi"
+  },
+  "close": {
+    "message": "Funga"
+  },
+  "searchListings": {
+    "message": "Shakisha mu matangazo yawe"
+  },
+  "suggested": {
+    "message": "Bishobora guhura"
+  },
+  "noListings": {
+    "message": "Nta tangazo rihuye n’ibyo washakishije."
+  },
+  "fileIt": {
+    "message": "Shyira mu itangazo"
+  },
+  "filing": {
+    "message": "Birimo gushyirwa mu itangazo…"
+  },
+  "filedInto": {
+    "message": "Byashyizwe muri “$LISTING$”.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Kurikiza ururimi rwa Thunderbird"
+  }
+}

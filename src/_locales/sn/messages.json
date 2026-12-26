@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo iri kunonoka kupindura"
+  },
+  "waitingInPostulo": {
+    "message": "Chakamirira kuongororwa muPostulo"
+  },
+  "nothingWaiting": {
+    "message": "Hapana chakamirira kuongororwa."
+  },
+  "lastListed": {
+    "message": "Sezvazvakapedzisira kunyorwa nePostulo, musi wa$WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Pasina mvumo yekubata Postulo yako, hapana chinogona kutumirwa."
+  },
+  "instanceHint": {
+    "message": "Kero yaunoivhura nayo. https, kunze kwekunge ichishanda pakombiyuta ino."
+  },
+  "tokenPath": {
+    "message": "Masetingi → Matokeni eAPI"
+  },
+  "tokenMissing": {
+    "message": "Namira tokeni yawakaratidzwa nePostulo."
+  },
+  "asking": {
+    "message": "Kubvunza Postulo kuti tokeni iyi ndeyaani…"
+  },
+  "addressRefused": {
+    "message": "Mvumo yekubata kero iyoyo yarambwa."
+  },
+  "tokenIs": {
+    "message": "Tokeni “$NAME$” ya$OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Tokeni “$NAME$” ya$OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Usaisa zita remushandisi nepasiwedhi mukero: hazvaizombobatana, uye pasiwedhi yaizoratidzwa muhwindo diki."
+  },
+  "enterAddress": {
+    "message": "Isa kero yePostulo yako."
+  },
+  "notAnAddress": {
+    "message": "Izvozvo hazviratidzi sekero yewebhu."
+  },
+  "httpsOnly": {
+    "message": "Shandisa https pane chero chinhu chisiri pakombiyuta yako: tokeni inofamba nerikwesiti imwe neimwe."
+  },
+  "tokenRefused": {
+    "message": "Postulo haibvumi tokeni iyi. Itarise pa$PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Tokeni iyi haibvumirwi kutora shambadziro."
+  },
+  "tooMany": {
+    "message": "Zvakatorwa zvakawandisa munguva pfupi. Mira miniti imwe woedza zvakare."
+  },
+  "notPostulo": {
+    "message": "Kero iyoyo yapindura, asi kwete sePostulo. Tarisa kero yacho, nechero peji rekupinda riri mberi kwayo."
+  },
+  "offlineLabel": {
+    "message": "Ita sekunge Postulo haigoni kubatika"
+  },
+  "offlineOn": {
+    "message": "Suwichi yekuedza yakabatidzwa: hapana chinotumirwa kuPostulo."
+  },
+  "footerOnline": {
+    "message": "Postulo iri kupindura"
+  },
+  "reviewHeading": {
+    "message": "Zvinoda kuongororwa"
+  },
+  "settings": {
+    "message": "Masetingi"
+  },
+  "setUp": {
+    "message": "Gadzirisa masetingi"
+  },
+  "capture": {
+    "message": "Tora shambadziro iyi"
+  },
+  "untitled": {
+    "message": "Shambadziro isina musoro"
+  },
+  "optionsTitle": {
+    "message": "Masetingi ePostulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yako"
+  },
+  "tokenLabel": {
+    "message": "Tokeni yeAPI"
+  },
+  "save": {
+    "message": "Chengeta"
+  },
+  "test": {
+    "message": "Edza"
+  },
+  "answered": {
+    "message": "Postulo yapindura $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Tumira kuti zviongororwe"
+  },
+  "languageLabel": {
+    "message": "Mutauro"
+  },
+  "extensionDescription": {
+    "message": "Postulo yeThunderbird: shambadziro dzebasa kubva mumaimeiri ako, dzinotumirwa kuPostulo yako kuti dziongororwe."
+  },
+  "saved": {
+    "message": "Zvachengetwa. Thunderbird iyi yabatanidzwa ne$HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Hazvisati zvabatanidzwa nePostulo."
+  },
+  "messageHeading": {
+    "message": "Meseji iri pasikirini"
+  },
+  "noMessage": {
+    "message": "Hapana meseji iri pasikirini. Vhura imwe, wozovhura izvi zvakare."
+  },
+  "savedNoPermission": {
+    "message": "Zvachengetwa, asi Thunderbird yaramba kupa mvumo yekuibata; ibvumire pamvumo dzechiwedzerwa."
+  },
+  "tokenHintScopes": {
+    "message": "Inogadzirwa pa$PATH$ muPostulo. Kutora shambadziro kunoda $CAPTURES$; kuisa meseji munhoroondo yeshambadziro kunoda $BIND$. Maka chete zvaunoda kuti chiwedzerwa ichi chishandise, kwete zvimwe.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Tokeni inochengetwa isina kuvanzwa nekodhi mupurofaira iyi yeThunderbird. Pasiwedhi huru yeThunderbird haiidziviriri, uye chero ani anogona kuverenga foridha yepurofaira anogona kuishandisa kusvika waibvisa mvumo pa$PATH$ muPostulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Haina mvumo ye$CAPTURES$ kana mvumo ye$BIND$, saka chiwedzerwa ichi hapana chachingaita nayo.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Tokeni iyi inogona kuita zvakawanda kupfuura zvinodiwa nechiwedzerwa ichi ($EXTRA$). Inochengetwa isina kuvanzwa nekodhi mupurofaira iyi: gadzira imwe ine mvumo dzataurwa pamusoro chete, wobvisa mvumo yeiyi.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Tokeni yakanganwika: haichachengetwi mupurofaira iyi yeThunderbird. Ichiri kushanda kusvika waibvisa mvumo pa$PATH$ muPostulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Nzvimbo yekuchengetera yePostulo muThunderbird yazara. Edza zvakare mushure mekubvisa imwe dhata, kana kuti tangisa Thunderbird patsva."
+  },
+  "noAddress": {
+    "message": "Meseji iyi haina linki yeshambadziro, saka hapana chekutora: Postulo inoda kero yeshambadziro kuti iiverenge."
+  },
+  "whichAddress": {
+    "message": "Ndeipi linki iri yeshambadziro?"
+  },
+  "companyGuessed": {
+    "message": "Yatorwa kubva kune atumira: igadzirise kana asiri iye mushandirwi."
+  },
+  "sendAddress": {
+    "message": "Tumira kero yoga"
+  },
+  "sendAddressHint": {
+    "message": "Kero yoga inoita kuti Postulo iunze peji racho pachayo: inoverengwa pamuganhu wezvaunobvumirwa kutora, uye inokundikana papeji rinoda kuti upinde."
+  },
+  "previewing": {
+    "message": "Kubvunza Postulo kuti inoverengei mumeseji iyi…"
+  },
+  "capturedBefore": {
+    "message": "Postulo yatova neshambadziro iyi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Yatumirwa kuti iongororwe: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: shambadziro 1 yakatorwa muimeiri yakamirira kuongororwa"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: shambadziro $COUNT$ dzakatorwa muimeiri dzakamirira kuongororwa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Wedzera shambadziro uchitangira pasina"
+  },
+  "severalMessages": {
+    "message": "Mameseji akawanda asarudzwa. Sarudza imwe chete: meseji imwe ishambadziro imwe."
+  },
+  "capturesOfPosting": {
+    "message": "Zvakatorwa $COUNT$ zveshambadziro iyi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Kubva mumeseji \"$SUBJECT$\" ya$SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Meseji iyoyo haichisiri muThunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Ona zvose $COUNT$ muPostulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Hapana meseji yekutora pano. Dzvanya bhatani rekutora uri pameseji."
+  },
+  "postuloUnreachable": {
+    "message": "Postulo haigoni kubatika."
+  },
+  "offlineOff": {
+    "message": "Suwichi yekuedza yakamiswa."
+  },
+  "offlineHint": {
+    "message": "Yekuedza. Kana yakabatidzwa, hapana chinobvunzwa Postulo uye hapana chinotumirwa kwairi, uye pasi pehwindo diki panoratidza bhodhoro regireyi rekuedza."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird iri kushanda isina kubatana neindaneti: hapana chinobvunzwa Postulo."
+  },
+  "tokenCanCapture": {
+    "message": "Inogona kutora shambadziro."
+  },
+  "tokenCannotCapture": {
+    "message": "Haigoni kutora shambadziro: haina mvumo ye$SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Inogona kuisa meseji munhoroondo yeshambadziro."
+  },
+  "tokenCannotFile": {
+    "message": "Haigoni kuisa meseji munhoroondo yeshambadziro: haina mvumo ye$SCOPE$, saka hwindo diki harizviratidzi sesarudzo.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Isa meseji iyi pashambadziro"
+  },
+  "subjectOnly": {
+    "message": "Tumira musoro wenyaya woga"
+  },
+  "whatIsSent": {
+    "message": "Zvichatumirwa"
+  },
+  "alreadyFiled": {
+    "message": "Meseji iyi yanga yatova munhoroondo ye\"$LISTING$\": hapana chawedzerwa.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Mitauro yose kunze kweChirungu madhirafuti asati aongororwa nemutauri wemutauro wacho. Zvinobva zvashanda ipapo, pasina kudzvanya Chengeta. Tsananguro iri pandandanda yezviwedzerwa yeThunderbird inoramba iri mumutauro weThunderbird."
+  },
+  "filedHere": {
+    "message": "Meseji iyi yakaiswa pano"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Kubva kuna $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(hapana musoro wenyaya)"
+  },
+  "forgetToken": {
+    "message": "Kanganwa tokeni"
+  },
+  "reading": {
+    "message": "Iri kuverenga meseji…"
+  },
+  "titleLabel": {
+    "message": "Musoro"
+  },
+  "companyLabel": {
+    "message": "Kambani"
+  },
+  "locationLabel": {
+    "message": "Nzvimbo"
+  },
+  "sending": {
+    "message": "Iri kutumira…"
+  },
+  "openReview": {
+    "message": "Vhura peji rekuiongorora"
+  },
+  "openMessage": {
+    "message": "Vhura meseji"
+  },
+  "captureTitle": {
+    "message": "Tora shambadziro yebasa"
+  },
+  "close": {
+    "message": "Vhara"
+  },
+  "searchListings": {
+    "message": "Tsvaga mushambadziro dzako"
+  },
+  "suggested": {
+    "message": "Zano"
+  },
+  "noListings": {
+    "message": "Hapana shambadziro inoenderana."
+  },
+  "fileIt": {
+    "message": "Isa mushambadziro"
+  },
+  "filing": {
+    "message": "Iri kuisa…"
+  },
+  "filedInto": {
+    "message": "Yaiswa mu“$LISTING$”.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Tevedzera Thunderbird"
+  }
+}

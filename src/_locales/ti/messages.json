@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo መልሲ ንምሃብ ይድንጒ ኣሎ"
+  },
+  "waitingInPostulo": {
+    "message": "ኣብ Postulo ግምገማ ዝጽበ"
+  },
+  "nothingWaiting": {
+    "message": "ግምገማ ዝጽበ ነገር የለን።"
+  },
+  "lastListed": {
+    "message": "ከምቲ Postulo ንመወዳእታ ግዜ ኣብ $WHEN$ ዝዘርዘሮም።",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "ናብ ናትኩም Postulo ንምብጻሕ ፍቓድ እንተ ዘየልዩ፣ ዋላ ሓንቲ ክለኣኽ ኣይክእልን።"
+  },
+  "instanceHint": {
+    "message": "እቲ እትኸፍቱሉ ኣድራሻ። ኣብዚ ማሽን ዝሰርሕ እንተ ዘይኮይኑ፣ https።"
+  },
+  "tokenPath": {
+    "message": "ቅንብራት → ቶከናት API"
+  },
+  "tokenMissing": {
+    "message": "ነቲ Postulo ዘርኣየኩም ቶከን ለጥፉዎ።"
+  },
+  "asking": {
+    "message": "እዚ ቶከን ናይ መን ምዃኑ ንPostulo ይሕተት ኣሎ…"
+  },
+  "addressRefused": {
+    "message": "ናብቲ ኣድራሻ ንምብጻሕ ፍቓድ ተኸልኪሉ።"
+  },
+  "tokenIs": {
+    "message": "ቶከን “$NAME$” ን$OWNER$።",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "ቶከን “$NAME$” ን$OWNER$ ($SCOPES$)።",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "ስም ተጠቃሚን መሕለፊ ቃልን ካብቲ ኣድራሻ ኣውጽኡዎም: ፈጺሙ ኣይምተኣሳሰረን፣ እቲ መሕለፊ ቃል ድማ ኣብታ ንእሽቶ መስኮት ምተራእየ።"
+  },
+  "enterAddress": {
+    "message": "ኣድራሻ ናትኩም Postulo ኣእትዉ።"
+  },
+  "notAnAddress": {
+    "message": "እዚ ኣድራሻ መርበብ ኣይመስልን።"
+  },
+  "httpsOnly": {
+    "message": "ኣብ ናትኩም ማሽን ንዘይኮነ ዝኾነ ነገር ብhttps ተጠቐሙ: እቲ ቶከን ምስ ነፍሲ ወከፍ ጠለብ ይለኣኽ።"
+  },
+  "tokenRefused": {
+    "message": "Postulo ነዚ ቶከን ኣይቅበሎን። ኣብ ትሕቲ $PATH$ ፈትሹዎ።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "እዚ ቶከን ንምሓዝ ኣይተፈቕደሉን።"
+  },
+  "tooMany": {
+    "message": "ኣብ ሓጺር ግዜ ኣዝዮም ብዙሓት ገጻት ተታሒዞም። ሓደ ደቒቕ ተጸቢኹም ደጊምኩም ፈትኑ።"
+  },
+  "notPostulo": {
+    "message": "እቲ ኣድራሻ መሊሱ፣ ግን ከም Postulo ኣይኮነን። ነቲ ኣድራሻን ኣብ ቅድሚኡ ዝኾነ ገጽ መእተዊ እንተሎን ፈትሹ።"
+  },
+  "offlineLabel": {
+    "message": "Postulo ክርከብ ከም ዘይክእል ጌርኩም ስርሑ"
+  },
+  "offlineOn": {
+    "message": "እቲ መወልዒ ፈተነ ተወሊዑ ኣሎ: ናብ Postulo ዝለኣኽ የለን።"
+  },
+  "footerOnline": {
+    "message": "Postulo መልሲ ይህብ ኣሎ"
+  },
+  "reviewHeading": {
+    "message": "ግምገማ ዘድልዮ"
+  },
+  "settings": {
+    "message": "ቅንብራት"
+  },
+  "setUp": {
+    "message": "ቅንብራት ኣዳልዉ"
+  },
+  "capture": {
+    "message": "ነዚ መወዓውዒ ስራሕ ሓዙ"
+  },
+  "untitled": {
+    "message": "ኣርእስቲ ዘይብሉ መወዓውዒ ስራሕ"
+  },
+  "optionsTitle": {
+    "message": "ቅንብራት Postulo"
+  },
+  "instanceLabel": {
+    "message": "ናትኩም Postulo"
+  },
+  "tokenLabel": {
+    "message": "ቶከን API"
+  },
+  "save": {
+    "message": "ዓቅቡ"
+  },
+  "test": {
+    "message": "ፈትኑ"
+  },
+  "answered": {
+    "message": "Postulo ብ$STATUS$ መልሲ ሂቡ።",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "ንግምገማ ልኣኹ"
+  },
+  "languageLabel": {
+    "message": "ቋንቋ"
+  },
+  "extensionDescription": {
+    "message": "Postulo ንThunderbird: መወዓውዒታት ስራሕ ካብ ኢመይልኩም፣ ንግምገማ ናብ ናትኩም Postulo ዝለኣኹ።"
+  },
+  "saved": {
+    "message": "ተዓቂቡ። እዚ Thunderbird ምስ $HOST$ ተኣሳሲሩ።",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "ገና ምስ Postulo ኣይተኣሳሰረን።"
+  },
+  "messageHeading": {
+    "message": "እቲ ኣብ ስክሪን ዘሎ መልእኽቲ"
+  },
+  "noMessage": {
+    "message": "ኣብ ስክሪን መልእኽቲ የለን። ሓደ ክፈቱ፣ ድሕሪኡ ነዚ መሊስኩም ክፈቱዎ።"
+  },
+  "savedNoPermission": {
+    "message": "ተዓቂቡ፣ Thunderbird ግን ናብኡ ንምብጻሕ ፍቓድ ከልኪሉ፤ ኣብ ፍቓዳት እቲ ኤክስተንሽን ፍቐዱዎ።"
+  },
+  "tokenHintScopes": {
+    "message": "ኣብ Postulo ኣብ ትሕቲ $PATH$ ዝፍጠር። መወዓውዒ ንምሓዝ $CAPTURES$ የድሊ፤ ንመልእኽቲ ኣብ ታሪኽ ሓደ መወዓውዒ ንምእታው ድማ $BIND$ የድሊ። እዚ ኤክስተንሽን ክጥቀመሎም እትደልዩዎም ጥራይ ምልክት ግበሩሎም፣ ካልእ ግን ኣይፋል።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "እቲ ቶከን ኣብዚ ፕሮፋይል Thunderbird ከይተመስጠረ ይቕመጥ። ቀንዲ መሕለፊ ቃል Thunderbird ኣይከላኸለሉን፣ ነቲ ፎልደር ፕሮፋይል ከንብብ ዝኽእል ዝኾነ ሰብ ድማ፣ ኣብ Postulo ኣብ ትሕቲ $PATH$ ክሳብ እትስሕቡዎ ክጥቀመሉ ይኽእል እዩ።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "ደረት ፍቓድ $CAPTURES$ ኮነ ደረት ፍቓድ $BIND$ የብሉን፣ ስለዚ እዚ ኤክስተንሽን ብእኡ ዋላ ሓንቲ ክገብር ኣይክእልን።",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "እዚ ቶከን እዚ ኤክስተንሽን ካብ ዘድልዮ ንላዕሊ ክገብር ይኽእል እዩ ($EXTRA$)። ኣብዚ ፕሮፋይል ከይተመስጠረ ይቕመጥ: ነቶም ኣብ ላዕሊ ዝተጠቕሱ ደረታት ፍቓድ ጥራይ ዘለዎ ቶከን ፍጠሩ፣ ነዚ ድማ ስሓቡዎ።",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "እቲ ቶከን ተረሲዑ: ድሕሪ ሕጂ ኣብዚ ፕሮፋይል Thunderbird የለን። ኣብ Postulo ኣብ ትሕቲ $PATH$ ክሳብ እትስሕቡዎ ግን ይሰርሕ እዩ።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "ኣብ Thunderbird ንPostulo ዝተሓዝአ መኽዘን መሊኡ። ገለ ዳታ ኣልጊስኩም ደጊምኩም ፈትኑ፣ ወይ ንThunderbird መሊስኩም ኣበግሱዎ።"
+  },
+  "noAddress": {
+    "message": "እዚ መልእኽቲ ናብ መወዓውዒ ዝወስድ መላግቦ የብሉን፣ ስለዚ ዝተሓዝ የለን: Postulo ነቲ መወዓውዒ ንምንባብ ኣድራሻኡ የድልዮ።"
+  },
+  "whichAddress": {
+    "message": "እቲ መወዓውዒ ኣየናይ መላግቦ እዩ?"
+  },
+  "companyGuessed": {
+    "message": "ካብቲ ለኣኺ ዝተወስደ: ኣስራሒ እንተ ዘይኮይኑ ኣርሙዎ።"
+  },
+  "sendAddress": {
+    "message": "ነቲ ኣድራሻ ጥራይ ልኣኹ"
+  },
+  "sendAddressHint": {
+    "message": "እቲ ኣድራሻ ጥራይ ምስ ዝለኣኽ፣ Postulo ነቲ ገጽ ባዕሉ የምጽኦ: ካብቲ ንምሓዝ ዝተፈቕደልኩም ቁጽሪ ይቑጸር፣ ድሕሪ መእተዊ ንዘሎ ገጽ ድማ ይፈሽል።"
+  },
+  "previewing": {
+    "message": "ኣብዚ መልእኽቲ እንታይ ከም ዘንብብ ንPostulo ይሕተት ኣሎ…"
+  },
+  "capturedBefore": {
+    "message": "Postulo ነዚ መወዓውዒ ድሮ ሒዙዎ ኣሎ: $TITLE$።",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "ንግምገማ ተላኢኹ: $POSTING$።",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: 1 ካብ ኢመይል ዝተታሕዘ መወዓውዒ ግምገማ ይጽበ ኣሎ"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: $COUNT$ ካብ ኢመይል ዝተታሕዙ መወዓውዒታት ግምገማ ይጽበዩ ኣለዉ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "መወዓውዒ ስራሕ ካብ መጀመርታ ወስኹ"
+  },
+  "severalMessages": {
+    "message": "ብዙሓት መልእኽትታት ተመሪጾም ኣለዉ። ሓደ ምረጹ: ሓደ መልእኽቲ ሓደ መወዓውዒ እዩ።"
+  },
+  "capturesOfPosting": {
+    "message": "ናይዚ መወዓውዒ $COUNT$ ዝተታሕዙ ገጻት",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "ካብቲ ብ$SENDER$ ዝተላእከ መልእኽቲ “$SUBJECT$”",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "እቲ መልእኽቲ ድሕሪ ሕጂ ኣብ Thunderbird የለን።"
+  },
+  "seeAllCaptures": {
+    "message": "ንኹሎም $COUNT$ ኣብ Postulo ርኣዩዎም",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "ኣብዚ ዝተሓዝ መልእኽቲ የለን። ኣብ ሓደ መልእኽቲ ነቲ መልጎም ምሓዝ ጠውቑዎ።"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo ክርከብ ኣይተኻእለን።"
+  },
+  "offlineOff": {
+    "message": "እቲ መወልዒ ፈተነ ጠፊኡ ኣሎ።"
+  },
+  "offlineHint": {
+    "message": "ንፈተነ። እዚ ተወሊዑ ክሳብ ዘሎ፣ ንPostulo ዝሕተት ወይ ናብኡ ዝለኣኽ የለን፣ እግረ-ገጽ እታ ንእሽቶ መስኮት ድማ ሓሙኽሽታይ ብልቃጥ የርኢ።"
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird ብዘይ ኢንተርነት ይሰርሕ ኣሎ: ንPostulo ዝሕተት የለን።"
+  },
+  "tokenCanCapture": {
+    "message": "መወዓውዒታት ክሕዝ ይኽእል እዩ።"
+  },
+  "tokenCannotCapture": {
+    "message": "መወዓውዒታት ክሕዝ ኣይክእልን: ደረት ፍቓድ $SCOPE$ የብሉን።",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "መልእኽቲ ኣብ ታሪኽ ሓደ መወዓውዒ ከእቱ ይኽእል እዩ።"
+  },
+  "tokenCannotFile": {
+    "message": "መልእኽቲ ኣብ ታሪኽ ሓደ መወዓውዒ ከእቱ ኣይክእልን: ደረት ፍቓድ $SCOPE$ የብሉን፣ ስለዚ እታ ንእሽቶ መስኮት ኣይተቕርቦን።",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "ነዚ መልእኽቲ ኣብ ሓደ መወዓውዒ ኣእትዉዎ"
+  },
+  "subjectOnly": {
+    "message": "ነቲ ጉዳይ ጥራይ ልኣኹ"
+  },
+  "whatIsSent": {
+    "message": "ዝለኣኽ ትሕዝቶ"
+  },
+  "alreadyFiled": {
+    "message": "እዚ መልእኽቲ ድሮ ኣብ ታሪኽ “$LISTING$” ነይሩ: ዝተወሰኸ የለን።",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "ብዘይካ እንግሊዝኛ፣ ነፍሲ ወከፍ ቋንቋ ተዛራቢኡ ገና ዘይገምገሞ ንድፊ እዩ። ብዘይ “ዓቅቡ” ብኡንብኡ ይሰርሕ። እቲ ኣብ ዝርዝር ኤክስተንሽናት Thunderbird ዘሎ መግለጺ ብቋንቋ Thunderbird ይጸንሕ።"
+  },
+  "filedHere": {
+    "message": "እዚ መልእኽቲ ኣብዚ ኣትዩ ኣሎ"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "ካብ $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(ጉዳይ የብሉን)"
+  },
+  "forgetToken": {
+    "message": "ነቲ ቶከን ረስዑ"
+  },
+  "reading": {
+    "message": "እቲ መልእኽቲ ይንበብ ኣሎ…"
+  },
+  "titleLabel": {
+    "message": "ኣርእስቲ"
+  },
+  "companyLabel": {
+    "message": "ኩባንያ"
+  },
+  "locationLabel": {
+    "message": "ቦታ"
+  },
+  "sending": {
+    "message": "ይለኣኽ ኣሎ…"
+  },
+  "openReview": {
+    "message": "ግምገማኡ ክፈቱ"
+  },
+  "openMessage": {
+    "message": "ነቲ መልእኽቲ ክፈቱ"
+  },
+  "captureTitle": {
+    "message": "መወዓውዒ ስራሕ ሓዙ"
+  },
+  "close": {
+    "message": "ዕጸዉ"
+  },
+  "searchListings": {
+    "message": "ኣብ መወዓውዒታት ስራሕኩም ድለዩ"
+  },
+  "suggested": {
+    "message": "ከም ሓሳብ ዝቐረበ"
+  },
+  "noListings": {
+    "message": "ዝሰማማዕ መወዓውዒ ስራሕ የለን።"
+  },
+  "fileIt": {
+    "message": "ናብ ታሪኹ ወስኹዎ"
+  },
+  "filing": {
+    "message": "ይውሰኽ ኣሎ…"
+  },
+  "filedInto": {
+    "message": "ናብ “$LISTING$” ተወሲኹ።",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$፣ $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "ቋንቋ Thunderbird ተኸተሉ"
+  }
+}

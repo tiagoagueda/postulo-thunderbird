@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "IPostulo iphendula kade"
+  },
+  "waitingInPostulo": {
+    "message": "Kulindele uphononongo kwiPostulo"
+  },
+  "nothingWaiting": {
+    "message": "Akukho nto ilindele uphononongo."
+  },
+  "lastListed": {
+    "message": "Njengoko iPostulo yagqibela ukuzidwelisa, ngo-$WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Ngaphandle kwemvume yokufikelela kwiPostulo yakho, akukho nto inokuthunyelwa."
+  },
+  "instanceHint": {
+    "message": "Idilesi oyivula ngayo. https, ngaphandle kokuba isebenza kule khompyutha."
+  },
+  "tokenPath": {
+    "message": "Iisethingi → Iithokheni ze-API"
+  },
+  "tokenMissing": {
+    "message": "Ncamathisela ithokheni oyiboniswe yiPostulo."
+  },
+  "asking": {
+    "message": "Ibuza iPostulo ukuba le thokheni ingubani…"
+  },
+  "addressRefused": {
+    "message": "Imvume yokufikelela kuloo dilesi iyaliwe."
+  },
+  "tokenIs": {
+    "message": "Ithokheni ethi “$NAME$” ka-$OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Ithokheni ethi “$NAME$” ka-$OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Sukufaka igama lomsebenzisi nephaswedi kwidilesi: ayisoze iqhagamshele, kwaye iphaswedi ingaboniswa kwifestile evelayo."
+  },
+  "enterAddress": {
+    "message": "Faka idilesi yePostulo yakho."
+  },
+  "notAnAddress": {
+    "message": "Oko akukhangeleki njengedilesi yewebhu."
+  },
+  "httpsOnly": {
+    "message": "Sebenzisa i-https kuyo nantoni na engekho kwikhompyutha yakho: ithokheni ihamba nesicelo ngasinye."
+  },
+  "tokenRefused": {
+    "message": "IPostulo ayiyamkeli le thokheni. Yihlole ku-$PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Le thokheni ayivunyelwanga ukuba ibambe."
+  },
+  "tooMany": {
+    "message": "Zininzi kakhulu izibhengezo ezibanjwe ngexesha elifutshane. Linda umzuzu uze uzame kwakhona."
+  },
+  "notPostulo": {
+    "message": "Loo dilesi iphendulile, kodwa hayi njengePostulo. Hlola idilesi, nalo naliphi na iphepha lokungena eliphambi kwayo."
+  },
+  "offlineLabel": {
+    "message": "Yenza ngathi akufikeleleki kwiPostulo"
+  },
+  "offlineOn": {
+    "message": "Iswitshi yokuvavanya ivuliwe: akukho nto ithunyelwa kwiPostulo."
+  },
+  "footerOnline": {
+    "message": "IPostulo iyaphendula"
+  },
+  "reviewHeading": {
+    "message": "Kufuna uphononongo"
+  },
+  "settings": {
+    "message": "Iisethingi"
+  },
+  "setUp": {
+    "message": "Yisete"
+  },
+  "capture": {
+    "message": "Bamba esi sibhengezo"
+  },
+  "untitled": {
+    "message": "Isibhengezo esingenasihloko"
+  },
+  "optionsTitle": {
+    "message": "Iisethingi zePostulo"
+  },
+  "instanceLabel": {
+    "message": "IPostulo yakho"
+  },
+  "tokenLabel": {
+    "message": "Ithokheni ye-API"
+  },
+  "save": {
+    "message": "Gcina"
+  },
+  "test": {
+    "message": "Vavanya"
+  },
+  "answered": {
+    "message": "IPostulo iphendule nge-$STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Thumela ukuze kuphononongwe"
+  },
+  "languageLabel": {
+    "message": "Ulwimi"
+  },
+  "extensionDescription": {
+    "message": "IPostulo yeThunderbird: izibhengezo zemisebenzi ezivela kwi-imeyile yakho, zithunyelwa kwiPostulo yakho ukuze ziphononongwe."
+  },
+  "saved": {
+    "message": "Kugciniwe. Le Thunderbird iqhagamshelwe ku-$HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Akukaqhagamshelwa kwiPostulo."
+  },
+  "messageHeading": {
+    "message": "Umyalezo okwisikrini"
+  },
+  "noMessage": {
+    "message": "Akukho myalezo kwisikrini. Vula omnye, uze uvule oku kwakhona."
+  },
+  "savedNoPermission": {
+    "message": "Kugciniwe, kodwa iThunderbird iyalile imvume yokufikelela kuyo; yivumele kwiimvume zesandiso."
+  },
+  "tokenHintScopes": {
+    "message": "Yenziwa ku-$PATH$ kwiPostulo. Ukubamba isibhengezo kufuna i-$CAPTURES$; ukufaka umyalezo kwimbali yesithuba kufuna i-$BIND$. Phawula kuphela ezo ufuna zisetyenziswe sesi sandiso, kwaye akukho nto yimbi.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Ithokheni igcinwa ingafihlwanga ngekhowudi kule profayile yeThunderbird. Iphaswedi ephambili yeThunderbird ayiyikhuseli, kwaye nabani na onokufunda ifolda yeprofayile unokuyisebenzisa ude uyibhangise ku-$PATH$ kwiPostulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Ayinawo umda wemvume othi $CAPTURES$ kwaye ayinawo nomda othi $BIND$, ngoko ke esi sandiso asinakwenza nto ngayo.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Le thokheni inokwenza ngaphezu koko kudingwa sesi sandiso ($EXTRA$). Igcinwa ingafihlwanga ngekhowudi kule profayile: yenza enye enemida yemvume echazwe ngentla kuphela, uze ubhangise le.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Ithokheni ilityelwe: ayisagcinwa kule profayile yeThunderbird. Isasebenza ude uyibhangise ku-$PATH$ kwiPostulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Indawo yokugcina yePostulo kwiThunderbird izele. Zama kwakhona emva kokususa idatha ethile, okanye uqalise iThunderbird ngokutsha."
+  },
+  "noAddress": {
+    "message": "Lo myalezo awunakhonkco eliya kwisibhengezo, ngoko ke akukho nto yokubanjwa: iPostulo idinga idilesi yesibhengezo ukuze isifunde."
+  },
+  "whichAddress": {
+    "message": "Leliphi ikhonkco elisisibhengezo?"
+  },
+  "companyGuessed": {
+    "message": "Ithathwe kumthumeli: yilungise ukuba asingomqeshi."
+  },
+  "sendAddress": {
+    "message": "Thumela idilesi yodwa"
+  },
+  "sendAddressHint": {
+    "message": "Ngedilesi yodwa iPostulo ilanda iphepha ngokwayo: oko kubalwa kwinani lezibhengezo ovunyelwe ukuzibamba, kwaye akuphumeleli kwiphepha elifuna ukuba ungene."
+  },
+  "previewing": {
+    "message": "Ibuza iPostulo ukuba ifunda ntoni kulo myalezo…"
+  },
+  "capturedBefore": {
+    "message": "IPostulo sele inaso esi sibhengezo: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Kuthunyelwe ukuba kuphononongwe: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: isibhengezo esi-1 esibanjwe kwi-imeyile silindele uphononongo"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: izibhengezo ezi-$COUNT$ ezibanjwe kwi-imeyile zilindele uphononongo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Yongeza isithuba ngokutsha"
+  },
+  "severalMessages": {
+    "message": "Kukhethwe imiyalezo emininzi. Khetha omnye: umyalezo omnye sisibhengezo esinye."
+  },
+  "capturesOfPosting": {
+    "message": "Okubanjiweyo kwesi sibhengezo: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Kuvela kumyalezo othi \"$SUBJECT$\" ka-$SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Loo myalezo awusekho kwiThunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Bona zonke ezi-$COUNT$ kwiPostulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Akukho myalezo wokubanjwa apha. Cofa iqhosha lokubamba kumyalezo."
+  },
+  "postuloUnreachable": {
+    "message": "Akufikeleleki kwiPostulo."
+  },
+  "offlineOff": {
+    "message": "Iswitshi yokuvavanya ivaliwe."
+  },
+  "offlineHint": {
+    "message": "Yeyokuvavanya. Ngelixa oku kuvuliwe, akukho nto ibuzwa kwiPostulo kwaye akukho nto ithunyelwa kuyo, kwaye umbhalo osezantsi kwifestile evelayo ubonisa iflaski engwevu."
+  },
+  "thunderbirdOffline": {
+    "message": "IThunderbird isebenza ngaphandle kwe-intanethi: akukho nto ibuzwa kwiPostulo."
+  },
+  "tokenCanCapture": {
+    "message": "Inokubamba izibhengezo."
+  },
+  "tokenCannotCapture": {
+    "message": "Ayinakubamba zibhengezo: ayinawo umda wemvume othi $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Inokufaka umyalezo kwimbali yesithuba."
+  },
+  "tokenCannotFile": {
+    "message": "Ayinakufaka myalezo kwimbali yesithuba: ayinawo umda wemvume othi $SCOPE$, ngoko ke ifestile evelayo ayikunikezeli oko.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Faka lo myalezo kwisithuba"
+  },
+  "subjectOnly": {
+    "message": "Thumela umxholo wodwa"
+  },
+  "whatIsSent": {
+    "message": "Oko kuza kuthunyelwa"
+  },
+  "alreadyFiled": {
+    "message": "Lo myalezo ubusele ukwimbali ye-\"$LISTING$\": akukho nto yongeziweyo.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Zonke iilwimi ngaphandle kwesiNgesi ziziidrafti ezingekaphononongwa ngumntu othetha olo lwimi. Kusebenza ngoko nangoko, ngaphandle kokugcina. Inkcazelo ekuluhlu lwezandiso lweThunderbird ihlala ngolwimi lweThunderbird."
+  },
+  "filedHere": {
+    "message": "Lo myalezo ufakwe apha"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Uvela ku-$SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(akukho mxholo)"
+  },
+  "forgetToken": {
+    "message": "Libala ithokheni"
+  },
+  "reading": {
+    "message": "Ifunda umyalezo…"
+  },
+  "titleLabel": {
+    "message": "Isihloko"
+  },
+  "companyLabel": {
+    "message": "Inkampani"
+  },
+  "locationLabel": {
+    "message": "Indawo"
+  },
+  "sending": {
+    "message": "Iyathumela…"
+  },
+  "openReview": {
+    "message": "Vula uphononongo lwaso"
+  },
+  "openMessage": {
+    "message": "Vula umyalezo"
+  },
+  "captureTitle": {
+    "message": "Bamba isibhengezo"
+  },
+  "close": {
+    "message": "Vala"
+  },
+  "searchListings": {
+    "message": "Khangela kwizithuba zakho"
+  },
+  "suggested": {
+    "message": "Kucetyisiwe"
+  },
+  "noListings": {
+    "message": "Akukho sithuba sihambelanayo."
+  },
+  "fileIt": {
+    "message": "Wufake kwisithuba"
+  },
+  "filing": {
+    "message": "Iyawufaka…"
+  },
+  "filedInto": {
+    "message": "Ufakwe ku-\"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Landela iThunderbird"
+  }
+}

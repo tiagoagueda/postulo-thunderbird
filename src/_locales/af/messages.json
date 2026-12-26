@@ -1,1 +1,441 @@
-{}
+{
+  "footerOnline": {
+    "message": "Postulo antwoord"
+  },
+  "footerSlow": {
+    "message": "Postulo antwoord stadig"
+  },
+  "reviewHeading": {
+    "message": "Moet hersien word"
+  },
+  "waitingInPostulo": {
+    "message": "Wag vir hersiening in Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Niks wag vir hersiening nie."
+  },
+  "lastListed": {
+    "message": "Soos Postulo dit laas gelys het, op $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings": {
+    "message": "Instellings"
+  },
+  "setUp": {
+    "message": "Stel dit op"
+  },
+  "capture": {
+    "message": "Lê hierdie posadvertensie vas"
+  },
+  "noPermission": {
+    "message": "Sonder toestemming om jou Postulo te bereik, kan niks gestuur word nie."
+  },
+  "untitled": {
+    "message": "Posadvertensie sonder titel"
+  },
+  "optionsTitle": {
+    "message": "Postulo-instellings"
+  },
+  "instanceLabel": {
+    "message": "Jou Postulo"
+  },
+  "instanceHint": {
+    "message": "Die adres waarop jy dit oopmaak. https, tensy dit op hierdie masjien loop."
+  },
+  "tokenLabel": {
+    "message": "API-token"
+  },
+  "tokenPath": {
+    "message": "Instellings → API-tokens"
+  },
+  "save": {
+    "message": "Stoor"
+  },
+  "test": {
+    "message": "Toets"
+  },
+  "tokenMissing": {
+    "message": "Plak die token wat Postulo vir jou gewys het."
+  },
+  "asking": {
+    "message": "Vra tans vir Postulo wie hierdie token is…"
+  },
+  "addressRefused": {
+    "message": "Toestemming om daardie adres te bereik is geweier."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” vir $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” vir $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Laat die gebruikersnaam en wagwoord uit die adres: dit sou nooit verbind nie, en die wagwoord sou in die opspringvenster gewys word."
+  },
+  "enterAddress": {
+    "message": "Voer die adres van jou Postulo in."
+  },
+  "notAnAddress": {
+    "message": "Dit lyk nie soos ’n webadres nie."
+  },
+  "httpsOnly": {
+    "message": "Gebruik https vir enigiets wat nie op jou eie masjien is nie: die token gaan saam met elke versoek."
+  },
+  "tokenRefused": {
+    "message": "Postulo aanvaar nie hierdie token nie. Gaan dit na onder $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Hierdie token mag nie vaslê nie."
+  },
+  "tooMany": {
+    "message": "Te veel vasleggings in ’n kort tyd. Wag ’n minuut en probeer weer."
+  },
+  "answered": {
+    "message": "Postulo het $STATUS$ geantwoord.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "notPostulo": {
+    "message": "Daardie adres het geantwoord, maar nie as Postulo nie. Gaan die adres na, en enige aanmeldbladsy wat daarvoor staan."
+  },
+  "sendForReview": {
+    "message": "Stuur vir hersiening"
+  },
+  "offlineLabel": {
+    "message": "Maak asof Postulo nie bereik kan word nie"
+  },
+  "offlineOn": {
+    "message": "Die toetsskakelaar is aan: niks word na Postulo gestuur nie."
+  },
+  "languageLabel": {
+    "message": "Taal"
+  },
+  "extensionDescription": {
+    "message": "Postulo vir Thunderbird: posadvertensies uit jou e-pos, vir hersiening na jou eie Postulo gestuur."
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "saved": {
+    "message": "Gestoor. Hierdie Thunderbird is aan $HOST$ gekoppel.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Nog nie aan ’n Postulo gekoppel nie."
+  },
+  "messageHeading": {
+    "message": "Die boodskap op die skerm"
+  },
+  "noMessage": {
+    "message": "Geen boodskap is op die skerm nie. Maak een oop en maak dit dan weer oop."
+  },
+  "messageFrom": {
+    "message": "Van $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(geen onderwerp)"
+  },
+  "savedNoPermission": {
+    "message": "Gestoor, maar Thunderbird het toestemming geweier om dit te bereik; laat dit toe in die byvoeging se toestemmings."
+  },
+  "tokenHintScopes": {
+    "message": "Gemaak onder $PATH$ in Postulo. Om ’n posadvertensie vas te lê, is $CAPTURES$ nodig; om ’n boodskap in ’n vakature se geskiedenis te liasseer, is $BIND$ nodig. Merk net dié wat jy wil hê hierdie uitbreiding moet gebruik, en niks anders nie.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Die token word ongeënkripteer in hierdie Thunderbird-profiel gehou. Thunderbird se hoofwagwoord beskerm dit nie, en enigiemand wat die profielvouer kan lees, kan dit gebruik totdat jy dit onder $PATH$ in Postulo herroep.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Dit het nie die $CAPTURES$-omvang of die $BIND$-omvang nie, dus kan hierdie uitbreiding niks daarmee doen nie.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Hierdie token kan meer doen as wat hierdie uitbreiding nodig het ($EXTRA$). Dit word ongeënkripteer in hierdie profiel gehou: maak een met net die omvange hierbo genoem, en herroep hierdie een.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgetToken": {
+    "message": "Vergeet token"
+  },
+  "tokenForgotten": {
+    "message": "Die token is vergeet: dit word nie meer in hierdie Thunderbird-profiel gehou nie. Dit werk steeds totdat jy dit onder $PATH$ in Postulo herroep.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Thunderbird se berging vir Postulo is vol. Probeer weer nadat jy ’n paar data verwyder het, of herbegin Thunderbird."
+  },
+  "noAddress": {
+    "message": "Hierdie boodskap het geen skakel na ’n posadvertensie nie, dus is daar niks om vas te lê nie: Postulo het die posadvertensie se adres nodig om dit te lees."
+  },
+  "reading": {
+    "message": "Lees tans die boodskap…"
+  },
+  "whichAddress": {
+    "message": "Watter skakel is die posadvertensie?"
+  },
+  "titleLabel": {
+    "message": "Titel"
+  },
+  "companyLabel": {
+    "message": "Maatskappy"
+  },
+  "locationLabel": {
+    "message": "Plek"
+  },
+  "companyGuessed": {
+    "message": "Van die afsender geneem: verbeter dit as dit nie die werkgewer is nie."
+  },
+  "sendAddress": {
+    "message": "Stuur net die adres"
+  },
+  "sendAddressHint": {
+    "message": "Met net die adres haal Postulo die bladsy self op: dit tel teen jou vasleggingstoelae, en misluk vir ’n bladsy agter ’n aanmelding."
+  },
+  "previewing": {
+    "message": "Vra tans vir Postulo wat dit in hierdie boodskap lees…"
+  },
+  "capturedBefore": {
+    "message": "Postulo het reeds hierdie posadvertensie: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sending": {
+    "message": "Stuur tans…"
+  },
+  "sentDone": {
+    "message": "Vir hersiening gestuur: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "openReview": {
+    "message": "Maak die hersiening oop"
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: 1 posadvertensie wat uit e-pos vasgelê is, wag vir hersiening"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: $COUNT$ posadvertensies wat uit e-pos vasgelê is, wag vir hersiening",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Voeg ’n vakature van voor af by"
+  },
+  "severalMessages": {
+    "message": "Verskeie boodskappe is gekies. Kies een: een boodskap is een posadvertensie."
+  },
+  "capturesOfPosting": {
+    "message": "$COUNT$ vasleggings van hierdie posadvertensie",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Uit die boodskap “$SUBJECT$” van $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "openMessage": {
+    "message": "Maak die boodskap oop"
+  },
+  "messageGone": {
+    "message": "Daardie boodskap is nie meer in Thunderbird nie."
+  },
+  "seeAllCaptures": {
+    "message": "Sien al $COUNT$ in Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTitle": {
+    "message": "Lê ’n posadvertensie vas"
+  },
+  "noDraft": {
+    "message": "Daar is geen boodskap om hier vas te lê nie. Druk die vasleggingsknoppie op ’n boodskap."
+  },
+  "close": {
+    "message": "Maak toe"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo kan nie bereik word nie."
+  },
+  "offlineOff": {
+    "message": "Die toetsskakelaar is af."
+  },
+  "offlineHint": {
+    "message": "Vir toetsing. Terwyl dit aan is, word niks van Postulo gevra en niks na Postulo gestuur nie, en die opspringvenster se voetskrif wys ’n grys fles."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird werk vanlyn: niks word van Postulo gevra nie."
+  },
+  "tokenCanCapture": {
+    "message": "Dit kan posadvertensies vaslê."
+  },
+  "tokenCannotCapture": {
+    "message": "Dit kan nie posadvertensies vaslê nie: dit het nie die $SCOPE$-omvang nie.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Dit kan ’n boodskap in ’n vakature se geskiedenis liasseer."
+  },
+  "tokenCannotFile": {
+    "message": "Dit kan nie ’n boodskap in ’n vakature se geskiedenis liasseer nie: dit het nie die $SCOPE$-omvang nie, dus bied die opspringvenster dit nie aan nie.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Liasseer hierdie boodskap in ’n vakature"
+  },
+  "searchListings": {
+    "message": "Soek jou vakatures"
+  },
+  "suggested": {
+    "message": "Voorgestel"
+  },
+  "noListings": {
+    "message": "Geen vakature pas nie."
+  },
+  "subjectOnly": {
+    "message": "Stuur net die onderwerp"
+  },
+  "whatIsSent": {
+    "message": "Wat gestuur sal word"
+  },
+  "fileIt": {
+    "message": "Liasseer dit"
+  },
+  "filing": {
+    "message": "Liasseer tans…"
+  },
+  "filedInto": {
+    "message": "In “$LISTING$” geliasseer.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "alreadyFiled": {
+    "message": "Hierdie boodskap was reeds in die geskiedenis van “$LISTING$”: niks is bygevoeg nie.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Volg Thunderbird"
+  },
+  "languageHint": {
+    "message": "Elke taal behalwe Engels is ’n konsep wat nog geen spreker hersien het nie. Tree dadelik in werking, sonder Stoor. Die beskrywing in Thunderbird se lys van byvoegings bly in Thunderbird se taal."
+  },
+  "filedHere": {
+    "message": "Hierdie boodskap is hier geliasseer"
+  }
+}

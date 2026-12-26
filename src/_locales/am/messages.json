@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo ምላሽ ለመስጠት እየዘገየ ነው"
+  },
+  "waitingInPostulo": {
+    "message": "በPostulo ውስጥ ግምገማ በመጠባበቅ ላይ"
+  },
+  "nothingWaiting": {
+    "message": "ግምገማ የሚጠብቅ ምንም የለም።"
+  },
+  "lastListed": {
+    "message": "Postulo ለመጨረሻ ጊዜ እንደዘረዘራቸው፣ በ$WHEN$።",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "ወደ Postulo ለመድረስ ፈቃድ ከሌለ ምንም ሊላክ አይችልም።"
+  },
+  "instanceHint": {
+    "message": "የሚከፍቱበት አድራሻ። በዚህ ማሽን ላይ ካልሆነ በስተቀር https።"
+  },
+  "tokenPath": {
+    "message": "ቅንብሮች → የAPI ቶከኖች"
+  },
+  "tokenMissing": {
+    "message": "Postulo ያሳየዎትን ቶከን ይለጥፉ።"
+  },
+  "asking": {
+    "message": "ይህ ቶከን የማን እንደሆነ Postulo በመጠየቅ ላይ…"
+  },
+  "addressRefused": {
+    "message": "ወደዚያ አድራሻ ለመድረስ ፈቃድ አልተሰጠም።"
+  },
+  "tokenIs": {
+    "message": "ቶከን «$NAME$» ለ$OWNER$።",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "ቶከን «$NAME$» ለ$OWNER$ ($SCOPES$)።",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "የተጠቃሚ ስሙን እና የይለፍ ቃሉን ከአድራሻው ውስጥ ያውጡ: በጭራሽ አይገናኝም፣ የይለፍ ቃሉም በብቅ ባዩ መስኮት ውስጥ ይታያል።"
+  },
+  "enterAddress": {
+    "message": "የPostulo አድራሻዎን ያስገቡ።"
+  },
+  "notAnAddress": {
+    "message": "ያ የድር አድራሻ አይመስልም።"
+  },
+  "httpsOnly": {
+    "message": "በራስዎ ማሽን ላይ ላልሆነ ማንኛውም ነገር https ይጠቀሙ: ቶከኑ ከእያንዳንዱ ጥያቄ ጋር ይጓዛል።"
+  },
+  "tokenRefused": {
+    "message": "Postulo ይህን ቶከን አይቀበልም። በ$PATH$ ስር ያረጋግጡት።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "ይህ ቶከን ለመቅረጽ አልተፈቀደለትም።"
+  },
+  "tooMany": {
+    "message": "በአጭር ጊዜ ውስጥ በጣም ብዙ ቀረጻዎች። አንድ ደቂቃ ቆይተው እንደገና ይሞክሩ።"
+  },
+  "notPostulo": {
+    "message": "ያ አድራሻ ምላሽ ሰጥቷል፣ ግን እንደ Postulo አይደለም። አድራሻውን፣ እንዲሁም ከፊቱ ያለ ማንኛውንም የመግቢያ ገጽ ያረጋግጡ።"
+  },
+  "offlineLabel": {
+    "message": "Postulo ሊደረስበት እንደማይችል አድርገው ይስሩ"
+  },
+  "offlineOn": {
+    "message": "የሙከራ ማብሪያው በርቷል: ወደ Postulo ምንም አይላክም።"
+  },
+  "footerOnline": {
+    "message": "Postulo ምላሽ ይሰጣል"
+  },
+  "reviewHeading": {
+    "message": "ግምገማ ያስፈልጋል"
+  },
+  "settings": {
+    "message": "ቅንብሮች"
+  },
+  "setUp": {
+    "message": "ያዘጋጁት"
+  },
+  "capture": {
+    "message": "ይህን ማስታወቂያ ይቅረጹ"
+  },
+  "untitled": {
+    "message": "ርዕስ የሌለው ማስታወቂያ"
+  },
+  "optionsTitle": {
+    "message": "የPostulo ቅንብሮች"
+  },
+  "instanceLabel": {
+    "message": "የእርስዎ Postulo"
+  },
+  "tokenLabel": {
+    "message": "የAPI ቶከን"
+  },
+  "save": {
+    "message": "ያስቀምጡ"
+  },
+  "test": {
+    "message": "ይሞክሩ"
+  },
+  "answered": {
+    "message": "Postulo $STATUS$ መልሷል።",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "ለግምገማ ይላኩ"
+  },
+  "languageLabel": {
+    "message": "ቋንቋ"
+  },
+  "extensionDescription": {
+    "message": "Postulo ለThunderbird: ከኢሜይልዎ የተገኙ የሥራ ማስታወቂያዎች፣ ለግምገማ ወደ የራስዎ Postulo የሚላኩ።"
+  },
+  "saved": {
+    "message": "ተቀምጧል። ይህ Thunderbird ከ$HOST$ ጋር ተገናኝቷል።",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "ገና ከPostulo ጋር አልተገናኘም።"
+  },
+  "messageHeading": {
+    "message": "በማያ ገጹ ላይ ያለው መልእክት"
+  },
+  "noMessage": {
+    "message": "በማያ ገጹ ላይ ምንም መልእክት የለም። አንዱን ይክፈቱ፣ ከዚያ ይህን እንደገና ይክፈቱ።"
+  },
+  "savedNoPermission": {
+    "message": "ተቀምጧል፣ ነገር ግን Thunderbird ወደዚያ ለመድረስ ፈቃድ አልሰጠም፤ በተጨማሪ ፕሮግራሙ ፈቃዶች ውስጥ ይፍቀዱት።"
+  },
+  "tokenHintScopes": {
+    "message": "በPostulo ውስጥ በ$PATH$ ስር የተፈጠረ። ማስታወቂያ ለመቅረጽ $CAPTURES$ ያስፈልጋል፤ መልእክትን በማስታወቂያ ታሪክ ውስጥ ለማስቀመጥ $BIND$ ያስፈልጋል። ይህ ቅጥያ እንዲጠቀምባቸው የሚፈልጓቸውን ብቻ ምልክት ያድርጉ፣ ሌላ ምንም አይጨምሩ።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "ቶከኑ በዚህ የThunderbird መገለጫ ውስጥ ሳይመሰጠር ይቀመጣል። የThunderbird ዋና የይለፍ ቃል አይጠብቀውም፣ የመገለጫውን አቃፊ ማንበብ የሚችል ማንኛውም ሰው በPostulo ውስጥ በ$PATH$ ስር እስኪሽሩት ድረስ ሊጠቀምበት ይችላል።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "የ$CAPTURES$ ወሰንም ሆነ የ$BIND$ ወሰን ስለሌለው ይህ ቅጥያ በእሱ ምንም ማድረግ አይችልም።",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "ይህ ቶከን ይህ ቅጥያ ከሚያስፈልገው በላይ ማድረግ ይችላል ($EXTRA$)። በዚህ መገለጫ ውስጥ ሳይመሰጠር ይቀመጣል: ከላይ የተጠቀሱት ወሰኖች ብቻ ያሉት ቶከን ይፍጠሩ፣ ይህንንም ይሻሩ።",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "ቶከኑ ተረስቷል: ከአሁን በኋላ በዚህ የThunderbird መገለጫ ውስጥ አይቀመጥም። በPostulo ውስጥ በ$PATH$ ስር እስኪሽሩት ድረስ ግን አሁንም ይሠራል።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "የThunderbird ማከማቻ ለPostulo ሞልቷል። አንዳንድ ውሂብ ካስወገዱ በኋላ እንደገና ይሞክሩ፣ ወይም Thunderbird እንደገና ያስጀምሩ።"
+  },
+  "noAddress": {
+    "message": "ይህ መልእክት ወደ ማስታወቂያ የሚወስድ አገናኝ ስለሌለው የሚቀረጽ ነገር የለም: Postulo ማስታወቂያውን ለማንበብ አድራሻው ያስፈልገዋል።"
+  },
+  "whichAddress": {
+    "message": "ማስታወቂያው የትኛው አገናኝ ነው?"
+  },
+  "companyGuessed": {
+    "message": "ከላኪው የተወሰደ: አሠሪው ካልሆነ ያርሙት።"
+  },
+  "sendAddress": {
+    "message": "አድራሻውን ብቻ ይላኩ"
+  },
+  "sendAddressHint": {
+    "message": "አድራሻውን ብቻ መላክ Postulo ገጹን ራሱ እንዲያመጣ ያደርጋል: ከቀረጻ ኮታዎ ላይ ይቆጠራል፣ ከመግቢያ በስተጀርባ ላለ ገጽም አይሳካም።"
+  },
+  "previewing": {
+    "message": "Postulo በዚህ መልእክት ውስጥ ምን እንደሚያነብ በመጠየቅ ላይ…"
+  },
+  "capturedBefore": {
+    "message": "Postulo ይህን ማስታወቂያ አስቀድሞ ይዟል: $TITLE$።",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "ለግምገማ ተልኳል: $POSTING$።",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: ከኢሜይል የተቀረጸ 1 ማስታወቂያ ግምገማ በመጠባበቅ ላይ ነው"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: ከኢሜይል የተቀረጹ $COUNT$ ማስታወቂያዎች ግምገማ በመጠባበቅ ላይ ናቸው",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "ማስታወቂያ ከባዶ ያክሉ"
+  },
+  "severalMessages": {
+    "message": "በርካታ መልእክቶች ተመርጠዋል። አንዱን ይምረጡ: አንድ መልእክት አንድ ማስታወቂያ ነው።"
+  },
+  "capturesOfPosting": {
+    "message": "የዚህ ማስታወቂያ $COUNT$ ቀረጻዎች",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "ከ$SENDER$ የመጣው «$SUBJECT$» መልእክት",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "ያ መልእክት ከአሁን በኋላ በThunderbird ውስጥ የለም።"
+  },
+  "seeAllCaptures": {
+    "message": "በPostulo ውስጥ ሁሉንም $COUNT$ ይመልከቱ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "እዚህ የሚቀረጽ መልእክት የለም። በአንድ መልእክት ላይ የመቅረጫ አዝራሩን ይጫኑ።"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo ሊደረስበት አይችልም።"
+  },
+  "offlineOff": {
+    "message": "የሙከራ ማብሪያው ጠፍቷል።"
+  },
+  "offlineHint": {
+    "message": "ለሙከራ። ይህ በርቶ እያለ Postulo ምንም አይጠየቅም፣ ምንም አይላክለትም፣ የብቅ ባዩ መስኮት ግርጌም ግራጫ ብልቃጥ ያሳያል።"
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird ከመስመር ውጭ እየሠራ ነው: Postulo ምንም አይጠየቅም።"
+  },
+  "tokenCanCapture": {
+    "message": "ማስታወቂያዎችን መቅረጽ ይችላል።"
+  },
+  "tokenCannotCapture": {
+    "message": "ማስታወቂያዎችን መቅረጽ አይችልም: የ$SCOPE$ ወሰን የለውም።",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "መልእክትን በማስታወቂያ ታሪክ ውስጥ ማስቀመጥ ይችላል።"
+  },
+  "tokenCannotFile": {
+    "message": "መልእክትን በማስታወቂያ ታሪክ ውስጥ ማስቀመጥ አይችልም: የ$SCOPE$ ወሰን ስለሌለው ብቅ ባዩ መስኮት ይህን አያቀርብም።",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "ይህን መልእክት በማስታወቂያ ውስጥ ያስቀምጡ"
+  },
+  "subjectOnly": {
+    "message": "ርዕሱን ብቻ ይላኩ"
+  },
+  "whatIsSent": {
+    "message": "የሚላከው"
+  },
+  "alreadyFiled": {
+    "message": "ይህ መልእክት አስቀድሞ በ«$LISTING$» ታሪክ ውስጥ ነበር: ምንም አልታከለም።",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "ከእንግሊዝኛ በስተቀር እያንዳንዱ ቋንቋ ገና ማንም ተናጋሪ ያልገመገመው ረቂቅ ነው። «ያስቀምጡ» ሳያስፈልግ ወዲያውኑ ተግባራዊ ይሆናል። በThunderbird የተጨማሪ ፕሮግራሞች ዝርዝር ውስጥ ያለው መግለጫ በThunderbird ቋንቋ ይቆያል።"
+  },
+  "filedHere": {
+    "message": "ይህ መልእክት እዚህ ተቀምጧል"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "ከ$SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(ርዕሰ ጉዳይ የለም)"
+  },
+  "forgetToken": {
+    "message": "ቶከኑን ይርሱ"
+  },
+  "reading": {
+    "message": "መልእክቱን በማንበብ ላይ…"
+  },
+  "titleLabel": {
+    "message": "ርዕስ"
+  },
+  "companyLabel": {
+    "message": "ኩባንያ"
+  },
+  "locationLabel": {
+    "message": "ቦታ"
+  },
+  "sending": {
+    "message": "በመላክ ላይ…"
+  },
+  "openReview": {
+    "message": "ግምገማውን ይክፈቱ"
+  },
+  "openMessage": {
+    "message": "መልእክቱን ይክፈቱ"
+  },
+  "captureTitle": {
+    "message": "ማስታወቂያ ይቅረጹ"
+  },
+  "close": {
+    "message": "ይዝጉ"
+  },
+  "searchListings": {
+    "message": "ማስታወቂያዎችዎን ይፈልጉ"
+  },
+  "suggested": {
+    "message": "የተጠቆመ"
+  },
+  "noListings": {
+    "message": "የሚዛመድ ማስታወቂያ የለም።"
+  },
+  "fileIt": {
+    "message": "ያስገቡት"
+  },
+  "filing": {
+    "message": "በማስገባት ላይ…"
+  },
+  "filedInto": {
+    "message": "ወደ «$LISTING$» ገብቷል።",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$፣ $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "የThunderbirdን ይከተሉ"
+  }
+}

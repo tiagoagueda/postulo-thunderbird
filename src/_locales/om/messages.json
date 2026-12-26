@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo deebii kennuuf suutaa jira"
+  },
+  "waitingInPostulo": {
+    "message": "Postulo keessatti gamaaggama eegaa jira"
+  },
+  "nothingWaiting": {
+    "message": "Wanti gamaaggama eegu hin jiru."
+  },
+  "lastListed": {
+    "message": "Akkuma Postulo yeroo dhumaaf tarreessetti, gaafa $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Hayyama Postulo kee qunnamuu malee homaa erguun hin danda’amu."
+  },
+  "instanceHint": {
+    "message": "Teessoo ati ittiin bantu. Maashinii kana irratti yoo hojjechuu baate, https."
+  },
+  "tokenPath": {
+    "message": "Qindaa’inoota → Tookiniiwwan API"
+  },
+  "tokenMissing": {
+    "message": "Tookinii Postulo sitti agarsiise maxxansi."
+  },
+  "asking": {
+    "message": "Tookiniin kun kan eenyuu akka ta’e Postulo gaafachaa jira…"
+  },
+  "addressRefused": {
+    "message": "Hayyamni teessoo sana qunnamuu didameera."
+  },
+  "tokenIs": {
+    "message": "Tookinii “$NAME$” kan $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Tookinii “$NAME$” kan $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Maqaa fayyadamaa fi jecha darbii teessoo keessaa dhiisi: gonkumaa hin walqabatu, jechi darbiis foddaa xiqqaa keessatti mul’ata ture."
+  },
+  "enterAddress": {
+    "message": "Teessoo Postulo keetii galchi."
+  },
+  "notAnAddress": {
+    "message": "Kun teessoo marsariitii hin fakkaatu."
+  },
+  "httpsOnly": {
+    "message": "Wanta maashinii kee irra hin jirre hundaaf https fayyadami: tookinichi gaaffii hunda waliin deema."
+  },
+  "tokenRefused": {
+    "message": "Postulo tookinii kana hin fudhatu. $PATH$ jalatti sakatta’i.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Tookiniin kun waraabuuf hin hayyamamne."
+  },
+  "tooMany": {
+    "message": "Yeroo gabaabaa keessatti waraabbii garmalee baay’ee. Daqiiqaa tokko eegiitii irra deebi’ii yaali."
+  },
+  "notPostulo": {
+    "message": "Teessoon sun deebii kenneera, garuu akka Postulotti miti. Teessicha, akkasumas fuula seensaa isa dura jiraachuu danda’u sakatta’i."
+  },
+  "offlineLabel": {
+    "message": "Akka waan Postulo qunnamuun hin danda’amneetti hojjedhu"
+  },
+  "offlineOn": {
+    "message": "Filannoon yaalii dandeessifameera: gara Postulo homaa hin ergamu."
+  },
+  "footerOnline": {
+    "message": "Postulo deebii kennaa jira"
+  },
+  "reviewHeading": {
+    "message": "Gamaaggama barbaada"
+  },
+  "settings": {
+    "message": "Qindaa’inoota"
+  },
+  "setUp": {
+    "message": "Qindeessi"
+  },
+  "capture": {
+    "message": "Beeksisa hojii kana waraabi"
+  },
+  "untitled": {
+    "message": "Beeksisa hojii mata duree hin qabne"
+  },
+  "optionsTitle": {
+    "message": "Qindaa’inoota Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo kee"
+  },
+  "tokenLabel": {
+    "message": "Tookinii API"
+  },
+  "save": {
+    "message": "Olkaa’i"
+  },
+  "test": {
+    "message": "Yaali"
+  },
+  "answered": {
+    "message": "Postulo $STATUS$ deebiseera.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Gamaaggamaaf ergi"
+  },
+  "languageLabel": {
+    "message": "Afaan"
+  },
+  "extensionDescription": {
+    "message": "Postulo Thunderbird dhaaf: beeksisoota hojii imeelii kee keessaa, gamaaggamaaf gara Postulo mataa keetiitti ergaman."
+  },
+  "saved": {
+    "message": "Olkaa’ameera. Thunderbird kun $HOST$ waliin walqabateera.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Hanga ammaatti Postulotti hin walqabanne."
+  },
+  "messageHeading": {
+    "message": "Ergaa iskiriinii irra jiru"
+  },
+  "noMessage": {
+    "message": "Ergaan iskiriinii irra jiru hin jiru. Tokko bani, sana booda kana irra deebi’ii bani."
+  },
+  "savedNoPermission": {
+    "message": "Olkaa’ameera; garuu Thunderbird hayyama isa qunnamuu dideera. Hayyamoota ekisteenshinichaa keessatti hayyami."
+  },
+  "tokenHintScopes": {
+    "message": "Postulo keessatti $PATH$ jalatti uumama. Beeksisa hojii waraabuun $CAPTURES$ barbaada; ergaa seenaa beeksisa hojii keessa galchuun $BIND$ barbaada. Kan ekisteenshiniin kun akka fayyadamu barbaaddu qofa mallatteessi, kan biraa homaa hin mallatteessin.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Tookinichi piroofaayilii Thunderbird kana keessatti utuu hin icciitaa’in olkaa’ama. Jechi darbii muummeen Thunderbird isa hin eegu; namni ukaankaa piroofaayilichaa dubbisuu danda’u kamiyyuus hanga ati Postulo keessatti $PATH$ jalatti mulqitutti itti fayyadamuu danda’a.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Daangaa hayyamaa $CAPTURES$ ykn $BIND$ tokkollee hin qabu; kanaaf ekisteenshiniin kun ittiin homaa hojjechuu hin danda’u.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Tookiniin kun waan ekisteenshiniin kun barbaadu caalaa hojjechuu danda’a ($EXTRA$). Piroofaayilii kana keessatti utuu hin icciitaa’in olkaa’ama: tookinii daangaawwan hayyamaa armaan olitti maqaan dhahaman qofa qabu uumi, isa kana immoo mulqi.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Tookinichi irraanfatameera: kana booda piroofaayilii Thunderbird kana keessatti hin olkaa’amu. Hanga ati Postulo keessatti $PATH$ jalatti mulqitutti garuu ammas ni hojjeta.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Bakki kuusaa Thunderbird kan Postulo guuteera. Deetaa muraasa erga keessaa baaftee booda irra deebi’ii yaali, ykn Thunderbird irra deebi’ii kaasi."
+  },
+  "noAddress": {
+    "message": "Ergaan kun liinkii beeksisa hojii hin qabu; kanaaf wanti waraabamu hin jiru: Postulo dubbisuuf teessoo beeksisichaa barbaada."
+  },
+  "whichAddress": {
+    "message": "Liinkiin beeksisa hojii isa kami?"
+  },
+  "companyGuessed": {
+    "message": "Ergaa kana kan erge irraa fudhatame: yoo hojjechiisaa hin taane sirreessi."
+  },
+  "sendAddress": {
+    "message": "Teessoo qofa ergi"
+  },
+  "sendAddressHint": {
+    "message": "Yoo teessoon qofti ergame, Postulo ofumaan fuulicha fida: kun daangaa waraabbii keetii keessaa lakkaa’ama, fuula seensa barbaadu irrattis hin milkaa’u."
+  },
+  "previewing": {
+    "message": "Ergaa kana keessaa maal akka dubbisu Postulo gaafachaa jira…"
+  },
+  "capturedBefore": {
+    "message": "Postulo beeksisa hojii kana duraanuu qaba: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Gamaaggamaaf ergameera: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: beeksisni hojii 1 imeelii irraa waraabame gamaaggama eegaa jira"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: beeksisni hojii $COUNT$ imeelii irraa waraabaman gamaaggama eegaa jiru",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Beeksisa hojii duwwaa irraa jalqabii dabali"
+  },
+  "severalMessages": {
+    "message": "Ergaawwan hedduun filatamaniiru. Tokko fili: ergaan tokko beeksisa hojii tokko dha."
+  },
+  "capturesOfPosting": {
+    "message": "Waraabbii $COUNT$ kan beeksisa hojii kanaa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Ergaa “$SUBJECT$” kan $SENDER$ irraa",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Ergaan sun kana booda Thunderbird keessa hin jiru."
+  },
+  "seeAllCaptures": {
+    "message": "Hunda isaanii $COUNT$ Postulo keessatti ilaali",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Ergaan asitti waraabamu hin jiru. Ergaa tokko irratti qabduu waraabbii cuqaasi."
+  },
+  "postuloUnreachable": {
+    "message": "Postulo qunnamuun hin danda’amu."
+  },
+  "offlineOff": {
+    "message": "Filannoon yaalii dhaamsameera."
+  },
+  "offlineHint": {
+    "message": "Yaaliif. Yeroo kun dandeessifametti Postulo homaa hin gaafatamu, homaas itti hin ergamu; jalli foddaa xiqqaas bilqaaxxii laaboraatorii daalacha agarsiisa."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird toora ala hojjechaa jira: Postulo homaa hin gaafatamu."
+  },
+  "tokenCanCapture": {
+    "message": "Beeksisoota hojii waraabuu danda’a."
+  },
+  "tokenCannotCapture": {
+    "message": "Beeksisoota hojii waraabuu hin danda’u: daangaa hayyamaa $SCOPE$ hin qabu.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Ergaa seenaa beeksisa hojii keessa galchuu danda’a."
+  },
+  "tokenCannotFile": {
+    "message": "Ergaa seenaa beeksisa hojii keessa galchuu hin danda’u: daangaa hayyamaa $SCOPE$ hin qabu; kanaaf foddaan xiqqaan hin dhiyeessu.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Ergaa kana beeksisa hojii keessa galchi"
+  },
+  "subjectOnly": {
+    "message": "Mata duree qofa ergi"
+  },
+  "whatIsSent": {
+    "message": "Wanta ergamu"
+  },
+  "alreadyFiled": {
+    "message": "Ergaan kun duraanuu seenaa “$LISTING$” keessa jira: homaa hin dabalamne.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Afaan Ingiliffaa malee afaanonni hundi wixinee dubbataan tokkollee hanga ammaatti hin gamaaggamnee dha. Olkaa’i malee battaluma hojiirra oola. Ibsi tarreeffama ekisteenshinii Thunderbird keessa jiru afaan Thunderbirdiin hafa."
+  },
+  "filedHere": {
+    "message": "Ergaan kun as keessa galeera"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "$SENDER$ irraa",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(mata duree hin qabu)"
+  },
+  "forgetToken": {
+    "message": "Tookinii irraanfadhu"
+  },
+  "reading": {
+    "message": "Ergaa dubbisaa jira…"
+  },
+  "titleLabel": {
+    "message": "Mata duree"
+  },
+  "companyLabel": {
+    "message": "Dhaabbata"
+  },
+  "locationLabel": {
+    "message": "Bakka"
+  },
+  "sending": {
+    "message": "Ergaa jira…"
+  },
+  "openReview": {
+    "message": "Gamaaggama isaa bani"
+  },
+  "openMessage": {
+    "message": "Ergaa bani"
+  },
+  "captureTitle": {
+    "message": "Beeksisa hojii waraabi"
+  },
+  "close": {
+    "message": "Cufi"
+  },
+  "searchListings": {
+    "message": "Beeksisoota hojii kee keessa barbaadi"
+  },
+  "suggested": {
+    "message": "Yaada dhiyaate"
+  },
+  "noListings": {
+    "message": "Beeksisni hojii walsimu hin jiru."
+  },
+  "fileIt": {
+    "message": "Itti dabali"
+  },
+  "filing": {
+    "message": "Itti dabalaa jira…"
+  },
+  "filedInto": {
+    "message": "“$LISTING$” jalatti dabalameera.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Afaan Thunderbird hordofi"
+  }
+}

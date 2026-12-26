@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo ń pẹ́ kí ó tó dáhùn"
+  },
+  "waitingInPostulo": {
+    "message": "Ń dúró de àyẹ̀wò nínú Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Kò sí ohun tó ń dúró de àyẹ̀wò."
+  },
+  "lastListed": {
+    "message": "Bí Postulo ṣe tò wọ́n kẹ́yìn, ní $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Láìsí àṣẹ láti dé ọ̀dọ̀ Postulo yín, a kò lè fi nǹkan kan ránṣẹ́."
+  },
+  "instanceHint": {
+    "message": "Àdírẹ́sì tí ẹ fi ń ṣí i. https, àyàfi tí ó bá ń ṣiṣẹ́ lórí ẹ̀rọ yìí."
+  },
+  "tokenPath": {
+    "message": "Ètò → Àwọn token API"
+  },
+  "tokenMissing": {
+    "message": "Ẹ lẹ token tí Postulo fi hàn yín."
+  },
+  "asking": {
+    "message": "Ń béèrè lọ́wọ́ Postulo ẹni tí token yìí jẹ́…"
+  },
+  "addressRefused": {
+    "message": "Wọ́n kọ àṣẹ láti dé àdírẹ́sì yẹn."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” fún $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” fún $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Ẹ yọ orúkọ aṣàmúlò àti ọ̀rọ̀ aṣínà kúrò nínú àdírẹ́sì náà: kò ní sopọ̀ láéláé, a ó sì fi ọ̀rọ̀ aṣínà náà hàn nínú fèrèsé kékeré náà."
+  },
+  "enterAddress": {
+    "message": "Ẹ tẹ àdírẹ́sì Postulo yín."
+  },
+  "notAnAddress": {
+    "message": "Ìyẹn kò jọ àdírẹ́sì wẹ́ẹ̀bù."
+  },
+  "httpsOnly": {
+    "message": "Ẹ lo https fún ohunkóhun tí kò sí lórí ẹ̀rọ tiyín: token náà ń bá ìbéèrè kọ̀ọ̀kan rìn."
+  },
+  "tokenRefused": {
+    "message": "Postulo kò gba token yìí. Ẹ ṣàyẹ̀wò rẹ̀ lábẹ́ $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Token yìí kò ní àṣẹ láti mú nǹkan wọlé."
+  },
+  "tooMany": {
+    "message": "Ìmúwọlé ti pọ̀ jù láàárín àkókò kúkúrú. Ẹ dúró fún ìṣẹ́jú kan kí ẹ sì tún gbìyànjú."
+  },
+  "notPostulo": {
+    "message": "Àdírẹ́sì yẹn dáhùn, ṣùgbọ́n kì í ṣe bí Postulo. Ẹ ṣàyẹ̀wò àdírẹ́sì náà, àti ojú-ìwé ìwọlé èyíkéyìí tó wà níwájú rẹ̀."
+  },
+  "offlineLabel": {
+    "message": "Ṣe bí ẹni pé a kò lè dé ọ̀dọ̀ Postulo"
+  },
+  "offlineOn": {
+    "message": "Bọ́tìnnì ìdánwò wà ní títàn: a kò fi nǹkan kan ránṣẹ́ sí Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo ń dáhùn"
+  },
+  "reviewHeading": {
+    "message": "Ó nílò àyẹ̀wò"
+  },
+  "settings": {
+    "message": "Ètò"
+  },
+  "setUp": {
+    "message": "Ṣètò rẹ̀"
+  },
+  "capture": {
+    "message": "Mú ìkéde iṣẹ́ yìí wọlé"
+  },
+  "untitled": {
+    "message": "Ìkéde iṣẹ́ aláìní àkọlé"
+  },
+  "optionsTitle": {
+    "message": "Ètò Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yín"
+  },
+  "tokenLabel": {
+    "message": "Token API"
+  },
+  "save": {
+    "message": "Fi pamọ́"
+  },
+  "test": {
+    "message": "Dánwò"
+  },
+  "answered": {
+    "message": "Postulo dáhùn pẹ̀lú $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Fi ránṣẹ́ fún àyẹ̀wò"
+  },
+  "languageLabel": {
+    "message": "Èdè"
+  },
+  "extensionDescription": {
+    "message": "Postulo fún Thunderbird: àwọn ìkéde iṣẹ́ láti inú ímeèlì yín, tí a fi ránṣẹ́ sí Postulo tiyín fún àyẹ̀wò."
+  },
+  "saved": {
+    "message": "Ti fi pamọ́. Thunderbird yìí ti so pọ̀ mọ́ $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "A kò tíì so mọ́ Postulo kankan."
+  },
+  "messageHeading": {
+    "message": "Ìfiránṣẹ́ tó wà lójú iboju"
+  },
+  "noMessage": {
+    "message": "Kò sí ìfiránṣẹ́ lójú iboju. Ẹ ṣí ọ̀kan, lẹ́yìn náà ẹ tún ṣí èyí."
+  },
+  "savedNoPermission": {
+    "message": "Ti fi pamọ́, ṣùgbọ́n Thunderbird kọ̀ láti fúnni ní àṣẹ láti dé ọ̀dọ̀ rẹ̀; ẹ fàyè gbà á nínú àwọn àṣẹ àfikún náà."
+  },
+  "tokenHintScopes": {
+    "message": "A ṣe é lábẹ́ $PATH$ nínú Postulo. Mímú ìkéde iṣẹ́ wọlé nílò $CAPTURES$; fífi ìfiránṣẹ́ sínú ìtàn ìkéde iṣẹ́ kan nílò $BIND$. Ẹ sàmì sí àwọn tí ẹ fẹ́ kí àfikún yìí lò nìkan, kò sì sí nǹkan mìíràn.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "A ń tọ́jú token náà láìsí kóòdù àṣírí nínú prófáìlì Thunderbird yìí. Ọ̀rọ̀ aṣínà àkọ́kọ́ Thunderbird kò dáàbò bò ó, ẹnikẹ́ni tí ó bá lè ka fódà prófáìlì náà sì lè lò ó títí ẹ ó fi gbà á padà lábẹ́ $PATH$ nínú Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Kò ní ààlà àṣẹ $CAPTURES$ tàbí ààlà àṣẹ $BIND$, nítorí náà àfikún yìí kò lè fi ṣe nǹkan kan.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Token yìí lè ṣe ju ohun tí àfikún yìí nílò lọ ($EXTRA$). A ń tọ́jú rẹ̀ láìsí kóòdù àṣírí nínú prófáìlì yìí: ẹ ṣe ọ̀kan tí ó ní àwọn ààlà àṣẹ tí a dárúkọ lókè nìkan, kí ẹ sì gba èyí padà.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "A ti gbàgbé token náà: a kò tọ́jú rẹ̀ sínú prófáìlì Thunderbird yìí mọ́. Ó ṣì ń ṣiṣẹ́ títí ẹ ó fi gbà á padà lábẹ́ $PATH$ nínú Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Ibi ìpamọ́ Thunderbird fún Postulo ti kún. Ẹ tún gbìyànjú lẹ́yìn tí ẹ bá ti yọ dátà díẹ̀ kúrò, tàbí kí ẹ tún Thunderbird bẹ̀rẹ̀."
+  },
+  "noAddress": {
+    "message": "Ìfiránṣẹ́ yìí kò ní ìjápọ̀ sí ìkéde iṣẹ́ kankan, nítorí náà kò sí nǹkan láti mú wọlé: Postulo nílò àdírẹ́sì ìkéde iṣẹ́ náà láti kà á."
+  },
+  "whichAddress": {
+    "message": "Ìjápọ̀ wo ni ìkéde iṣẹ́ náà?"
+  },
+  "companyGuessed": {
+    "message": "A mú un láti ọ̀dọ̀ olùfiránṣẹ́: ẹ ṣàtúnṣe rẹ̀ tí kì í bá ṣe agbanisíṣẹ́ náà."
+  },
+  "sendAddress": {
+    "message": "Fi àdírẹ́sì nìkan ránṣẹ́"
+  },
+  "sendAddressHint": {
+    "message": "Àdírẹ́sì nìkan ń mú kí Postulo fúnra rẹ̀ mú ojú-ìwé náà wá: ó ń ka sí iye ìmúwọlé tí a fàyè gbà fún yín, kò sì ní ṣiṣẹ́ fún ojú-ìwé tí ó wà lẹ́yìn ìwọlé."
+  },
+  "previewing": {
+    "message": "Ń béèrè lọ́wọ́ Postulo ohun tí ó kà nínú ìfiránṣẹ́ yìí…"
+  },
+  "capturedBefore": {
+    "message": "Postulo ti ní ìkéde iṣẹ́ yìí tẹ́lẹ̀: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Ti fi ránṣẹ́ fún àyẹ̀wò: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: ìkéde iṣẹ́ 1 tí a mú wọlé láti inú ímeèlì ń dúró de àyẹ̀wò"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: ìkéde iṣẹ́ $COUNT$ tí a mú wọlé láti inú ímeèlì ń dúró de àyẹ̀wò",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Ṣàfikún ìkéde iṣẹ́ láti ìbẹ̀rẹ̀"
+  },
+  "severalMessages": {
+    "message": "A ti yan ìfiránṣẹ́ mélòó kan. Ẹ yan ọ̀kan: ìfiránṣẹ́ kan jẹ́ ìkéde iṣẹ́ kan."
+  },
+  "capturesOfPosting": {
+    "message": "Ìmúwọlé $COUNT$ ti ìkéde iṣẹ́ yìí",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Láti inú ìfiránṣẹ́ “$SUBJECT$” láti ọ̀dọ̀ $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Ìfiránṣẹ́ yẹn kò sí nínú Thunderbird mọ́."
+  },
+  "seeAllCaptures": {
+    "message": "Wo gbogbo $COUNT$ nínú Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Kò sí ìfiránṣẹ́ láti mú wọlé níbí. Ẹ tẹ bọ́tìnnì ìmúwọlé lórí ìfiránṣẹ́ kan."
+  },
+  "postuloUnreachable": {
+    "message": "A kò lè dé ọ̀dọ̀ Postulo."
+  },
+  "offlineOff": {
+    "message": "Bọ́tìnnì ìdánwò wà ní pípa."
+  },
+  "offlineHint": {
+    "message": "Fún ìdánwò. Nígbà tí èyí bá wà ní títàn, a kò béèrè nǹkan kan lọ́wọ́ Postulo, a kò sì fi nǹkan kan ránṣẹ́ sí i, ìsàlẹ̀ fèrèsé kékeré náà sì ń fi ìgò eérú hàn."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird ń ṣiṣẹ́ láìsí ìsopọ̀: a kò béèrè nǹkan kan lọ́wọ́ Postulo."
+  },
+  "tokenCanCapture": {
+    "message": "Ó lè mú àwọn ìkéde iṣẹ́ wọlé."
+  },
+  "tokenCannotCapture": {
+    "message": "Kò lè mú àwọn ìkéde iṣẹ́ wọlé: kò ní ààlà àṣẹ $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Ó lè fi ìfiránṣẹ́ kan sínú ìtàn ìkéde iṣẹ́ kan."
+  },
+  "tokenCannotFile": {
+    "message": "Kò lè fi ìfiránṣẹ́ kan sínú ìtàn ìkéde iṣẹ́ kan: kò ní ààlà àṣẹ $SCOPE$, nítorí náà fèrèsé kékeré náà kò fi í lọ̀.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Fi ìfiránṣẹ́ yìí sínú ìkéde iṣẹ́ kan"
+  },
+  "subjectOnly": {
+    "message": "Fi àkọlé nìkan ránṣẹ́"
+  },
+  "whatIsSent": {
+    "message": "Ohun tí a ó fi ránṣẹ́"
+  },
+  "alreadyFiled": {
+    "message": "Ìfiránṣẹ́ yìí ti wà nínú ìtàn “$LISTING$” tẹ́lẹ̀: a kò ṣàfikún nǹkan kan.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Gbogbo èdè àfi Gẹ̀ẹ́sì jẹ́ àkọsílẹ̀ àìpé tí olùsọ èdè kankan kò tíì ṣàyẹ̀wò. Ó ń ṣiṣẹ́ lẹ́sẹ̀kẹsẹ̀, láìsí Fi pamọ́. Àpèjúwe tó wà nínú àtòjọ àwọn àfikún Thunderbird ń wà ní èdè Thunderbird."
+  },
+  "filedHere": {
+    "message": "A ti fi ìfiránṣẹ́ yìí síbí"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Láti ọ̀dọ̀ $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(kò sí kókó ọ̀rọ̀)"
+  },
+  "forgetToken": {
+    "message": "Gbàgbé token"
+  },
+  "reading": {
+    "message": "Ń ka ìfiránṣẹ́ náà…"
+  },
+  "titleLabel": {
+    "message": "Àkọlé"
+  },
+  "companyLabel": {
+    "message": "Ilé-iṣẹ́"
+  },
+  "locationLabel": {
+    "message": "Ibi"
+  },
+  "sending": {
+    "message": "Ń fi ránṣẹ́…"
+  },
+  "openReview": {
+    "message": "Ṣí àyẹ̀wò rẹ̀"
+  },
+  "openMessage": {
+    "message": "Ṣí ìfiránṣẹ́ náà"
+  },
+  "captureTitle": {
+    "message": "Mú ìkéde iṣẹ́ wọlé"
+  },
+  "close": {
+    "message": "Pa dé"
+  },
+  "searchListings": {
+    "message": "Wá nínú àwọn ìkéde iṣẹ́ yín"
+  },
+  "suggested": {
+    "message": "Àbá"
+  },
+  "noListings": {
+    "message": "Kò sí ìkéde iṣẹ́ tó bá a mu."
+  },
+  "fileIt": {
+    "message": "Fi kún un"
+  },
+  "filing": {
+    "message": "Ń fi kún un…"
+  },
+  "filedInto": {
+    "message": "Ti fi kún “$LISTING$”.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Tẹ̀lé Thunderbird"
+  }
+}

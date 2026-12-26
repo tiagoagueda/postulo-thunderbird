@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo ina ɓooya hade mum jaabaade"
+  },
+  "waitingInPostulo": {
+    "message": "Ina fada ƴeewtiteede e Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Hay huunde fadaani ƴeewtiteede."
+  },
+  "lastListed": {
+    "message": "No Postulo winndirnoo ɗum en nih cakkitol, ñalnde $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "So alaa yamiroore jokkondirde e Postulo maa, hay huunde waawaa neldeede."
+  },
+  "instanceHint": {
+    "message": "Ñiiɓirde ɗo udditirtaa mo ɗoo. https, so wonaa o dognata ko e oo ordinateer."
+  },
+  "tokenPath": {
+    "message": "Teelte → Jetoŋuuji API"
+  },
+  "tokenMissing": {
+    "message": "Ɗakku jetoŋ mo Postulo holli maa oo."
+  },
+  "asking": {
+    "message": "Ina naamnoo Postulo hol mo jeyi oo jetoŋ…"
+  },
+  "addressRefused": {
+    "message": "Yamiroore jokkondirde e ndeen ñiiɓirde salaama."
+  },
+  "tokenIs": {
+    "message": "Jetoŋ “$NAME$” ngam $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Jetoŋ “$NAME$” ngam $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Hoto waɗ innde kuutoro e finnde e nder ñiiɓirde ndee: jokkondiral ngal gasataa abada, tee finnde ndee hollirte e henorde tokosere ndee."
+  },
+  "enterAddress": {
+    "message": "Winndu ñiiɓirde Postulo maa."
+  },
+  "notAnAddress": {
+    "message": "Ɗuum nanndaani e ñiiɓirde geese."
+  },
+  "httpsOnly": {
+    "message": "Huutoro https ngam kala ko wonaani e ordinateer maa hoore mum: jetoŋ oo ina yahda e ɗaɓɓaande sarworde kala."
+  },
+  "tokenRefused": {
+    "message": "Postulo jaɓataa oo jetoŋ. Ƴeewto mo e $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Oo jetoŋ yamiraaka nanngude."
+  },
+  "tooMany": {
+    "message": "Nanngaaɗe keewɗe haa ɓurti e dumunna daɓɓo. Fad hoƴom gooto, etoɗaa goɗngol."
+  },
+  "notPostulo": {
+    "message": "Ndeen ñiiɓirde jaabiima, kono wonaa hono Postulo. Ƴeewto ñiiɓirde ndee, e hello ceŋagol kala gonngo yeeso mum."
+  },
+  "offlineLabel": {
+    "message": "Waɗ hono so tawii jokkondiral e Postulo gasataa"
+  },
+  "offlineOn": {
+    "message": "Hurmingol etagol ngol ina hurminaa: hay huunde neldetaake Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo ina jaaboo"
+  },
+  "reviewHeading": {
+    "message": "Ina sokli ƴeewtiteede"
+  },
+  "settings": {
+    "message": "Teelte"
+  },
+  "setUp": {
+    "message": "Heblu ɗum"
+  },
+  "capture": {
+    "message": "Nanngu ngal jeeyngal"
+  },
+  "untitled": {
+    "message": "Jeeyngal golle ngal alaa tiitoonde"
+  },
+  "optionsTitle": {
+    "message": "Teelte Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo maa"
+  },
+  "tokenLabel": {
+    "message": "Jetoŋ API"
+  },
+  "save": {
+    "message": "Danndu"
+  },
+  "test": {
+    "message": "Eto"
+  },
+  "answered": {
+    "message": "Postulo jaabiima $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Neldu ngam ƴeewtiteede"
+  },
+  "languageLabel": {
+    "message": "Ɗemngal"
+  },
+  "extensionDescription": {
+    "message": "Postulo ngam Thunderbird: jeeyle golle iwde e iimeeluuji maa, neldaaɗe Postulo maa ngam ƴeewtiteede."
+  },
+  "saved": {
+    "message": "Danndaama. Ndee Thunderbird jokkondiraama e $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Jokkondiraaka tawo e Postulo."
+  },
+  "messageHeading": {
+    "message": "Nelal gonngal e yaynirde ndee"
+  },
+  "noMessage": {
+    "message": "Alaa nelal gonngal e yaynirde ndee. Uddit gootal, caggal ɗuum uddit ɗum ɗoo kadi."
+  },
+  "savedNoPermission": {
+    "message": "Danndaama, kono Thunderbird salii yamirde jokkondirde e mum; yamir ɗum e jamirooje ɓeyditere ndee."
+  },
+  "tokenHintScopes": {
+    "message": "Sosetee ko e $PATH$ e nder Postulo. Nanngude jeeyngal golle ina sokli $CAPTURES$; mooftude nelal e aslol fartaŋŋe golle ina sokli $BIND$. Maantu tan ko njiɗ-ɗaa ndee ɓeyditere huutoroo, hoto maantu goɗɗum.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Jetoŋ oo ina mooftee e oo profil Thunderbird tawa sifraaka. Finnde mawnde Thunderbird reenataa mo, tee kala baawɗo janngude dosiyee profil oo ina waawi huutoraade mo haa nde ittu-ɗaa yamiroore makko e $PATH$ e nder Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Jogaaki keerol yamiroore $CAPTURES$, jogaaki keerol yamiroore $BIND$, ɗuum waɗi ndee ɓeyditere waawaa waɗde hay huunde e mum.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Oo jetoŋ ina waawi waɗde ko ɓuri ko ndee ɓeyditere sokli ($EXTRA$). Ina mooftee e oo profil tawa sifraaka: sos gooto jogiiɗo tan keeri yamiroore innaaɗi dow ɗoo, ittaa yamiroore oo.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Jetoŋ oo yejjitaama: mooftaaka hankadi e oo profil Thunderbird. Ina golla haa jooni haa nde ittu-ɗaa yamiroore makko e $PATH$ e nder Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Mooftirde Thunderbird ngam Postulo heewii. Eto goɗngol caggal nde ittu-ɗaa won e keɓe, walla hurmintin Thunderbird."
+  },
+  "noAddress": {
+    "message": "Ngal nelal alaa jokkorde fayde e jeeyngal golle, ɗuum waɗi alaa ko nanngetee: Postulo ina sokli ñiiɓirde jeeyngal ngal ngam janngude ngal."
+  },
+  "whichAddress": {
+    "message": "Hol jokkorde woni jeeyngal golle ngal?"
+  },
+  "companyGuessed": {
+    "message": "Ƴettaama ko e neldunooɗo oo: feewnit ɗum so wonaa gollinoowo oo."
+  },
+  "sendAddress": {
+    "message": "Neldu ñiiɓirde ndee tan"
+  },
+  "sendAddressHint": {
+    "message": "So ko ñiiɓirde ndee tan neldaa, Postulo adda hello ngoo e hoore mum: ina limtee e keerol nanngaaɗe maa, tee ina horoo ngam hello gonngo caggal ceŋagol."
+  },
+  "previewing": {
+    "message": "Ina naamnoo Postulo ko janngi e ngal nelal…"
+  },
+  "capturedBefore": {
+    "message": "Postulo ina jogii ngal jeeyngal ko adii ɗoo: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Neldaama ngam ƴeewtiteede: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: jeeyngal golle 1 nanngangal e iimeel ina fada ƴeewtiteede"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: jeeyle golle $COUNT$ nanngaaɗe e iimeel ina pada ƴeewtiteede",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Ɓeydu fartaŋŋe golle gila e fuɗɗorde"
+  },
+  "severalMessages": {
+    "message": "Nele keewɗe cuɓaama. Suɓo gootal: nelal gootal ko jeeyngal golle gootal."
+  },
+  "capturesOfPosting": {
+    "message": "Nanngaaɗe $COUNT$ ngal jeeyngal",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Iwde e nelal \"$SUBJECT$\" ngal $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Ngaal nelal wontaani e Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Ƴeew $COUNT$ ɗee fof e Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Alaa ɗoo nelal nanngeteengal. Dobo butoŋ nanngugol oo e dow nelal."
+  },
+  "postuloUnreachable": {
+    "message": "Jokkondiral e Postulo gasataa."
+  },
+  "offlineOff": {
+    "message": "Hurmingol etagol ngol ina ñifaa."
+  },
+  "offlineHint": {
+    "message": "Ngam etaade. So ɗum ina hurminaa, hay huunde naamnetaake Postulo, hay huunde neldetaake ɗum, tee les henorde tokosere ndee ina hollira butelel puri."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird gollata ko tawa seŋaaki e enternet: hay huunde naamnetaake Postulo."
+  },
+  "tokenCanCapture": {
+    "message": "Ina waawi nanngude jeeyle golle."
+  },
+  "tokenCannotCapture": {
+    "message": "Waawaa nanngude jeeyle golle: alaa keerol yamiroore $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Ina waawi mooftude nelal e aslol fartaŋŋe golle."
+  },
+  "tokenCannotFile": {
+    "message": "Waawaa mooftude nelal e aslol fartaŋŋe golle: alaa keerol yamiroore $SCOPE$, ɗuum waɗi henorde tokosere ndee hollirtaa ɗum.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Mooftu ngal nelal e fartaŋŋe golle"
+  },
+  "subjectOnly": {
+    "message": "Neldu tiitoonde ndee tan"
+  },
+  "whatIsSent": {
+    "message": "Ko neldetee"
+  },
+  "alreadyFiled": {
+    "message": "Ngal nelal ina wonnoo ko adii ɗoo e aslol \"$LISTING$\": hay huunde ɓeydaaka.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Ɗemngal kala so wonaa Engeleere ko buruyoŋ mo hay kaalɗo ɗemngal gooto ƴeewtitaani tawo. Ina huutoree ɗoon e ɗoon, tawa a dobaani Danndu. Sifaa gonɗo e doggol ɓeyditte Thunderbird oo ina heddoo e ɗemngal Thunderbird."
+  },
+  "filedHere": {
+    "message": "Ngal nelal ina mooftaa ɗoo"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Iwde e $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(tiitoonde alaa)"
+  },
+  "forgetToken": {
+    "message": "Yejjit jetoŋ oo"
+  },
+  "reading": {
+    "message": "Nelal ngal ina janngee…"
+  },
+  "titleLabel": {
+    "message": "Tiitoonde"
+  },
+  "companyLabel": {
+    "message": "Sosiyetee"
+  },
+  "locationLabel": {
+    "message": "Nokku"
+  },
+  "sending": {
+    "message": "Ina neldee…"
+  },
+  "openReview": {
+    "message": "Uddit hello ƴeewtitgol mum"
+  },
+  "openMessage": {
+    "message": "Uddit nelal ngal"
+  },
+  "captureTitle": {
+    "message": "Nanngu jeeyngal golle"
+  },
+  "close": {
+    "message": "Uddu"
+  },
+  "searchListings": {
+    "message": "Yiylo e fartaŋŋeeji maa"
+  },
+  "suggested": {
+    "message": "Wasiyaama"
+  },
+  "noListings": {
+    "message": "Hay fartaŋŋe golle gooto yahdaani."
+  },
+  "fileIt": {
+    "message": "Waɗ ɗum e aslol"
+  },
+  "filing": {
+    "message": "Ina waɗee e aslol…"
+  },
+  "filedInto": {
+    "message": "Waɗaama e \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Rew Thunderbird"
+  }
+}

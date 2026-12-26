@@ -1,24 +1,24 @@
 {
   "capture": {
-    "message": "Kupata barua hii"
+    "message": "Nasa tangazo hili"
   },
   "save": {
-    "message": "Kuokoa kuokoa kuokoa"
+    "message": "Hifadhi"
   },
   "savedNoPermission": {
-    "message": "Na Kuokoa: Ni kuashiria kwenye mambo waliyo tihaniwa nayo watu wale."
+    "message": "Imehifadhiwa, lakini Thunderbird ilikataa ruhusa ya kuifikia; iruhusu katika ruhusa za kiongezi."
   },
   "tokenPath": {
-    "message": "Mipangilio ya API"
+    "message": "Mipangilio → Tokeni za API"
   },
   "actionTitle": {
-    "message": "Orodha ya"
+    "message": "Postulo"
   },
   "noSubject": {
-    "message": "(hakuna tatizo)"
+    "message": "(hakuna kichwa)"
   },
   "saved": {
-    "message": "Kuwaokoa. Hii ina uhusiano na $HOST$.",
+    "message": "Imehifadhiwa. Thunderbird hii imeunganishwa na $HOST$.",
     "placeholders": {
       "host": {
         "content": "$1"
@@ -26,13 +26,13 @@
     }
   },
   "forgetToken": {
-    "message": "Kusahau kuhusu"
+    "message": "Sahau tokeni"
   },
   "setUp": {
-    "message": "Kuweka juu"
+    "message": "Kiweke tayari"
   },
   "messageFrom": {
-    "message": "Kwa upande wa $SENDER$",
+    "message": "Kutoka kwa $SENDER$",
     "placeholders": {
       "sender": {
         "content": "$1"
@@ -40,22 +40,22 @@
     }
   },
   "httpsOnly": {
-    "message": "Tumia https kwa kitu chochote kisicho kwenye mashine yako mwenyewe: ishara husafiri na kila ombi."
+    "message": "Tumia https kwa chochote kisicho kwenye mashine yako mwenyewe: tokeni husafiri pamoja na kila ombi."
   },
   "notPostulo": {
-    "message": "Barua hiyo ilijibu, lakini sio kama barua pepe. Angalia anwani, na ukurasa wowote wa kuingia mbele yake."
+    "message": "Anwani hiyo ilijibu, lakini si kama Postulo. Kagua anwani, na ukurasa wowote wa kuingia ulio mbele yake."
   },
   "enterAddress": {
-    "message": "Ingiza anwani yako ya barua pepe."
+    "message": "Weka anwani ya Postulo yako."
   },
   "noCredentialsInAddress": {
-    "message": "Acha jina la mtumiaji na nenosiri nje ya anwani: haiwezi kuunganisha, na nenosiri litaonyeshwa kwenye popup."
+    "message": "Acha jina la mtumiaji na nenosiri nje ya anwani: haingeunganika kamwe, na nenosiri lingeonyeshwa kwenye dirisha ibukizi."
   },
   "extensionDescription": {
-    "message": "Postulo kwa Thunderbird: nafasi za kazi kutoka barua yako, kutumwa kwa Postulo yako mwenyewe. Mifupa kwa sasa: inaunganisha na inaonyesha ujumbe kwenye skrini, na bado haipatikani."
+    "message": "Postulo kwa Thunderbird: matangazo ya kazi kutoka kwenye barua pepe zako, yanayotumwa kwa Postulo yako mwenyewe kwa ukaguzi."
   },
   "tokenForgotten": {
-    "message": "Ishara ni wamesahau: ni tena kuhifadhiwa katika hii Thunderbird profile. Na bado inafanya kazi mpaka unaondoa chini ya $PATH$ katika Postulo.",
+    "message": "Tokeni imesahauliwa: haihifadhiwi tena katika wasifu huu wa Thunderbird. Bado inafanya kazi hadi uibatilishe chini ya $PATH$ katika Postulo.",
     "placeholders": {
       "path": {
         "content": "$1"
@@ -63,46 +63,46 @@
     }
   },
   "messageHeading": {
-    "message": "Ujumbe kwenye screen"
+    "message": "Ujumbe ulio kwenye skrini"
   },
   "test": {
-    "message": "Jaribio la majaribio"
+    "message": "Jaribu"
   },
   "asking": {
-    "message": "Kwa wale ambao ni postulo, hii ni.."
+    "message": "Inauliza Postulo tokeni hii ni ya nani…"
   },
   "notConnected": {
     "message": "Bado haijaunganishwa na Postulo."
   },
   "instanceHint": {
-    "message": "Anwani ambayo unaweza kufungua.  https . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+    "message": "Anwani unayoifungulia. https, isipokuwa inaendeshwa kwenye mashine hii."
   },
   "tokenLabel": {
-    "message": "API ya API"
+    "message": "Tokeni ya API"
   },
   "addressRefused": {
-    "message": "Ruhusa ya kuingia kwenye akaunti hiyo ilikataliwa."
+    "message": "Ruhusa ya kufikia anwani hiyo ilikataliwa."
   },
   "notAnAddress": {
     "message": "Hii haionekani kama anwani ya wavuti."
   },
   "notAllowed": {
-    "message": "Alama hii haiwezi kuruhusiwa kuingia."
+    "message": "Tokeni hii hairuhusiwi kunasa."
   },
   "noMessage": {
     "message": "Hakuna ujumbe kwenye skrini. Fungua moja, kisha ufungue tena."
   },
   "settings": {
-    "message": "Mipangilio ya Mipangilio"
+    "message": "Mipangilio"
   },
   "tokenMissing": {
-    "message": "Bonyeza kitufe cha \"Postulo\" kuonyesha wewe."
+    "message": "Bandika tokeni ambayo Postulo ilikuonyesha."
   },
   "optionsTitle": {
     "message": "Mipangilio ya Postulo"
   },
   "tokenStored": {
-    "message": "Ishara ni kuhifadhiwa unencrypted katika hii Thunderbird profile. Neno la msingi la Thunderbird halihifadhi, na mtu yeyote ambaye anaweza kusoma folda ya wasifu anaweza kuitumia hadi uifute chini ya $PATH$ katika Postulo.",
+    "message": "Tokeni huhifadhiwa bila usimbaji fiche katika wasifu huu wa Thunderbird. Nenosiri kuu la Thunderbird haliilindi, na yeyote anayeweza kusoma folda ya wasifu anaweza kuitumia hadi uibatilishe chini ya $PATH$ katika Postulo.",
     "placeholders": {
       "path": {
         "content": "$1"
@@ -110,13 +110,13 @@
     }
   },
   "tooMany": {
-    "message": "Kuna mengi ya kuchukua katika muda mfupi. Subiri kwa dakika moja na ujaribu tena."
+    "message": "Vinaso vingi mno kwa muda mfupi. Subiri dakika moja kisha ujaribu tena."
   },
   "storageFull": {
-    "message": "Hifadhi ya Thunderbird kwa Postulo ni kamili. Jaribu tena baada ya kuondoa baadhi ya data, au kuanzisha upya Thunderbird."
+    "message": "Hifadhi ya Thunderbird kwa ajili ya Postulo imejaa. Jaribu tena baada ya kuondoa baadhi ya data, au uanzishe upya Thunderbird."
   },
   "instanceLabel": {
-    "message": "Ujumbe wako"
+    "message": "Postulo yako"
   },
   "tokenIs": {
     "message": "Tokeni “$NAME$” ya $OWNER$.",
@@ -138,7 +138,7 @@
     }
   },
   "tokenTooWide": {
-    "message": "Tokeni hii inaweza kufanya zaidi ya kile kiendelezi hiki kinahitaji ($EXTRA$). Inahifadhiwa bila usimbaji fiche katika wasifu huu: tengeneza moja yenye mawanda yaliyotajwa hapo juu tu, kisha ubatilishe hii.",
+    "message": "Tokeni hii inaweza kufanya zaidi ya kile kiendelezi hiki kinachohitaji ($EXTRA$). Huhifadhiwa bila usimbaji fiche katika wasifu huu: tengeneza moja yenye nyigo zilizotajwa hapo juu pekee, kisha ubatilishe hii.",
     "placeholders": {
       "extra": {
         "content": "$1"
@@ -171,7 +171,7 @@
     }
   },
   "tokenHintScopes": {
-    "message": "Imetengenezwa chini ya $PATH$ katika Postulo. Kiendelezi hiki kinaweza kutumia mawanda mawili: $CAPTURES$, kunasa tangazo, na $BIND$, kuweka ujumbe katika historia ya tangazo. Weka alama kwenye yale tu unayotaka litumie, na si kingine.",
+    "message": "Imetengenezwa chini ya $PATH$ katika Postulo. Kunasa tangazo kunahitaji $CAPTURES$; kuweka ujumbe katika historia ya tangazo kunahitaji $BIND$. Weka alama tu kwenye zile unazotaka kiendelezi hiki kitumie, na si kingine.",
     "placeholders": {
       "path": {
         "content": "$1"
@@ -191,5 +191,251 @@
         "content": "$1"
       }
     }
+  },
+  "footerOnline": {
+    "message": "Postulo inajibu"
+  },
+  "footerSlow": {
+    "message": "Postulo inachelewa kujibu"
+  },
+  "reviewHeading": {
+    "message": "Yanahitaji ukaguzi"
+  },
+  "waitingInPostulo": {
+    "message": "Kinasubiri ukaguzi katika Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Hakuna kinachosubiri ukaguzi."
+  },
+  "lastListed": {
+    "message": "Kama Postulo ilivyoziorodhesha mara ya mwisho, tarehe $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Bila ruhusa ya kufikia Postulo yako, hakuna kitu kinachoweza kutumwa."
+  },
+  "untitled": {
+    "message": "Tangazo lisilo na kichwa"
+  },
+  "sendForReview": {
+    "message": "Tuma kwa ukaguzi"
+  },
+  "offlineLabel": {
+    "message": "Fanya kana kwamba Postulo haifikiki"
+  },
+  "offlineOn": {
+    "message": "Swichi ya majaribio imewashwa: hakuna kinachotumwa kwa Postulo."
+  },
+  "languageLabel": {
+    "message": "Lugha"
+  },
+  "noAddress": {
+    "message": "Ujumbe huu hauna kiungo cha tangazo, kwa hiyo hakuna cha kunasa: Postulo inahitaji anwani ya tangazo ili kulisoma."
+  },
+  "reading": {
+    "message": "Inasoma ujumbe…"
+  },
+  "whichAddress": {
+    "message": "Kiungo kipi ndicho tangazo?"
+  },
+  "titleLabel": {
+    "message": "Kichwa"
+  },
+  "companyLabel": {
+    "message": "Kampuni"
+  },
+  "locationLabel": {
+    "message": "Mahali"
+  },
+  "companyGuessed": {
+    "message": "Imechukuliwa kutoka kwa mtumaji: irekebishe ikiwa si mwajiri."
+  },
+  "sendAddress": {
+    "message": "Tuma anwani peke yake"
+  },
+  "sendAddressHint": {
+    "message": "Ukituma anwani peke yake, Postulo huuleta ukurasa yenyewe: hilo huhesabiwa katika kikomo chako cha vinaso, na hushindwa kwa ukurasa unaohitaji kuingia."
+  },
+  "previewing": {
+    "message": "Inauliza Postulo inachosoma katika ujumbe huu…"
+  },
+  "capturedBefore": {
+    "message": "Postulo tayari ina tangazo hili: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sending": {
+    "message": "Inatuma…"
+  },
+  "sentDone": {
+    "message": "Limetumwa kwa ukaguzi: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "openReview": {
+    "message": "Fungua ukaguzi wake"
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: tangazo 1 lililonaswa kutoka kwenye barua pepe linasubiri ukaguzi"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: matangazo $COUNT$ yaliyonaswa kutoka kwenye barua pepe yanasubiri ukaguzi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Ongeza tangazo kuanzia mwanzo"
+  },
+  "severalMessages": {
+    "message": "Jumbe kadhaa zimechaguliwa. Chagua mmoja: ujumbe mmoja ni tangazo moja."
+  },
+  "capturesOfPosting": {
+    "message": "Vinaso $COUNT$ vya tangazo hili",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Kutoka kwenye ujumbe \"$SUBJECT$\" wa $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "openMessage": {
+    "message": "Fungua ujumbe"
+  },
+  "messageGone": {
+    "message": "Ujumbe huo haupo tena katika Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Tazama yote $COUNT$ katika Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTitle": {
+    "message": "Nasa tangazo"
+  },
+  "noDraft": {
+    "message": "Hakuna ujumbe wa kunasa hapa. Bonyeza kitufe cha kunasa kwenye ujumbe."
+  },
+  "close": {
+    "message": "Funga"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo haifikiki."
+  },
+  "offlineOff": {
+    "message": "Swichi ya majaribio imezimwa."
+  },
+  "offlineHint": {
+    "message": "Kwa majaribio. Ikiwa imewashwa, Postulo haiulizwi chochote wala haitumiwi chochote, na sehemu ya chini ya dirisha ibukizi huonyesha chupa ya kijivu."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird inafanya kazi nje ya mtandao: Postulo haiulizwi chochote."
+  },
+  "tokenCanCapture": {
+    "message": "Inaweza kunasa matangazo."
+  },
+  "tokenCannotCapture": {
+    "message": "Haiwezi kunasa matangazo: haina wigo wa $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Inaweza kuweka ujumbe katika historia ya tangazo."
+  },
+  "tokenCannotFile": {
+    "message": "Haiwezi kuweka ujumbe katika historia ya tangazo: haina wigo wa $SCOPE$, kwa hiyo dirisha ibukizi halitoi chaguo hilo.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Weka ujumbe huu katika tangazo"
+  },
+  "searchListings": {
+    "message": "Tafuta katika matangazo yako"
+  },
+  "suggested": {
+    "message": "Inapendekezwa"
+  },
+  "noListings": {
+    "message": "Hakuna tangazo linalolingana."
+  },
+  "subjectOnly": {
+    "message": "Tuma kichwa cha ujumbe peke yake"
+  },
+  "whatIsSent": {
+    "message": "Kitakachotumwa"
+  },
+  "fileIt": {
+    "message": "Uweke"
+  },
+  "filing": {
+    "message": "Inaweka…"
+  },
+  "filedInto": {
+    "message": "Umewekwa katika \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "alreadyFiled": {
+    "message": "Ujumbe huu tayari ulikuwa katika historia ya \"$LISTING$\": hakuna kilichoongezwa.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Fuata Thunderbird"
+  },
+  "languageHint": {
+    "message": "Kila lugha isipokuwa Kiingereza ni rasimu ambayo bado haijakaguliwa na mzungumzaji wake. Hufanya kazi mara moja, bila Hifadhi. Maelezo katika orodha ya viongezi vya Thunderbird hubaki katika lugha ya Thunderbird."
+  },
+  "filedHere": {
+    "message": "Ujumbe huu umewekwa hapa"
   }
 }

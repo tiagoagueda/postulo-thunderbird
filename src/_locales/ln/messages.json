@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo ezali koyanola malɛmbɛ"
+  },
+  "waitingInPostulo": {
+    "message": "Ezali kozela botaleli na Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Eloko moko te ezali kozela botaleli."
+  },
+  "lastListed": {
+    "message": "Ndenge Postulo elakisaki yango mbala ya nsuka, na $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Soki ndingisa ya kokutana na Postulo na yo ezali te, eloko moko te ekoki kotindama."
+  },
+  "instanceHint": {
+    "message": "Adrɛsi oyo ofungolaka yango na yango. https, longola kaka soki ezali kosala na ordinateur oyo."
+  },
+  "tokenPath": {
+    "message": "Ba-paramètre → Ba-token ya API"
+  },
+  "tokenMissing": {
+    "message": "Tya token oyo Postulo elakisaki yo."
+  },
+  "asking": {
+    "message": "Ezali kotuna Postulo token oyo ezali ya nani…"
+  },
+  "addressRefused": {
+    "message": "Ndingisa ya kokutana na adrɛsi wana eboyami."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Tya nkombo ya mosaleli mpe mot de passe na adrɛsi te: ekokangisama ata mokɔlɔ moko te, mpe mot de passe ekomonana na popup."
+  },
+  "enterAddress": {
+    "message": "Koma adrɛsi ya Postulo na yo."
+  },
+  "notAnAddress": {
+    "message": "Wana emonani te lokola adrɛsi ya Internet."
+  },
+  "httpsOnly": {
+    "message": "Salela https mpɔ na nyɔnsɔ oyo ezali te na ordinateur na yo moko: token ekɛndaka na requête nyɔnsɔ."
+  },
+  "tokenRefused": {
+    "message": "Postulo endimi token oyo te. Talela yango na $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Token oyo ezali na ndingisa ya kokamata te."
+  },
+  "tooMany": {
+    "message": "Ba-annonce ebele koleka ekamatami na ntango mokuse. Zela miniti mɔkɔ mpe meka lisusu."
+  },
+  "notPostulo": {
+    "message": "Adrɛsi wana eyanoli, kasi lokola Postulo te. Talela adrɛsi, mpe lokasa ya kokɔta soki ezali liboso na yango."
+  },
+  "offlineLabel": {
+    "message": "Sala lokola Postulo eyanoli te"
+  },
+  "offlineOn": {
+    "message": "Bouton ya komeka epelisami: eloko moko te etindamaka na Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo ezali koyanola"
+  },
+  "reviewHeading": {
+    "message": "Esengeli kotalelama malamu"
+  },
+  "settings": {
+    "message": "Ba-paramètre"
+  },
+  "setUp": {
+    "message": "Tya ba-paramètre na yango"
+  },
+  "capture": {
+    "message": "Kamata annonce oyo"
+  },
+  "untitled": {
+    "message": "Annonce ezangi titre"
+  },
+  "optionsTitle": {
+    "message": "Ba-paramètre ya Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo na yo"
+  },
+  "tokenLabel": {
+    "message": "Token ya API"
+  },
+  "save": {
+    "message": "Bomba"
+  },
+  "test": {
+    "message": "Meka"
+  },
+  "answered": {
+    "message": "Postulo eyanolaki $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Tinda mpɔ na botaleli"
+  },
+  "languageLabel": {
+    "message": "Monɔkɔ"
+  },
+  "extensionDescription": {
+    "message": "Postulo mpɔ na Thunderbird: ba-annonce ya mosala oyo euti na ba-e-mail na yo, etindami na Postulo na yo moko mpɔ na botaleli."
+  },
+  "saved": {
+    "message": "Ebombami. Thunderbird oyo ekangisami na $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Ekangisami naino na Postulo te."
+  },
+  "messageHeading": {
+    "message": "Mesaje oyo ezali na écran"
+  },
+  "noMessage": {
+    "message": "Mesaje moko te ezali na écran. Fungola moko, na nsima fungola oyo lisusu."
+  },
+  "savedNoPermission": {
+    "message": "Ebombami, kasi Thunderbird eboyaki kopɛsa ndingisa ya kokutana na yango; pɛsa yango na ba-permission ya extension."
+  },
+  "tokenHintScopes": {
+    "message": "Esalemaka na $PATH$ na Postulo. Kokamata annonce esɛngaka $CAPTURES$; kotya mesaje na historique ya libaku ya mosala esɛngaka $BIND$. Tya elembo kaka na oyo olingi extension oyo esalela, mpe na mosusu te.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Token ebombamaka kozanga chiffrement na profil oyo ya Thunderbird. Mot de passe ya liboso ya Thunderbird ebatelaka yango te, mpe moto nyɔnsɔ oyo akoki kotanga dossier ya profil akoki kosalela yango kino okolongola ndingisa na yango na $PATH$ na Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Ezali te na ndelo ya ndingisa $CAPTURES$ mpe ezali te na ndelo ya ndingisa $BIND$, yango wana extension oyo ekoki kosala eloko te na yango.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Token oyo ekoki kosala mingi koleka oyo extension oyo esengeli na yango ($EXTRA$). Ebombami kozanga chiffrement na profil oyo: sala moko oyo ezali kaka na bandelo ya ndingisa oyo etangami likolo, mpe longola ndingisa ya oyo.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Token ebosanami: ebombami lisusu na profil oyo ya Thunderbird te. Ezali naino kosala kino okolongola ndingisa na yango na $PATH$ na Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Esika oyo Thunderbird ebombelaka Postulo biloko etondi. Meka lisusu nsima ya kolongola mwa ba-données, to bandisa lisusu Thunderbird."
+  },
+  "noAddress": {
+    "message": "Mesaje oyo ezali na lien ya annonce te, yango wana eloko ya kokamata ezali te: Postulo esengeli na adrɛsi ya annonce mpɔ na kotanga yango."
+  },
+  "whichAddress": {
+    "message": "Lien nini ezali annonce?"
+  },
+  "companyGuessed": {
+    "message": "Euti na motindi: bongisa yango soki ezali mopɛsi mosala te."
+  },
+  "sendAddress": {
+    "message": "Tinda kaka adrɛsi"
+  },
+  "sendAddressHint": {
+    "message": "Soki otindi kaka adrɛsi, Postulo yango moko nde ezwaka lokasa: etangamaka na ndelo na yo ya ba-annonce ekamatami, mpe elongaka te soki lokasa esɛngaka kokɔta na compte."
+  },
+  "previewing": {
+    "message": "Ezali kotuna Postulo oyo ezali kotanga na mesaje oyo…"
+  },
+  "capturedBefore": {
+    "message": "Postulo esili kozala na annonce oyo: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Etindami mpɔ na botaleli: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: annonce 1 oyo ekamatami na e-mail ezali kozela botaleli"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: ba-annonce $COUNT$ oyo ekamatami na ba-e-mail ezali kozela botaleli",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Bakisa libaku ya mosala banda na mpamba"
+  },
+  "severalMessages": {
+    "message": "Bamesaje ebele eponami. Pona moko: mesaje moko ezali annonce moko."
+  },
+  "capturesOfPosting": {
+    "message": "Annonce oyo ekamatami mbala $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Euti na mesaje \"$SUBJECT$\" ya $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Mesaje wana ezali lisusu na Thunderbird te."
+  },
+  "seeAllCaptures": {
+    "message": "Tala nyɔnsɔ $COUNT$ na Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Mesaje ya kokamata ezali awa te. Fina bouton ya kokamata na mesaje moko."
+  },
+  "postuloUnreachable": {
+    "message": "Postulo eyanoli te."
+  },
+  "offlineOff": {
+    "message": "Bouton ya komeka ezimisami."
+  },
+  "offlineHint": {
+    "message": "Mpɔ na komeka. Ntango oyo epelisami, eloko moko te etunamaka Postulo mpe eloko moko te etindamaka na yango, mpe nse ya popup elakisaka fiole ya gris."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird ezali kosala kozanga Internet: eloko moko te etunamaka Postulo."
+  },
+  "tokenCanCapture": {
+    "message": "Ekoki kokamata ba-annonce."
+  },
+  "tokenCannotCapture": {
+    "message": "Ekoki kokamata ba-annonce te: ezangi ndelo ya ndingisa $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Ekoki kotya mesaje na historique ya libaku ya mosala."
+  },
+  "tokenCannotFile": {
+    "message": "Ekoki kotya mesaje na historique ya libaku ya mosala te: ezangi ndelo ya ndingisa $SCOPE$, yango wana popup epɛsaka yango te.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Tya mesaje oyo na libaku ya mosala"
+  },
+  "subjectOnly": {
+    "message": "Tinda kaka likambo ya mesaje"
+  },
+  "whatIsSent": {
+    "message": "Oyo ekotindama"
+  },
+  "alreadyFiled": {
+    "message": "Mesaje oyo esilaki kozala na historique ya \"$LISTING$\": eloko moko te ebakisamaki.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Minɔkɔ nyɔnsɔ longola kaka anglais ezali brouillon oyo moto oyo alobaka yango atali naino te. Esalaka mbala moko, kozanga kofina “Bomba”. Ndimbola oyo ezali na liste ya ba-extension ya Thunderbird etikalaka na monɔkɔ ya Thunderbird."
+  },
+  "filedHere": {
+    "message": "Mesaje oyo etyami awa"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Euti epai ya $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(ezangi likambo)"
+  },
+  "forgetToken": {
+    "message": "Bosana token"
+  },
+  "reading": {
+    "message": "Ezali kotanga mesaje…"
+  },
+  "titleLabel": {
+    "message": "Titre"
+  },
+  "companyLabel": {
+    "message": "Kompani"
+  },
+  "locationLabel": {
+    "message": "Esika"
+  },
+  "sending": {
+    "message": "Ezali kotinda…"
+  },
+  "openReview": {
+    "message": "Fungola botaleli na yango"
+  },
+  "openMessage": {
+    "message": "Fungola mesaje"
+  },
+  "captureTitle": {
+    "message": "Kamata annonce"
+  },
+  "close": {
+    "message": "Kanga"
+  },
+  "searchListings": {
+    "message": "Luka na mabaku ya mosala na yo"
+  },
+  "suggested": {
+    "message": "Likanisi"
+  },
+  "noListings": {
+    "message": "Libaku ya mosala moko te ezwami."
+  },
+  "fileIt": {
+    "message": "Tya na esika na yango"
+  },
+  "filing": {
+    "message": "Ezali kotya na esika na yango…"
+  },
+  "filedInto": {
+    "message": "Etyami na \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Landa Thunderbird"
+  }
+}

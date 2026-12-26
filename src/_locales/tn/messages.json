@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo e araba ka bonya"
+  },
+  "waitingInPostulo": {
+    "message": "E letetse go sekasekwa mo Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Ga go na sepe se se letetseng go sekasekwa."
+  },
+  "lastListed": {
+    "message": "Jaaka Postulo e di bontshitse la bofelo, ka $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Kwa ntle ga tetla ya go fitlhelela Postulo ya gago, ga go na sepe se se ka romelwang."
+  },
+  "instanceHint": {
+    "message": "Aterese e o e bulang ka yone. https, fa e se fa e dira mo motšhineng o."
+  },
+  "tokenPath": {
+    "message": "Dipeakanyo → Dithokene tsa API"
+  },
+  "tokenMissing": {
+    "message": "Kgomaretsa thokene e Postulo e go e bontshitseng."
+  },
+  "asking": {
+    "message": "Go botswa Postulo gore thokene e ke ya ga mang…"
+  },
+  "addressRefused": {
+    "message": "Tetla ya go fitlhelela aterese eo e gannwe."
+  },
+  "tokenIs": {
+    "message": "Thokene “$NAME$” ya ga $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Thokene “$NAME$” ya ga $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Tlogela leina la modirisi le phasewete kwa ntle ga aterese: e ne e ka se ke ya golagana, mme phasewete e ne e tla bontshiwa mo fensetereng e e tlhagang."
+  },
+  "enterAddress": {
+    "message": "Tsenya aterese ya Postulo ya gago."
+  },
+  "notAnAddress": {
+    "message": "Seo ga se lebege jaaka aterese ya webo."
+  },
+  "httpsOnly": {
+    "message": "Dirisa https mo go sengwe le sengwe se se seyong mo motšhineng wa gago: thokene e tsamaya le topo nngwe le nngwe."
+  },
+  "tokenRefused": {
+    "message": "Postulo ga e amogele thokene e. E tlhatlhobe mo $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Thokene e ga e a letlelelwa go gapa."
+  },
+  "tooMany": {
+    "message": "Dikgapo di dintsi thata ka nako e khutshwane. Leta motsotso o bo o leka gape."
+  },
+  "notPostulo": {
+    "message": "Aterese eo e arabile, mme e seng jaaka Postulo. Tlhatlhoba aterese, le tsebe nngwe le nngwe ya go tsena e e fa pele ga yone."
+  },
+  "offlineLabel": {
+    "message": "Dira jaaka e kete Postulo ga e fitlhelelwe"
+  },
+  "offlineOn": {
+    "message": "Konopo ya teko e tshubilwe: ga go romelwe sepe kwa Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo e a araba"
+  },
+  "reviewHeading": {
+    "message": "E tlhoka go sekasekwa"
+  },
+  "settings": {
+    "message": "Dipeakanyo"
+  },
+  "setUp": {
+    "message": "E baakanye"
+  },
+  "capture": {
+    "message": "Gapa papatso e"
+  },
+  "untitled": {
+    "message": "Papatso e e se nang setlhogo"
+  },
+  "optionsTitle": {
+    "message": "Dipeakanyo tsa Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo ya gago"
+  },
+  "tokenLabel": {
+    "message": "Thokene ya API"
+  },
+  "save": {
+    "message": "Boloka"
+  },
+  "test": {
+    "message": "Leka"
+  },
+  "answered": {
+    "message": "Postulo e arabile ka $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Romela gore e sekasekwe"
+  },
+  "languageLabel": {
+    "message": "Puo"
+  },
+  "extensionDescription": {
+    "message": "Postulo ya Thunderbird: dipapatso tsa ditiro go tswa mo imeileng ya gago, di romelwa kwa Postulo ya gago gore di sekasekwe."
+  },
+  "saved": {
+    "message": "Go bolokilwe. Thunderbird e e golagantswe le $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Ga e ise e golaganngwe le Postulo epe."
+  },
+  "messageHeading": {
+    "message": "Molaetsa o o mo sekirining"
+  },
+  "noMessage": {
+    "message": "Ga go na molaetsa mo sekirining. Bula o le mongwe, o bo o bula se gape."
+  },
+  "savedNoPermission": {
+    "message": "Go bolokilwe, mme Thunderbird e ganne ka tetla ya go e fitlhelela; e letle mo ditetleng tsa katoloso."
+  },
+  "tokenHintScopes": {
+    "message": "E dirwa mo $PATH$ mo Postulo. Go gapa papatso go tlhoka $CAPTURES$; go tsenya molaetsa mo hisetoring ya papatso go tlhoka $BIND$. Tshwaya fela tse o batlang gore katoloso e e di dirise, mme e seng sepe se sele.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Thokene e tsholwa mo porofaeleng e ya Thunderbird e sa fetolelwa mo khoutung ya sephiri. Phasewete ya konokono ya Thunderbird ga e e sireletse, mme mongwe le mongwe yo o ka balang foldara ya porofaele a ka e dirisa go fitlha o e fedisa mo $PATH$ mo Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Ga e na tetla ya $CAPTURES$ le fa e le tetla ya $BIND$, ka jalo katoloso e ga e kgone go dira sepe ka yone.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Thokene e e ka dira go feta se katoloso e e se tlhokang ($EXTRA$). E tsholwa mo porofaeleng e e sa fetolelwa mo khoutung ya sephiri: dira e nngwe e e nang le ditetla tse di boletsweng fa godimo fela, mme o fedise e.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Thokene e lebetswe: ga e tlhole e tsholwa mo porofaeleng e ya Thunderbird. E sa ntse e dira go fitlha o e fedisa mo $PATH$ mo Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Polokelo ya Thunderbird ya Postulo e tletse. Leka gape morago ga go tlosa data nngwe, kgotsa simolola Thunderbird sešwa."
+  },
+  "noAddress": {
+    "message": "Molaetsa o ga o na linki e e yang kwa papatsong, ka jalo ga go na sepe se se ka gapiwang: Postulo e tlhoka aterese ya papatso go e bala."
+  },
+  "whichAddress": {
+    "message": "Ke linki efe e e leng papatso?"
+  },
+  "companyGuessed": {
+    "message": "Le tserwe go tswa go moromedi: le baakanye fa e se mothapi."
+  },
+  "sendAddress": {
+    "message": "Romela aterese fela"
+  },
+  "sendAddressHint": {
+    "message": "Fa go romelwa aterese fela, Postulo e lata tsebe ka boyone: e balelwa mo palong ya dikgapo tse o di letleletsweng, mme e a palelwa fa tsebe e le ka fa morago ga go tsena."
+  },
+  "previewing": {
+    "message": "Go botswa Postulo gore e bala eng mo molaetseng o…"
+  },
+  "capturedBefore": {
+    "message": "Postulo e setse e na le papatso e: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "E rometswe gore e sekasekwe: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: papatso e le 1 e e gapilweng go tswa mo imeileng e letetse go sekasekwa"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: dipapatso di le $COUNT$ tse di gapilweng go tswa mo imeileng di letetse go sekasekwa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Tsenya papatso go simolola sešwa"
+  },
+  "severalMessages": {
+    "message": "Go tlhophilwe melaetsa e le mmalwa. Tlhopha o le mongwe: molaetsa o le mongwe ke papatso e le nngwe."
+  },
+  "capturesOfPosting": {
+    "message": "Dikgapo tsa papatso e di le $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Go tswa mo molaetseng \"$SUBJECT$\" wa ga $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Molaetsa oo ga o tlhole o le mo Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Bona tsotlhe di le $COUNT$ mo Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Ga go na molaetsa o o ka gapiwang fano. Tobetsa konopo ya go gapa mo molaetseng."
+  },
+  "postuloUnreachable": {
+    "message": "Postulo ga e fitlhelelwe."
+  },
+  "offlineOff": {
+    "message": "Konopo ya teko e timilwe."
+  },
+  "offlineHint": {
+    "message": "Ya teko. Fa e ntse e tshubilwe, Postulo ga e botswe sepe mme ga go romelwe sepe kwa go yone, mme karolo e e kwa tlase ya fensetere e e tlhagang e bontsha botlolo ya teko e setlha."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird e dira kwa ntle ga inthanete: Postulo ga e botswe sepe."
+  },
+  "tokenCanCapture": {
+    "message": "E ka gapa dipapatso."
+  },
+  "tokenCannotCapture": {
+    "message": "Ga e kgone go gapa dipapatso: ga e na tetla ya $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "E ka tsenya molaetsa mo hisetoring ya papatso."
+  },
+  "tokenCannotFile": {
+    "message": "Ga e kgone go tsenya molaetsa mo hisetoring ya papatso: ga e na tetla ya $SCOPE$, ka jalo fensetere e e tlhagang ga e e tshitshinye.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Tsenya molaetsa o mo papatsong"
+  },
+  "subjectOnly": {
+    "message": "Romela setlhogo fela"
+  },
+  "whatIsSent": {
+    "message": "Se se tla romelwang"
+  },
+  "alreadyFiled": {
+    "message": "Molaetsa o o ne o setse o le mo hisetoring ya \"$LISTING$\": ga go a tsenngwa sepe.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Puo nngwe le nngwe ntle le Seesimane ke terafote e go iseng go nne sebui sepe se se e sekasekileng. E simolola go dira ka bonako, go sa tlhokege Boloka. Tlhaloso e e mo lenaaneng la dikatoloso la Thunderbird e nna ka puo ya Thunderbird."
+  },
+  "filedHere": {
+    "message": "Molaetsa o o tsentswe fano"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Go tswa go $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(ga go na setlhogo)"
+  },
+  "forgetToken": {
+    "message": "Lebala thokene"
+  },
+  "reading": {
+    "message": "Go balwa molaetsa…"
+  },
+  "titleLabel": {
+    "message": "Setlhogo"
+  },
+  "companyLabel": {
+    "message": "Setlamo"
+  },
+  "locationLabel": {
+    "message": "Lefelo"
+  },
+  "sending": {
+    "message": "Go a romelwa…"
+  },
+  "openReview": {
+    "message": "Bula tshekatsheko ya yone"
+  },
+  "openMessage": {
+    "message": "Bula molaetsa"
+  },
+  "captureTitle": {
+    "message": "Gapa papatso"
+  },
+  "close": {
+    "message": "Tswala"
+  },
+  "searchListings": {
+    "message": "Batla mo dipapatsong tsa gago"
+  },
+  "suggested": {
+    "message": "E a akantshiwa"
+  },
+  "noListings": {
+    "message": "Ga go papatso epe e e tsamaelanang."
+  },
+  "fileIt": {
+    "message": "O tsenye mo hisetoring"
+  },
+  "filing": {
+    "message": "Go a tsenngwa…"
+  },
+  "filedInto": {
+    "message": "O tsentswe mo go \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Latela Thunderbird"
+  }
+}

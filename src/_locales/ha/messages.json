@@ -1,1 +1,441 @@
-{}
+{
+  "footerOnline": {
+    "message": "Postulo yana amsawa"
+  },
+  "footerSlow": {
+    "message": "Postulo yana jinkirin amsawa"
+  },
+  "reviewHeading": {
+    "message": "Yana buƙatar dubawa"
+  },
+  "waitingInPostulo": {
+    "message": "Yana jiran dubawa a Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Babu abin da ke jiran dubawa."
+  },
+  "lastListed": {
+    "message": "Kamar yadda Postulo ya jera su na ƙarshe, a ranar $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings": {
+    "message": "Saituna"
+  },
+  "setUp": {
+    "message": "Saita shi"
+  },
+  "capture": {
+    "message": "Ɗauki wannan tallan aiki"
+  },
+  "noPermission": {
+    "message": "Ba tare da izinin kaiwa ga Postulo naku ba, ba za a iya aika komai ba."
+  },
+  "untitled": {
+    "message": "Tallan aiki marar take"
+  },
+  "optionsTitle": {
+    "message": "Saitunan Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo naku"
+  },
+  "instanceHint": {
+    "message": "Adireshin da kuke buɗe shi da shi. https, sai dai idan yana aiki a wannan naʼura."
+  },
+  "tokenLabel": {
+    "message": "Token na API"
+  },
+  "tokenPath": {
+    "message": "Saituna → Token na API"
+  },
+  "save": {
+    "message": "Ajiye"
+  },
+  "test": {
+    "message": "Gwada"
+  },
+  "tokenMissing": {
+    "message": "Liƙa token ɗin da Postulo ya nuna muku."
+  },
+  "asking": {
+    "message": "Ana tambayar Postulo wane ne wannan token ɗin…"
+  },
+  "addressRefused": {
+    "message": "An ƙi izinin kaiwa ga wannan adireshin."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” na $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” na $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Ku cire sunan mai amfani da kalmar sirri daga adireshin: ba zai taɓa haɗuwa ba, kuma za a nuna kalmar sirrin a ƙaramar taga."
+  },
+  "enterAddress": {
+    "message": "Shigar da adireshin Postulo naku."
+  },
+  "notAnAddress": {
+    "message": "Wannan bai yi kama da adireshin yanar gizo ba."
+  },
+  "httpsOnly": {
+    "message": "Yi amfani da https ga duk abin da ba ya kan naʼurarku: token ɗin yana tafiya tare da kowace buƙata."
+  },
+  "tokenRefused": {
+    "message": "Postulo bai karɓi wannan token ɗin ba. Ku duba shi a ƙarƙashin $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Ba a ba wannan token ɗin izinin ɗauka ba."
+  },
+  "tooMany": {
+    "message": "Ɗaukar shafuka da yawa a ɗan lokaci. Ku jira minti ɗaya ku sake gwadawa."
+  },
+  "answered": {
+    "message": "Postulo ya amsa $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "notPostulo": {
+    "message": "Wannan adireshin ya amsa, amma ba kamar Postulo ba. Ku duba adireshin, da duk wani shafin shiga da ke gabansa."
+  },
+  "sendForReview": {
+    "message": "Aika don dubawa"
+  },
+  "offlineLabel": {
+    "message": "Yi kamar ba a iya kaiwa ga Postulo ba"
+  },
+  "offlineOn": {
+    "message": "Maɓallin gwaji yana kunne: ba a aika komai zuwa Postulo."
+  },
+  "languageLabel": {
+    "message": "Harshe"
+  },
+  "extensionDescription": {
+    "message": "Postulo don Thunderbird: tallace-tallacen aiki daga imel ɗinku, ana aika su zuwa Postulo naku don dubawa."
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "saved": {
+    "message": "An ajiye. Wannan Thunderbird yana haɗe da $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Ba a haɗa da wani Postulo ba tukuna."
+  },
+  "messageHeading": {
+    "message": "Saƙon da ke kan allo"
+  },
+  "noMessage": {
+    "message": "Babu saƙo a kan allo. Ku buɗe ɗaya, sannan ku sake buɗe wannan."
+  },
+  "messageFrom": {
+    "message": "Daga $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(babu jigon saƙo)"
+  },
+  "savedNoPermission": {
+    "message": "An ajiye, amma Thunderbird ya ƙi ba da izinin kaiwa gare shi; ku ba da izinin a cikin izinan ƙarin."
+  },
+  "tokenHintScopes": {
+    "message": "An ƙirƙira a ƙarƙashin $PATH$ a Postulo. Ɗaukar tallan aiki yana buƙatar $CAPTURES$; saka saƙo a tarihin tallan aiki yana buƙatar $BIND$. Ku yi alama kawai a kan waɗanda kuke so wannan ƙarin ya yi amfani da su, ba wani abu dabam ba.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Ana ajiye token ɗin ba tare da ɓoyewa ba a wannan bayanin martaba na Thunderbird. Babbar kalmar sirri ta Thunderbird ba ta kare shi, kuma duk wanda zai iya karanta babban fayil ɗin bayanin martaba zai iya amfani da shi har sai kun janye shi a ƙarƙashin $PATH$ a Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Ba shi da iyakar izini $CAPTURES$ ko $BIND$, don haka wannan ƙarin ba zai iya yin komai da shi ba.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Wannan token ɗin yana iya yin fiye da abin da wannan ƙarin yake buƙata ($EXTRA$). Ana ajiye shi ba tare da ɓoyewa ba a wannan bayanin martaba: ku ƙirƙiri ɗaya mai iyakokin izinin da aka ambata a sama kawai, ku janye wannan.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgetToken": {
+    "message": "Manta da token"
+  },
+  "tokenForgotten": {
+    "message": "An manta da token ɗin: ba a ƙara ajiye shi a wannan bayanin martaba na Thunderbird. Har yanzu yana aiki har sai kun janye shi a ƙarƙashin $PATH$ a Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Maʼajiyar Thunderbird ta Postulo ta cika. Ku sake gwadawa bayan kun cire wasu bayanai, ko ku sake kunna Thunderbird."
+  },
+  "noAddress": {
+    "message": "Wannan saƙon ba shi da mahaɗi zuwa tallan aiki, don haka babu abin da za a ɗauka: Postulo yana buƙatar adireshin tallan aikin don karanta shi."
+  },
+  "reading": {
+    "message": "Ana karanta saƙon…"
+  },
+  "whichAddress": {
+    "message": "Wane mahaɗi ne tallan aikin?"
+  },
+  "titleLabel": {
+    "message": "Take"
+  },
+  "companyLabel": {
+    "message": "Kamfani"
+  },
+  "locationLabel": {
+    "message": "Wuri"
+  },
+  "companyGuessed": {
+    "message": "An ɗauko daga mai aikawa: ku gyara shi idan ba shi ne mai ɗaukar aikin ba."
+  },
+  "sendAddress": {
+    "message": "Aika adireshin kaɗai"
+  },
+  "sendAddressHint": {
+    "message": "Adireshin kaɗai yana sa Postulo ya ɗauko shafin da kansa: ana ƙirga shi a cikin adadin ɗaukar shafukanku, kuma yana gazawa ga shafin da ke bayan shiga."
+  },
+  "previewing": {
+    "message": "Ana tambayar Postulo abin da yake karantawa a wannan saƙon…"
+  },
+  "capturedBefore": {
+    "message": "Postulo yana da wannan tallan aiki tuni: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sending": {
+    "message": "Ana aikawa…"
+  },
+  "sentDone": {
+    "message": "An aika don dubawa: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "openReview": {
+    "message": "Buɗe dubawarsa"
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: tallan aiki 1 da aka ɗauka daga imel yana jiran dubawa"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: tallace-tallacen aiki $COUNT$ da aka ɗauka daga imel suna jiran dubawa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Ƙara tallan aiki daga farko"
+  },
+  "severalMessages": {
+    "message": "An zaɓi saƙonni da yawa. Ku zaɓi ɗaya: saƙo ɗaya tallan aiki ɗaya ne."
+  },
+  "capturesOfPosting": {
+    "message": "Ɗaukar wannan tallan aiki $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Daga saƙon “$SUBJECT$” na $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "openMessage": {
+    "message": "Buɗe saƙon"
+  },
+  "messageGone": {
+    "message": "Wannan saƙon baya cikin Thunderbird kuma."
+  },
+  "seeAllCaptures": {
+    "message": "Duba duka $COUNT$ a Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTitle": {
+    "message": "Ɗauki tallan aiki"
+  },
+  "noDraft": {
+    "message": "Babu saƙon da za a ɗauka a nan. Ku danna maɓallin ɗauka a kan saƙo."
+  },
+  "close": {
+    "message": "Rufe"
+  },
+  "postuloUnreachable": {
+    "message": "Ba a iya kaiwa ga Postulo ba."
+  },
+  "offlineOff": {
+    "message": "Maɓallin gwaji a kashe yake."
+  },
+  "offlineHint": {
+    "message": "Don gwaji. Yayin da wannan ke kunne, ba a tambayar Postulo komai kuma ba a aika masa komai, kuma ƙasan ƙaramar taga yana nuna kwalbar gwaji mai launin toka."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird yana aiki ba tare da intanet ba: ba a tambayar Postulo komai."
+  },
+  "tokenCanCapture": {
+    "message": "Yana iya ɗaukar tallace-tallacen aiki."
+  },
+  "tokenCannotCapture": {
+    "message": "Ba zai iya ɗaukar tallace-tallacen aiki ba: ba shi da iyakar izini $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Yana iya saka saƙo a tarihin tallan aiki."
+  },
+  "tokenCannotFile": {
+    "message": "Ba zai iya saka saƙo a tarihin tallan aiki ba: ba shi da iyakar izini $SCOPE$, don haka ƙaramar taga ba ta bayar da shi.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Saka wannan saƙon a tallan aiki"
+  },
+  "searchListings": {
+    "message": "Bincika tallace-tallacen aikinku"
+  },
+  "suggested": {
+    "message": "Shawara"
+  },
+  "noListings": {
+    "message": "Babu tallan aikin da ya dace."
+  },
+  "subjectOnly": {
+    "message": "Aika jigon saƙon kaɗai"
+  },
+  "whatIsSent": {
+    "message": "Abin da za a aika"
+  },
+  "fileIt": {
+    "message": "Saka shi"
+  },
+  "filing": {
+    "message": "Ana sakawa…"
+  },
+  "filedInto": {
+    "message": "An saka a cikin “$LISTING$”.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "alreadyFiled": {
+    "message": "Wannan saƙon yana cikin tarihin “$LISTING$” tuni: ba a ƙara komai ba.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Bi Thunderbird"
+  },
+  "languageHint": {
+    "message": "Kowane harshe banda Turanci daftari ne wanda babu mai magana da ya duba shi tukuna. Yana aiki nan take, ba tare da Ajiye ba. Bayanin da ke cikin jerin ƙarin Thunderbird yana zama a harshen Thunderbird."
+  },
+  "filedHere": {
+    "message": "An saka wannan saƙon a nan"
+  }
+}

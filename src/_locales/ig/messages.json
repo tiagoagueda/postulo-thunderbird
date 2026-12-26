@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo na-ezighachi nwayọọ"
+  },
+  "waitingInPostulo": {
+    "message": "Na-eche nyocha na Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Ọ dịghị ihe na-eche nyocha."
+  },
+  "lastListed": {
+    "message": "Dịka Postulo depụtara ha ikpeazụ, na $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Na-enweghị ikike iru Postulo gị, a pụghị izipu ihe ọ bụla."
+  },
+  "instanceHint": {
+    "message": "Adreesị ị na-eji emepe ya. https, ma ọ bụrụ na ọ naghị agba na kọmputa a."
+  },
+  "tokenPath": {
+    "message": "Ntọala → Token API"
+  },
+  "tokenMissing": {
+    "message": "Mado token Postulo gosiri gị."
+  },
+  "asking": {
+    "message": "Na-ajụ Postulo onye token a bụ…"
+  },
+  "addressRefused": {
+    "message": "Ekweghị ikike iru adreesị ahụ."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” maka $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” maka $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Wepụ aha ojiji na okwuntughe n’adreesị ahụ: ọ gaghị ejikọ ma ọlị, a ga-egosikwa okwuntughe ahụ na windo mpụta."
+  },
+  "enterAddress": {
+    "message": "Tinye adreesị Postulo gị."
+  },
+  "notAnAddress": {
+    "message": "Nke ahụ adịghị ka adreesị webụ."
+  },
+  "httpsOnly": {
+    "message": "Jiri https maka ihe ọ bụla na-anọghị na kọmputa nke gị: token ahụ na-eso ihe ọ bụla a rịọrọ."
+  },
+  "tokenRefused": {
+    "message": "Postulo anabataghị token a. Lelee ya n’okpuru $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Ekweghị ka token a weghara."
+  },
+  "tooMany": {
+    "message": "Nweghara karịrị akarị n’obere oge. Chere otu nkeji ma nwaa ọzọ."
+  },
+  "notPostulo": {
+    "message": "Adreesị ahụ zara, mana ọ bụghị dị ka Postulo. Lelee adreesị ahụ, na ibe mbanye ọ bụla dị n’ihu ya."
+  },
+  "offlineLabel": {
+    "message": "Mee ka a ga-asị na a pụghị iru Postulo"
+  },
+  "offlineOn": {
+    "message": "Mgbanye nnwale gbanyere: a naghị ezipu ihe ọ bụla na Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo na-aza"
+  },
+  "reviewHeading": {
+    "message": "Chọrọ nyocha"
+  },
+  "settings": {
+    "message": "Ntọala"
+  },
+  "setUp": {
+    "message": "Hazie ya"
+  },
+  "capture": {
+    "message": "Weghara mkpọsa ọrụ a"
+  },
+  "untitled": {
+    "message": "Mkpọsa ọrụ enweghị isiokwu"
+  },
+  "optionsTitle": {
+    "message": "Ntọala Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo gị"
+  },
+  "tokenLabel": {
+    "message": "Token API"
+  },
+  "save": {
+    "message": "Chekwaa"
+  },
+  "test": {
+    "message": "Nwalee"
+  },
+  "answered": {
+    "message": "Postulo zara $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Zipu maka nyocha"
+  },
+  "languageLabel": {
+    "message": "Asụsụ"
+  },
+  "extensionDescription": {
+    "message": "Postulo maka Thunderbird: mkpọsa ọrụ si n’email gị, ezigara Postulo gị maka nyocha."
+  },
+  "saved": {
+    "message": "Echekwala. Ejikọla Thunderbird a na $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Ejikọbeghị ya na Postulo."
+  },
+  "messageHeading": {
+    "message": "Ozi dị na ihuenyo"
+  },
+  "noMessage": {
+    "message": "Ọ dịghị ozi dị na ihuenyo. Mepee otu, wee mepee nke a ọzọ."
+  },
+  "savedNoPermission": {
+    "message": "Echekwala, mana Thunderbird ekweghị inye ikike iru ya; kwe ya na ikike ndọtị ahụ."
+  },
+  "tokenHintScopes": {
+    "message": "Emere ya n’okpuru $PATH$ na Postulo. Iweghara mkpọsa ọrụ chọrọ $CAPTURES$; idobe ozi n’akụkọ ihe mere nke mkpọsa ọrụ chọrọ $BIND$. Kaa akara naanị na ndị ị chọrọ ka ndọtị a jiri, ọ dịghịkwa ihe ọzọ.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "A na-edebe token ahụ n’ezoghị ezo na profaịlụ Thunderbird a. Okwuntughe isi Thunderbird anaghị echekwa ya, onye ọ bụla nwere ike ịgụ folda profaịlụ ahụ nwekwara ike iji ya ruo mgbe ị napụrụ ya n’okpuru $PATH$ na Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "O nweghị oke ikike $CAPTURES$ ma ọ bụ oke ikike $BIND$, ya mere ndọtị a enweghị ike iji ya mee ihe ọ bụla.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Token a nwere ike ime karịa ihe ndọtị a chọrọ ($EXTRA$). A na-edebe ya n’ezoghị ezo na profaịlụ a: mepụta otu nwere naanị oke ikike akpọrọ aha n’elu, ma napụ nke a.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Echefuola token ahụ: a naghịzi edebe ya na profaịlụ Thunderbird a. Ọ ka na-arụ ọrụ ruo mgbe ị napụrụ ya n’okpuru $PATH$ na Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Ebe nchekwa Thunderbird maka Postulo ejupụtala. Nwaa ọzọ mgbe i wepụsịrị ụfọdụ data, ma ọ bụ malitegharịa Thunderbird."
+  },
+  "noAddress": {
+    "message": "Ozi a enweghị linkị gaa na mkpọsa ọrụ, ya mere ọ dịghị ihe a ga-eweghara: Postulo chọrọ adreesị mkpọsa ọrụ ahụ iji gụọ ya."
+  },
+  "whichAddress": {
+    "message": "Kedu linkị bụ mkpọsa ọrụ ahụ?"
+  },
+  "companyGuessed": {
+    "message": "E si n’aka onye zitere ya were ya: dozie ya ma ọ bụrụ na ọ bụghị onye nwe ọrụ ahụ."
+  },
+  "sendAddress": {
+    "message": "Zipu naanị adreesị ahụ"
+  },
+  "sendAddressHint": {
+    "message": "Naanị adreesị ahụ na-eme ka Postulo weta ibe ahụ n’onwe ya: ọ na-agụ n’ime oke nweghara gị, ọ na-adakwa maka ibe dị n’azụ mbanye."
+  },
+  "previewing": {
+    "message": "Na-ajụ Postulo ihe ọ na-agụ n’ozi a…"
+  },
+  "capturedBefore": {
+    "message": "Postulo nweelarị mkpọsa ọrụ a: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Ezipụla maka nyocha: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: otu mkpọsa ọrụ e wegharara n’email na-eche nyocha"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: mkpọsa ọrụ $COUNT$ e wegharara n’email na-eche nyocha",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Tinye mkpọsa ọrụ site na mmalite"
+  },
+  "severalMessages": {
+    "message": "Ahọrọla ọtụtụ ozi. Họrọ otu: otu ozi bụ otu mkpọsa ọrụ."
+  },
+  "capturesOfPosting": {
+    "message": "Nweghara $COUNT$ nke mkpọsa ọrụ a",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Site n’ozi \"$SUBJECT$\" nke $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Ozi ahụ adịghịzi na Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Lee ha niile $COUNT$ na Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Ọ dịghị ozi a ga-eweghara ebe a. Pịa bọtịnụ nweghara n’ozi."
+  },
+  "postuloUnreachable": {
+    "message": "Enweghị ike iru Postulo."
+  },
+  "offlineOff": {
+    "message": "Mgbanye nnwale agbanyụọla."
+  },
+  "offlineHint": {
+    "message": "Maka nnwale. Mgbe nke a gbanyere, a naghị ajụ Postulo ihe ọ bụla, a naghịkwa ezigara ya ihe ọ bụla, ala windo mpụta ahụ na-egosikwa karama ntụ."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird na-arụ ọrụ na-enweghị ịntanetị: a naghị ajụ Postulo ihe ọ bụla."
+  },
+  "tokenCanCapture": {
+    "message": "Ọ nwere ike iweghara mkpọsa ọrụ."
+  },
+  "tokenCannotCapture": {
+    "message": "Ọ pụghị iweghara mkpọsa ọrụ: o nweghị oke ikike $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Ọ nwere ike idobe ozi n’akụkọ ihe mere nke mkpọsa ọrụ."
+  },
+  "tokenCannotFile": {
+    "message": "Ọ pụghị idobe ozi n’akụkọ ihe mere nke mkpọsa ọrụ: o nweghị oke ikike $SCOPE$, ya mere windo mpụta anaghị enye ya.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Dobe ozi a na mkpọsa ọrụ"
+  },
+  "subjectOnly": {
+    "message": "Zipu naanị isiokwu ahụ"
+  },
+  "whatIsSent": {
+    "message": "Ihe a ga-ezipu"
+  },
+  "alreadyFiled": {
+    "message": "Ozi a adịlarị n’akụkọ ihe mere nke \"$LISTING$\": etinyeghị ihe ọ bụla.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Asụsụ ọ bụla ma ọ bụghị Bekee bụ edemede mbụ onye na-asụ ya na-enyochabeghị. Ọ na-arụ ọrụ ozugbo, na-enweghị Chekwaa. Nkọwa dị na ndepụta ndọtị Thunderbird na-anọgide n’asụsụ Thunderbird."
+  },
+  "filedHere": {
+    "message": "E dobere ozi a ebe a"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Site n’aka $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(enweghị isiokwu)"
+  },
+  "forgetToken": {
+    "message": "Chefuo token"
+  },
+  "reading": {
+    "message": "Na-agụ ozi ahụ…"
+  },
+  "titleLabel": {
+    "message": "Isiokwu"
+  },
+  "companyLabel": {
+    "message": "Ụlọ ọrụ"
+  },
+  "locationLabel": {
+    "message": "Ebe"
+  },
+  "sending": {
+    "message": "Na-ezipu…"
+  },
+  "openReview": {
+    "message": "Mepee nyocha ya"
+  },
+  "openMessage": {
+    "message": "Mepee ozi ahụ"
+  },
+  "captureTitle": {
+    "message": "Weghara mkpọsa ọrụ"
+  },
+  "close": {
+    "message": "Mechie"
+  },
+  "searchListings": {
+    "message": "Chọọ mkpọsa ọrụ gị"
+  },
+  "suggested": {
+    "message": "A tụrụ aro ya"
+  },
+  "noListings": {
+    "message": "Ọ dịghị mkpọsa ọrụ dakọrọ."
+  },
+  "fileIt": {
+    "message": "Debe ya"
+  },
+  "filing": {
+    "message": "Na-edebe…"
+  },
+  "filedInto": {
+    "message": "Edebela ya na \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Soro Thunderbird"
+  }
+}

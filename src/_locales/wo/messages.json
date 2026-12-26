@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo day yéex a tontu"
+  },
+  "waitingInPostulo": {
+    "message": "Mu ngi xaar xoolaat ci Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Amul dara luy xaar xoolaat."
+  },
+  "lastListed": {
+    "message": "Ni leen Postulo mujjee wone, ci $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Su amul sañ-sañ ngir jot sa Postulo, mënuñu yónnee dara."
+  },
+  "instanceHint": {
+    "message": "Adres bi nga koy ubbee. https, ludul su dee dox ci masin bii."
+  },
+  "tokenPath": {
+    "message": "Paramet yi → Jetoŋ API yi"
+  },
+  "tokenMissing": {
+    "message": "Tafal jetoŋ bi la Postulo won."
+  },
+  "asking": {
+    "message": "Mu ngi laaj Postulo ku moom jetoŋ bii…"
+  },
+  "addressRefused": {
+    "message": "Bañ nañu sañ-sañ bi ngir jot adres boobu."
+  },
+  "tokenIs": {
+    "message": "Jetoŋ “$NAME$” bu $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Jetoŋ “$NAME$” bu $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Bul dugal turu jëfandikukat bi ak baatu jàll bi ci adres bi: du lëkkaloo mukk, te baatu jàll bi dina feeñ ci palanteer bu ndaw bi."
+  },
+  "enterAddress": {
+    "message": "Bindal sa adresu Postulo."
+  },
+  "notAnAddress": {
+    "message": "Loolu niroowul ak adresu web."
+  },
+  "httpsOnly": {
+    "message": "Jëfandikool https ngir lépp lu nekkul ci sa masin bopp: jetoŋ bi day ànd ak càkkuteef bu nekk."
+  },
+  "tokenRefused": {
+    "message": "Postulo nanguwul jetoŋ bii. Saytul ko ci $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Jetoŋ bii amul sañ-sañu jàpp."
+  },
+  "tooMany": {
+    "message": "Kaptiir yu bari lool ci diir bu gàtt. Xaaral benn simili te nga jéemaat."
+  },
+  "notPostulo": {
+    "message": "Adres boobu tontu na, waaye du Postulo moo tontu. Saytul adres bi, ak bépp xëtu dugg bu ko jiitu."
+  },
+  "offlineLabel": {
+    "message": "Def ni bu ñu mënul a jot Postulo"
+  },
+  "offlineOn": {
+    "message": "Butoŋu jéem bi mu ngi taal: duñu yónnee dara ci Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo mu ngi tontu"
+  },
+  "reviewHeading": {
+    "message": "Yi ñu war a xoolaat"
+  },
+  "settings": {
+    "message": "Paramet yi"
+  },
+  "setUp": {
+    "message": "Jekkal ko"
+  },
+  "capture": {
+    "message": "Jàpp yégle bii"
+  },
+  "untitled": {
+    "message": "Yégle bu amul tiitar"
+  },
+  "optionsTitle": {
+    "message": "Parameti Postulo"
+  },
+  "instanceLabel": {
+    "message": "Sa Postulo"
+  },
+  "tokenLabel": {
+    "message": "Jetoŋ API"
+  },
+  "save": {
+    "message": "Denc"
+  },
+  "test": {
+    "message": "Jéem"
+  },
+  "answered": {
+    "message": "Postulo tontu na $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Yónnee ngir xoolaat"
+  },
+  "languageLabel": {
+    "message": "Làkk"
+  },
+  "extensionDescription": {
+    "message": "Postulo ngir Thunderbird: yégley liggéey yu jóge ci say email, ñu yónnee leen ci sa Postulo bopp ngir xoolaat."
+  },
+  "saved": {
+    "message": "Denc nañu ko. Thunderbird bii lëkkaloo na ak $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Lëkkaloogul ak benn Postulo."
+  },
+  "messageHeading": {
+    "message": "Mesaas bi ci ekraŋ bi"
+  },
+  "noMessage": {
+    "message": "Amul benn mesaas ci ekraŋ bi. Ubbil benn, ba noppi nga ubbiwaat lii."
+  },
+  "savedNoPermission": {
+    "message": "Denc nañu ko, waaye Thunderbird bañ na mu jot ko; mayal ko ci sañ-sañi ekstàŋsioŋ bi."
+  },
+  "tokenHintScopes": {
+    "message": "Dañu koy sose ci $PATH$ ci Postulo. Jàpp ab yégle day soxla $CAPTURES$; denc ab mesaas ci mboorum pist day soxla $BIND$. Màndargaalal yi nga bëgg ekstàŋsioŋ bii jëfandikoo rekk, bul ci yokk dara.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Dañuy denc jetoŋ bi ci profilu Thunderbird bii te sifrewuñu ko. Baatu jàll bu mag bu Thunderbird du ko aar, te képp ku mën a jàng dosiyeb profil bi mën na ko jëfandikoo ba keroog nga dindi sañ-sañam ci $PATH$ ci Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Amul dayob sañ-sañ $CAPTURES$, amul itam $BIND$, moo tax ekstàŋsioŋ bii mënu ci def dara.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Li jetoŋ bii mën a def dafa ëpp li ekstàŋsioŋ bii soxla ($EXTRA$). Dañu koy denc ci profil bii te sifrewuñu ko: sosal bu am dayob sañ-sañ yi ñu tudd ci kaw rekk, te dindi sañ-sañu bii.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Fàtte nañu jetoŋ bi: dootuñu ko denc ci profilu Thunderbird bii. Waaye day wéy di dox ba keroog nga dindi sañ-sañam ci $PATH$ ci Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Bérab bi Thunderbird may Postulo fees na. Dindil yenn done te nga jéemaat, walla nga tàmbaliwaat Thunderbird."
+  },
+  "noAddress": {
+    "message": "Mesaas bii amul benn lëkkalekaay bu jëm ci ab yégle, moo tax amul dara lu ñuy jàpp: Postulo soxla na adresu yégle bi ngir jàng ko."
+  },
+  "whichAddress": {
+    "message": "Ban lëkkalekaay mooy yégle bi?"
+  },
+  "companyGuessed": {
+    "message": "Ci ki yónnee mesaas bi lañu ko jële: jubbantil ko su dul boroom liggéey bi."
+  },
+  "sendAddress": {
+    "message": "Yónnee adres bi rekk"
+  },
+  "sendAddressHint": {
+    "message": "Soo yónnee adres bi rekk, Postulo ci boppam mooy jëli xët wi: dañu koy waññ ci limu kaptiir yi ñu la may, te du antu su xët wi laajee nga dugg."
+  },
+  "previewing": {
+    "message": "Mu ngi laaj Postulo li muy jàng ci mesaas bii…"
+  },
+  "capturedBefore": {
+    "message": "Postulo am na yégle bii ba noppi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Yónnee nañu ko ngir xoolaat: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: 1 yégle bu ñu jàpp ci email mu ngi xaar xoolaat"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: $COUNT$ yégle yu ñu jàpp ci email ñu ngi xaar xoolaat",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Yokk ab pist, tàmbali ci neen"
+  },
+  "severalMessages": {
+    "message": "Tànn nga mesaas yu bari. Tànnal benn: benn mesaas mooy benn yégle."
+  },
+  "capturesOfPosting": {
+    "message": "$COUNT$ kaptiiri yégle bii",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Ci mesaas \"$SUBJECT$\" bu $SENDER$ yónnee",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Mesaas boobu nekkatul ci Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Xool yépp ($COUNT$) ci Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Amul mesaas bu ñuy jàpp fii. Bësal butoŋu jàpp bi ci ab mesaas."
+  },
+  "postuloUnreachable": {
+    "message": "Mënuñu jot Postulo."
+  },
+  "offlineOff": {
+    "message": "Butoŋu jéem bi fey na."
+  },
+  "offlineHint": {
+    "message": "Ngir jéem. Feek lii di taal, duñu laaj Postulo dara, duñu ko yónnee dara, te suufu palanteer bu ndaw bi day wone ab butéelu jéem bu dóomu-taal."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird mu ngi dox te lëkkaloowul ak Internet: duñu laaj Postulo dara."
+  },
+  "tokenCanCapture": {
+    "message": "Mën na jàpp ay yégle."
+  },
+  "tokenCannotCapture": {
+    "message": "Mënul a jàpp ay yégle: amul dayob sañ-sañ $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Mën na denc ab mesaas ci mboorum pist."
+  },
+  "tokenCannotFile": {
+    "message": "Mënul a denc ab mesaas ci mboorum pist: amul dayob sañ-sañ $SCOPE$, moo tax palanteer bu ndaw bi du ko digle.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Denc mesaas bii ci ab pist"
+  },
+  "subjectOnly": {
+    "message": "Yónnee mbir mi rekk"
+  },
+  "whatIsSent": {
+    "message": "Li ñuy yónnee"
+  },
+  "alreadyFiled": {
+    "message": "Mesaas bii nekkoon na ci mboorum \"$LISTING$\" ba noppi: yokkuñu dara.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Làkk yépp, ludul Àngale, bruyoŋ lañu yu benn waxkat xoolaatagul. Day dox ci saa si, doo soxla “Denc”. Leeral bi nekk ci listu ekstàŋsioŋi Thunderbird day des ci làkku Thunderbird."
+  },
+  "filedHere": {
+    "message": "Fii lañu denc mesaas bii"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Bu jóge ci $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(amul mbir)"
+  },
+  "forgetToken": {
+    "message": "Fàtte jetoŋ bi"
+  },
+  "reading": {
+    "message": "Mu ngi jàng mesaas bi…"
+  },
+  "titleLabel": {
+    "message": "Tiitar"
+  },
+  "companyLabel": {
+    "message": "Sosete"
+  },
+  "locationLabel": {
+    "message": "Bérab"
+  },
+  "sending": {
+    "message": "Mu ngi yónnee…"
+  },
+  "openReview": {
+    "message": "Ubbi xëtu xoolaat bi"
+  },
+  "openMessage": {
+    "message": "Ubbi mesaas bi"
+  },
+  "captureTitle": {
+    "message": "Jàpp ab yégle"
+  },
+  "close": {
+    "message": "Tëj"
+  },
+  "searchListings": {
+    "message": "Seet ci say pist"
+  },
+  "suggested": {
+    "message": "Digle nañu ko"
+  },
+  "noListings": {
+    "message": "Amul benn pist bu ci méngoo."
+  },
+  "fileIt": {
+    "message": "Denc ko"
+  },
+  "filing": {
+    "message": "Mu ngi denc…"
+  },
+  "filedInto": {
+    "message": "Denc nañu ko ci \"$LISTING$\".",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Topp Thunderbird"
+  }
+}

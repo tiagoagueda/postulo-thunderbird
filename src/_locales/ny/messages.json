@@ -1,1 +1,441 @@
-{}
+{
+  "footerSlow": {
+    "message": "Postulo ikuchedwa kuyankha"
+  },
+  "waitingInPostulo": {
+    "message": "Zikudikira kuunikidwa mu Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Palibe chimene chikudikira kuunikidwa."
+  },
+  "lastListed": {
+    "message": "Monga momwe Postulo inaziikira pa mndandanda komaliza, pa $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPermission": {
+    "message": "Popanda chilolezo chofikira Postulo yanu, palibe chimene chingatumizidwe."
+  },
+  "instanceHint": {
+    "message": "Adilesi imene mumaitsegulira. https, pokhapokha ngati ikuyenda pa kompyuta ino."
+  },
+  "tokenPath": {
+    "message": "Makonzedwe → Matokeni a API"
+  },
+  "tokenMissing": {
+    "message": "Matani tokeni imene Postulo inakuonetsani."
+  },
+  "asking": {
+    "message": "Postulo ikufunsidwa kuti tokeniyi ndi ya ndani…"
+  },
+  "addressRefused": {
+    "message": "Chilolezo chofikira adilesiyo chakanidwa."
+  },
+  "tokenIs": {
+    "message": "Tokeni “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Tokeni “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "noCredentialsInAddress": {
+    "message": "Musaike dzina lolowera ndi mawu achinsinsi pa adilesiyi: siingalumikizane konse, ndipo mawu achinsinsi angaonekere pa zenera laling’ono."
+  },
+  "enterAddress": {
+    "message": "Lembani adilesi ya Postulo yanu."
+  },
+  "notAnAddress": {
+    "message": "Zimenezo sizikuoneka ngati adilesi ya webusaiti."
+  },
+  "httpsOnly": {
+    "message": "Gwiritsani ntchito https pa chilichonse chimene sichili pa kompyuta yanu: tokeni imayenda ndi pempho lililonse la pa netiweki."
+  },
+  "tokenRefused": {
+    "message": "Postulo siivomereza tokeniyi. Iyang’aneni pa $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Tokeniyi siiloledwa kujambula."
+  },
+  "tooMany": {
+    "message": "Mwajambula zambiri kwambiri m’nthawi yochepa. Dikirani mphindi imodzi ndi kuyesanso."
+  },
+  "notPostulo": {
+    "message": "Adilesiyo yayankha, koma osati ngati Postulo. Yang’anani adilesiyo, ndi tsamba lililonse lolowera limene lili patsogolo pake."
+  },
+  "offlineLabel": {
+    "message": "Chitani ngati kuti Postulo siikufikirika"
+  },
+  "offlineOn": {
+    "message": "Batani loyesera layatsidwa: palibe chimene chimatumizidwa ku Postulo."
+  },
+  "footerOnline": {
+    "message": "Postulo ikuyankha"
+  },
+  "reviewHeading": {
+    "message": "Zofunika kuunikidwa"
+  },
+  "settings": {
+    "message": "Makonzedwe"
+  },
+  "setUp": {
+    "message": "Konzekeretsani"
+  },
+  "capture": {
+    "message": "Jambulani chilengezochi"
+  },
+  "untitled": {
+    "message": "Chilengezo chopanda mutu"
+  },
+  "optionsTitle": {
+    "message": "Makonzedwe a Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yanu"
+  },
+  "tokenLabel": {
+    "message": "Tokeni ya API"
+  },
+  "save": {
+    "message": "Sungani"
+  },
+  "test": {
+    "message": "Yesani"
+  },
+  "answered": {
+    "message": "Postulo yayankha $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Tumizani kuti ziunikidwe"
+  },
+  "languageLabel": {
+    "message": "Chilankhulo"
+  },
+  "extensionDescription": {
+    "message": "Postulo ya Thunderbird: zilengezo za ntchito zochokera m’maimelo anu, zotumizidwa ku Postulo yanu kuti ziunikidwe."
+  },
+  "saved": {
+    "message": "Zasungidwa. Thunderbird iyi yalumikizidwa ku $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notConnected": {
+    "message": "Simunalumikizane ndi Postulo iliyonse pakali pano."
+  },
+  "messageHeading": {
+    "message": "Uthenga umene uli pa sikirini"
+  },
+  "noMessage": {
+    "message": "Palibe uthenga umene uli pa sikirini. Tsegulani umodzi, kenako tsegulaninso izi."
+  },
+  "savedNoPermission": {
+    "message": "Zasungidwa, koma Thunderbird yakana chilolezo choifikira; perekani chilolezocho pa zilolezo za chowonjezerachi."
+  },
+  "tokenHintScopes": {
+    "message": "Imapangidwa pa $PATH$ mu Postulo. Kujambula chilengezo kumafuna $CAPTURES$; kuika uthenga m’mbiri ya chilengezo kumafuna $BIND$. Chongani zokhazo zimene mukufuna kuti chowonjezerachi chigwiritse ntchito, osati zina.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "captures": {
+        "content": "$2"
+      },
+      "bind": {
+        "content": "$3"
+      }
+    }
+  },
+  "tokenStored": {
+    "message": "Tokeniyi imasungidwa yosabisika mu mbiri iyi ya Thunderbird. Mawu achinsinsi aakulu a Thunderbird saiteteza, ndipo aliyense amene angathe kuwerenga foda ya mbiriyo angathe kuigwiritsa ntchito mpaka mutaichotsa mphamvu pa $PATH$ mu Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenNeither": {
+    "message": "Ilibe chilolezo cha $CAPTURES$ kapena cha $BIND$, choncho chowonjezerachi sichingachite nayo kanthu.",
+    "placeholders": {
+      "captures": {
+        "content": "$1"
+      },
+      "bind": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenTooWide": {
+    "message": "Tokeniyi ingathe kuchita zambiri kuposa zimene chowonjezerachi chimafuna ($EXTRA$). Imasungidwa yosabisika mu mbiriyi: pangani ina yokhala ndi zilolezo zotchulidwa pamwambapa zokha, ndipo chotsani mphamvu iyi.",
+    "placeholders": {
+      "extra": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenForgotten": {
+    "message": "Tokeniyi yaiwalidwa: siisungidwanso mu mbiri iyi ya Thunderbird. Ikugwirabe ntchito mpaka mutaichotsa mphamvu pa $PATH$ mu Postulo.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageFull": {
+    "message": "Malo osungira a Postulo mu Thunderbird adzaza. Yesaninso mutachotsa data ina, kapena yambitsaninso Thunderbird."
+  },
+  "noAddress": {
+    "message": "Uthengawu ulibe linki yopita ku chilengezo, choncho palibe choti chijambulidwe: Postulo imafuna adilesi ya chilengezocho kuti ichiwerenge."
+  },
+  "whichAddress": {
+    "message": "Kodi linki ya chilengezo ndi iti?"
+  },
+  "companyGuessed": {
+    "message": "Yatengedwa kwa wotumiza: ikonzeni ngati si wolemba ntchitoyo."
+  },
+  "sendAddress": {
+    "message": "Tumizani adilesi yokha"
+  },
+  "sendAddressHint": {
+    "message": "Mukatumiza adilesi yokha, Postulo imatenga tsambalo yokha: zimawerengedwa pa malire anu ojambulira, ndipo zimalephera pa tsamba limene limafuna kulowa kaye."
+  },
+  "previewing": {
+    "message": "Postulo ikufunsidwa zimene ikuwerenga mu uthengawu…"
+  },
+  "capturedBefore": {
+    "message": "Postulo ili nacho kale chilengezochi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentDone": {
+    "message": "Chatumizidwa kuti chiunikidwe: $POSTING$.",
+    "placeholders": {
+      "posting": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeWaitingOne": {
+    "message": "Postulo: chilengezo 1 chojambulidwa kuchokera mu imelo chikudikira kuunikidwa"
+  },
+  "badgeWaiting": {
+    "message": "Postulo: zilengezo $COUNT$ zojambulidwa kuchokera mu imelo zikudikira kuunikidwa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "newListing": {
+    "message": "Onjezani chilengezo kuyambira pachiyambi"
+  },
+  "severalMessages": {
+    "message": "Mwasankha mauthenga angapo. Sankhani umodzi: uthenga umodzi ndi chilengezo chimodzi."
+  },
+  "capturesOfPosting": {
+    "message": "Zojambulidwa $COUNT$ za chilengezochi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromMessage": {
+    "message": "Kuchokera mu uthenga “$SUBJECT$” wa $SENDER$",
+    "placeholders": {
+      "subject": {
+        "content": "$1"
+      },
+      "sender": {
+        "content": "$2"
+      }
+    }
+  },
+  "messageGone": {
+    "message": "Uthengawo sulinso mu Thunderbird."
+  },
+  "seeAllCaptures": {
+    "message": "Onani zonse $COUNT$ mu Postulo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDraft": {
+    "message": "Palibe uthenga woti ujambulidwe pano. Dinani batani lojambulira pa uthenga."
+  },
+  "postuloUnreachable": {
+    "message": "Sikutheka kufikira Postulo."
+  },
+  "offlineOff": {
+    "message": "Batani loyesera lazimitsidwa."
+  },
+  "offlineHint": {
+    "message": "Yoyesera. Ikayatsidwa, palibe chimene chimafunsidwa kwa Postulo ndipo palibe chimene chimatumizidwa kwa iyo, ndipo m’munsi mwa zenera laling’ono mumaoneka botolo lotuwa."
+  },
+  "thunderbirdOffline": {
+    "message": "Thunderbird ikugwira ntchito popanda intaneti: palibe chimene chimafunsidwa kwa Postulo."
+  },
+  "tokenCanCapture": {
+    "message": "Ingathe kujambula zilengezo."
+  },
+  "tokenCannotCapture": {
+    "message": "Siingathe kujambula zilengezo: ilibe chilolezo cha $SCOPE$.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenCanFile": {
+    "message": "Ingathe kuika uthenga m’mbiri ya chilengezo."
+  },
+  "tokenCannotFile": {
+    "message": "Siingathe kuika uthenga m’mbiri ya chilengezo: ilibe chilolezo cha $SCOPE$, choncho zenera laling’ono silipereka zimenezi.",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileMessage": {
+    "message": "Ikani uthengawu m’chilengezo"
+  },
+  "subjectOnly": {
+    "message": "Tumizani mutu wokha"
+  },
+  "whatIsSent": {
+    "message": "Zimene zidzatumizidwa"
+  },
+  "alreadyFiled": {
+    "message": "Uthengawu unali kale m’mbiri ya “$LISTING$”: palibe chimene chawonjezedwa.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "languageHint": {
+    "message": "Chilankhulo chilichonse kupatula Chingerezi ndi chosamalizidwa chimene palibe wolankhula amene wachiunika pakali pano. Zimayamba kugwira ntchito nthawi yomweyo, popanda Sungani. Mafotokozedwe a pa mndandanda wa zowonjezera wa Thunderbird amakhalabe m’chilankhulo cha Thunderbird."
+  },
+  "filedHere": {
+    "message": "Uthengawu waikidwa muno"
+  },
+  "actionTitle": {
+    "message": "Postulo"
+  },
+  "messageFrom": {
+    "message": "Kuchokera kwa $SENDER$",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSubject": {
+    "message": "(palibe mutu)"
+  },
+  "forgetToken": {
+    "message": "Iwalani tokeni"
+  },
+  "reading": {
+    "message": "Ikuwerenga uthenga…"
+  },
+  "titleLabel": {
+    "message": "Mutu"
+  },
+  "companyLabel": {
+    "message": "Kampani"
+  },
+  "locationLabel": {
+    "message": "Malo"
+  },
+  "sending": {
+    "message": "Zikutumizidwa…"
+  },
+  "openReview": {
+    "message": "Tsegulani tsamba lounikira"
+  },
+  "openMessage": {
+    "message": "Tsegulani uthenga"
+  },
+  "captureTitle": {
+    "message": "Kujambula chilengezo"
+  },
+  "close": {
+    "message": "Tsekani"
+  },
+  "searchListings": {
+    "message": "Fufuzani m’zilengezo zanu"
+  },
+  "suggested": {
+    "message": "Mwina ndi ichi"
+  },
+  "noListings": {
+    "message": "Palibe chilengezo chopezeka."
+  },
+  "fileIt": {
+    "message": "Ikani uthengawu"
+  },
+  "filing": {
+    "message": "Uthenga ukuikidwa…"
+  },
+  "filedInto": {
+    "message": "Uthenga waikidwa mu “$LISTING$”.",
+    "placeholders": {
+      "listing": {
+        "content": "$1"
+      }
+    }
+  },
+  "listingLine": {
+    "message": "$TITLE$, $COMPANY$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "company": {
+        "content": "$2"
+      }
+    }
+  },
+  "languageFollow": {
+    "message": "Tsatirani Thunderbird"
+  }
+}
