@@ -45,6 +45,7 @@ SPELLED = {
     # Weblate names these folders after the code, with an underscore; the WebExtension format
     # has no folder for a script, so zh_Hans and zh_Hant are Weblate's, and the tag is the core's.
     "en-CA": ("en_CA", "en-CA"),
+    "en-US": ("en_US", "en-US"),
     "es-MX": ("es_MX", "es-MX"),
     "fr-CA": ("fr_CA", "fr-CA"),
     "zh-Hans": ("zh_Hans", "zh-Hans"),
